@@ -1,0 +1,33 @@
+{
+  "parent": "/data/claus/private/SymmetricMorpho/44_1D_F_Morphogenesis",
+  "source_checkpoint": "/data/claus/private/SymmetricMorpho/44_1D_F_Morphogenesis/R1/latest.pt",
+  "source_sha256": "d16ad9551ecda67ba1251aa7118ee54f5c02bc8ce51b3a77333033a64a3dc303",
+  "start_update": 10000,
+  "end_update": 20000,
+  "additional_updates": 10000,
+  "state_dimension": 1,
+  "learning_rate": 0.0003,
+  "previous_learning_rate": 0.001,
+  "Adam": "retain moments and step counters; constructor uses new LR before CUDA graph capture",
+  "training_rng": "restore all4 original generators and global Torch CPU/CUDA RNG states",
+  "validation_seed": 446100,
+  "validation_n": 32,
+  "validation_every": 250,
+  "final_test_seed": 448100,
+  "final_test_n": 64,
+  "final_test": "New independent follow-up test fields, not the previously inspected447100 cohort",
+  "training_loss_and_architecture": "unchanged",
+  "checkpoint_every": 250,
+  "loss_log_every": 50,
+  "max_wall_seconds": 21600,
+  "automatic_restarts": false,
+  "best_selection": "Same validation rule, carrying parent best9250 as a fallback; training resumes10000, not9250",
+  "code_sha256": {
+    "model.py": "365bdb1e706943b4c20daef2a65e49ef24dd034583565443112ff145a5c350d2",
+    "engine.py": "1722d6019fff8ef886848b28fff008d72c124215a2d970b28ed74fb7e18d2e6c",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8",
+    "train_base.py": "0c89a50ec3c33bc09442768b37f0e4551bc370efe0aab74dc08a63c70f2580f5",
+    "continue_training.py": "f9574e37340bb473b0ba2edb08fef88b348f4ecda8471d698007032bce26ce82"
+  }
+}

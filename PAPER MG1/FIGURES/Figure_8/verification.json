@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "source_hashes_unchanged": 63,
+  "all680_schedules_and_phase_summaries_checked": true,
+  "events_checked": 583342,
+  "primary_runs": 672,
+  "conditions": 42,
+  "replicates_per_condition": 16,
+  "primary_fixed_outcomes": {
+    "F0": 570,
+    "other_stationary_candidate": 97,
+    "unresolved": 5
+  },
+  "primary_final_outcomes": {
+    "F0": 570,
+    "other_stationary_candidate": 102
+  },
+  "all804_driven_episodes_reconstructed": true,
+  "all_return_entries_and_confirmation_windows_checked": true,
+  "archived_Wilson_and_paired_bootstrap_intervals_independently_recomputed": true,
+  "snapshots_checked": 15,
+  "snapshot_vector_geometry_exact": true,
+  "regenerative_damage_and_repair_masks_verified": true,
+  "robust_postpulse_max_error_zero": true,
+  "all_three_examples_use_common_global_horizon": 8192,
+  "extension_primary_separation_verified": true,
+  "figures": [
+    {
+      "name": "Fig_8",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "d3dd10ecec8bc112fd33c635a56f68a28cf577ae496c4acb79c1bf940e69d04e"
+    },
+    {
+      "name": "Fig_S20",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "07385414d9e4e14495606efc3b397ac394c74b300e81092cf546a77100d6690c"
+    },
+    {
+      "name": "Fig_S21",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "eddd4dccc1be9b62f3cb3e8a3761050c4e99272dbd3ab2fc04d221021ecff25d"
+    },
+    {
+      "name": "Fig_S22",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "9b48287eef223792fe221dce0d63af3380b6cd954ec7d94d891eb81fa0876a6c"
+    }
+  ],
+  "documents": {
+    "main.tex": {
+      "existing_bytes_preserved": true,
+      "no_new_float_or_reference_errors": true,
+      "existing_float_warnings_pt": [
+        "18.95483"
+      ]
+    },
+    "suplemental.tex": {
+      "existing_bytes_preserved": true,
+      "no_new_float_or_reference_errors": true,
+      "existing_float_warnings_pt": []
+    }
+  },
+  "new_simulations": 0,
+  "new_training": 0,
+  "script_sha256": {
+    "assemble_documents.py": "7f7e9f95ccb8fdcfad7a45e8ce569e237fafe64b045d01bae7150ec3b7045d78",
+    "plot_figures.py": "9136979899a9068607e500920d1c55ccd2c49dff91b4ed83786ceeeb0c9ffc72",
+    "prepare_data.py": "5be789c3ac28d22dc605b94f80d85c5b80b607ed0dd1f9f1fc3824cb0eb33c36",
+    "verify_data.py": "3ffdb5d98ce2e4787792c6374d0516bac1f84d7d7c60adbba646bc3f4514a6b4"
+  }
+}

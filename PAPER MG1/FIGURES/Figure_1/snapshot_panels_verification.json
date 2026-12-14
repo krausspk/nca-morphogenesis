@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "panels": "abcdef",
+  "snapshot_times": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "actual_grid": [
+    24,
+    24
+  ],
+  "binary_masks_independently_recomputed": true,
+  "organizer_location": [
+    12,
+    12
+  ],
+  "organizer_marker": "orange outline at t0 only",
+  "d_all_visible_states_white": true,
+  "e_target_Hamming": [
+    20,
+    21,
+    10,
+    0,
+    0
+  ],
+  "e_target_exact_from_shown_t30": true,
+  "early_snapshots_not_microscopic_convergence": true,
+  "vector_only": true,
+  "figure_sha256": "85104f3f60e7f122d8b8de16ac38558c3a498489e6acea3b158e0b40416959db",
+  "paper_sha256": "175c38ea35d7cc2d604816805e5a3a43bfe3a5521c4d03986dd22d8c403e0120",
+  "paper_pages": 8,
+  "visual_QA": "Full-resolution figure and compiled page8 inspected; Poppler and PyMuPDF renders; no clipped content or oversized float"
+}

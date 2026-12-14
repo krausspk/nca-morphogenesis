@@ -1,0 +1,91 @@
+{
+  "two_runs": {
+    "R1": {
+      "weight_seed": 205700,
+      "training_seed": 205720
+    },
+    "R2": {
+      "weight_seed": 206700,
+      "training_seed": 206720
+    }
+  },
+  "initialization": "fresh SteerableNCA(B) constructor for ALL parameters; no older weights loaded",
+  "validation_seed": 205730,
+  "test_seed": 205740,
+  "sigma_mixture": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "sigma_training": [
+    0,
+    5,
+    10
+  ],
+  "lr": 0.001,
+  "batch": 8,
+  "clip": 1,
+  "early_times": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late_times": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "loss_weights": [
+    0.5,
+    0.5
+  ],
+  "full_BPTT": 128,
+  "pilot_updates": 2000,
+  "max_updates_per_run": 4000,
+  "validation_every": 500,
+  "resource_gate": "One same checkpoint <=2000 has formed48 sigma0>=8/32 AND sigma5>=1/32; formed, not continuous.",
+  "target_eligibility": "continuous0=32/32 on fixed validation",
+  "eligible_rank": [
+    "continuous10",
+    "continuous5",
+    "formed48_10",
+    "formed48_5",
+    "earlier_update",
+    "R1_before_R2"
+  ],
+  "fallback_rank": [
+    "continuous0",
+    "formed48_0",
+    "continuous10",
+    "continuous5",
+    "earlier_update",
+    "R1_before_R2"
+  ],
+  "validation_samples": 32,
+  "validation_sigmas": [
+    0,
+    5,
+    10
+  ],
+  "test_samples": 64,
+  "test_sigmas": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "test_horizon": 256,
+  "max_dry_updates": 3,
+  "max_seconds_per_update": 0.25,
+  "max_allocated_mib": 2048,
+  "no_test_based_selection": true,
+  "glyph": "J",
+  "ink": 21,
+  "comparison": "Same weight and data seeds as Task20; only target glyph differs; archived F metrics, no F checkpoint loaded",
+  "reference_metrics": "reference_F_Task20.json",
+  "paired_F_J_initializations": true
+}

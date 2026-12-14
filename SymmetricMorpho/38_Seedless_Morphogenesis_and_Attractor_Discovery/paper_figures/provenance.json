@@ -1,0 +1,10 @@
+{
+  "figure_data_sha256": "174587744e7ffd8a464458fade12953bea576f35838dc3aaad69589847398ba4",
+  "code_sha256": "0a7f2d6f033a4530bbf7eafe4a13bd73990365b3711616502093e046e6309104",
+  "width_mm": 180,
+  "PNG_dpi": 360,
+  "atlas": "screenfloat32 canonical translations, counts all1120",
+  "trajectories": "selectedfloat64 replays absolute coordinates, t0..10000, no marker",
+  "embedding": "joint rawcomponentRMS, samefieldsforall seeds andPCA",
+  "recommended": "A atlasfirst"
+}

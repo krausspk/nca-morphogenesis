@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "review": "Manual visual review of full-resolution exports and final Poppler PDF renders at150dpi, 180mm width",
+  "checks": [
+    "No text overlaps or clipped labels",
+    "Fixed-basis PCA zooms labeled, truthful F0/W overviews retained",
+    "Snapshots contiguous through one fixed periodic display cut, absolute tick labels retained",
+    "Pulse H+ and ordinary states visually distinct",
+    "Matched time axes, true individual endpoints, finite-horizon annotations",
+    "Local PCA limited explained variance stated"
+  ],
+  "PDF_sha256": {
+    "Fig39_A_local_PCA.pdf": "c7d396bcd1d0345929ebe412402d64b72e5482d4d0eac38f231a87366bb3acc5",
+    "Fig39_A_trajectories.pdf": "c4a8d2d79a301d85b69afe1dcf7e386d62776214b33b8daf460bb71c6356c001",
+    "Fig39_B_parameter_maps.pdf": "d0849223d0f7cdc03b5a0a6e042126af8e9857551d8616f9d17d7565577f6004"
+  },
+  "previews": [
+    "A_150dpi.png",
+    "B_150dpi.png",
+    "local_PCA_150dpi.png"
+  ]
+}

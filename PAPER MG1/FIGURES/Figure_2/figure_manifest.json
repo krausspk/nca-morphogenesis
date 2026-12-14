@@ -1,0 +1,27 @@
+{
+  "width_mm": 180,
+  "panels": "(a),(b),...",
+  "source_archive_sha256": "3817ec2d58b57cd028d3496b850cf5f3dab718bba115db4d5dc07d51cd1e9cf8",
+  "outputs": {
+    "Fig_2.pdf": "49305855b80ee24c9d783448d75f837c200d1804b597af2cf50046f830419947",
+    "Fig_2.png": "b4c04365a2e8b9279fc4dfd370a6af915ee19daca6cda6666e7669bc39d18e35",
+    "Fig_2.svg": "1995d1bb7404a2cea9835eba84124bd0dc86b4b3759bd5e898061c4b2f9f04e2",
+    "supplementary\\Fig_S1.pdf": "48b43aa30f91629aca95f8a0148c2aff93b3728000610706dba20e42f81963f3",
+    "supplementary\\Fig_S1.png": "212c07206a850086bb06d5df8b64c6622f35e9a46be11da43cbf9aaada7bd201",
+    "supplementary\\Fig_S1.svg": "e59634509abab068ba5d23bc1cc3b6733a489d9b105b50a3ed294ee890766a64",
+    "supplementary\\Fig_S2.pdf": "19c07886005e0129194fd4f345cfc0663bfddf46d427b9577c3bbbc4c07f596b",
+    "supplementary\\Fig_S2.png": "c90bca75a890c15fefaf7ab391594d0a0d0081b9d8fa39e8e0fa796e4db9718a",
+    "supplementary\\Fig_S2.svg": "19872f0787d0e65bb46c884079a670b2847bfef40effd1eda7cf157adfe92204",
+    "supplementary\\Fig_S3.pdf": "f73c02bfc3441b1df595e4d021ae66c9f295ba8fea5a48ea94e76f960a3417dd",
+    "supplementary\\Fig_S3.png": "2de845b164b8b4321329fd764611f25bfe331db1ef7ffcc7f233e7cc24706b91",
+    "supplementary\\Fig_S3.svg": "859c7aa7f385e7f149e707c5263445c832535c079c25db1165838d54ab75cb76",
+    "supplementary\\Fig_S4.pdf": "8ecb3d7864910459f67fc153eb48e9f3216f3ef4a5183641590db8f000b2a651",
+    "supplementary\\Fig_S4.png": "bdf473aa3a640677a19f9aa01ea188a4ef81c0b1cddd27fdb1ad724795d52958",
+    "supplementary\\Fig_S4.svg": "39b61f35ae719ff7d4a9873b2c44aab112a9e7e0ce78332d09bf319728d1b6d3",
+    "supplementary\\Fig_S5.pdf": "65fe07ca3bfdff65b83b94c1180ddfc478f608316a52fe9f0e6714539fcd0df1",
+    "supplementary\\Fig_S5.png": "e25a318e5630fd6de132ffc053f1110180cdc1975eef7f269d65eba196e27b72",
+    "supplementary\\Fig_S5.svg": "c3415d850582c94c9c2b86e3a7fcb13edf3db421809790259c9dd381a52cc490"
+  },
+  "all_original_measurements": true,
+  "no_simulation_or_fit_in_plotting": true
+}

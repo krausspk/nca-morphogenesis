@@ -1,0 +1,36 @@
+{
+  "illustrative_pair": 0,
+  "independent_pairs": 64,
+  "initial_sigma_h": 0.05,
+  "theta": 0,
+  "units": "cellwise16D Euclidean norm, not component RMS",
+  "first_neighbors_order": [
+    "East",
+    "West",
+    "North",
+    "South"
+  ],
+  "first_neighbors_mean": [
+    0.5582873057781779,
+    0.977256988538018,
+    0.619505566112158,
+    0.371586771802025
+  ],
+  "first_neighbors_SD": [
+    0.028933879625721387,
+    0.02102757706285914,
+    0.01476027630823226,
+    0.011483050224678836
+  ],
+  "outside_cone_exact_max": 0.0,
+  "root_white_count": 556,
+  "root_white_hidden_count_eta1e3": 375,
+  "root_energy_fraction_within_one_of_F": 0.9578760088965388,
+  "root_D_range": [
+    4.424316508618158e-06,
+    19.496584708287948
+  ],
+  "root_reference": "Task35 exact stored F[0],W",
+  "archive_SHA256": "30829a6278e0d094c21aee5769fa19685d25fdd9f2a7195bad1da5b60bcf9d9b",
+  "spatial_prediction_checks": 12
+}

@@ -1,0 +1,1538 @@
+[
+  {
+    "sigma": 0,
+    "organism": 0,
+    "data_seed": 241000,
+    "z_seed": 242000,
+    "seed_position": 231,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 1,
+    "data_seed": 241001,
+    "z_seed": 242001,
+    "seed_position": 138,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 2,
+    "data_seed": 241002,
+    "z_seed": 242002,
+    "seed_position": 252,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 3,
+    "data_seed": 241003,
+    "z_seed": 242003,
+    "seed_position": 118,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 4,
+    "data_seed": 241004,
+    "z_seed": 242004,
+    "seed_position": 169,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 5,
+    "data_seed": 241005,
+    "z_seed": 242005,
+    "seed_position": 199,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 6,
+    "data_seed": 241006,
+    "z_seed": 242006,
+    "seed_position": 554,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 7,
+    "data_seed": 241007,
+    "z_seed": 242007,
+    "seed_position": 462,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 8,
+    "data_seed": 241008,
+    "z_seed": 242008,
+    "seed_position": 31,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 9,
+    "data_seed": 241009,
+    "z_seed": 242009,
+    "seed_position": 424,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 10,
+    "data_seed": 241010,
+    "z_seed": 242010,
+    "seed_position": 176,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 11,
+    "data_seed": 241011,
+    "z_seed": 242011,
+    "seed_position": 374,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 12,
+    "data_seed": 241012,
+    "z_seed": 242012,
+    "seed_position": 481,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 13,
+    "data_seed": 241013,
+    "z_seed": 242013,
+    "seed_position": 561,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 14,
+    "data_seed": 241014,
+    "z_seed": 242014,
+    "seed_position": 475,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 15,
+    "data_seed": 241015,
+    "z_seed": 242015,
+    "seed_position": 377,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 16,
+    "data_seed": 241016,
+    "z_seed": 242016,
+    "seed_position": 27,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 17,
+    "data_seed": 241017,
+    "z_seed": 242017,
+    "seed_position": 91,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 18,
+    "data_seed": 241018,
+    "z_seed": 242018,
+    "seed_position": 291,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 19,
+    "data_seed": 241019,
+    "z_seed": 242019,
+    "seed_position": 36,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 20,
+    "data_seed": 241020,
+    "z_seed": 242020,
+    "seed_position": 342,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 21,
+    "data_seed": 241021,
+    "z_seed": 242021,
+    "seed_position": 192,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 22,
+    "data_seed": 241022,
+    "z_seed": 242022,
+    "seed_position": 48,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 23,
+    "data_seed": 241023,
+    "z_seed": 242023,
+    "seed_position": 429,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 24,
+    "data_seed": 241024,
+    "z_seed": 242024,
+    "seed_position": 111,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 25,
+    "data_seed": 241025,
+    "z_seed": 242025,
+    "seed_position": 196,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 26,
+    "data_seed": 241026,
+    "z_seed": 242026,
+    "seed_position": 257,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 27,
+    "data_seed": 241027,
+    "z_seed": 242027,
+    "seed_position": 537,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 28,
+    "data_seed": 241028,
+    "z_seed": 242028,
+    "seed_position": 523,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 29,
+    "data_seed": 241029,
+    "z_seed": 242029,
+    "seed_position": 302,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 30,
+    "data_seed": 241030,
+    "z_seed": 242030,
+    "seed_position": 439,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 31,
+    "data_seed": 241031,
+    "z_seed": 242031,
+    "seed_position": 40,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 32,
+    "data_seed": 241032,
+    "z_seed": 242032,
+    "seed_position": 306,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 33,
+    "data_seed": 241033,
+    "z_seed": 242033,
+    "seed_position": 95,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 34,
+    "data_seed": 241034,
+    "z_seed": 242034,
+    "seed_position": 235,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 35,
+    "data_seed": 241035,
+    "z_seed": 242035,
+    "seed_position": 25,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 36,
+    "data_seed": 241036,
+    "z_seed": 242036,
+    "seed_position": 224,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 37,
+    "data_seed": 241037,
+    "z_seed": 242037,
+    "seed_position": 243,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 38,
+    "data_seed": 241038,
+    "z_seed": 242038,
+    "seed_position": 347,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 39,
+    "data_seed": 241039,
+    "z_seed": 242039,
+    "seed_position": 357,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 40,
+    "data_seed": 241040,
+    "z_seed": 242040,
+    "seed_position": 513,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 41,
+    "data_seed": 241041,
+    "z_seed": 242041,
+    "seed_position": 401,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 42,
+    "data_seed": 241042,
+    "z_seed": 242042,
+    "seed_position": 406,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 43,
+    "data_seed": 241043,
+    "z_seed": 242043,
+    "seed_position": 150,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 44,
+    "data_seed": 241044,
+    "z_seed": 242044,
+    "seed_position": 209,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 45,
+    "data_seed": 241045,
+    "z_seed": 242045,
+    "seed_position": 37,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 46,
+    "data_seed": 241046,
+    "z_seed": 242046,
+    "seed_position": 32,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 47,
+    "data_seed": 241047,
+    "z_seed": 242047,
+    "seed_position": 463,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 48,
+    "data_seed": 241048,
+    "z_seed": 242048,
+    "seed_position": 494,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 49,
+    "data_seed": 241049,
+    "z_seed": 242049,
+    "seed_position": 266,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 50,
+    "data_seed": 241050,
+    "z_seed": 242050,
+    "seed_position": 82,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 51,
+    "data_seed": 241051,
+    "z_seed": 242051,
+    "seed_position": 427,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 52,
+    "data_seed": 241052,
+    "z_seed": 242052,
+    "seed_position": 303,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 53,
+    "data_seed": 241053,
+    "z_seed": 242053,
+    "seed_position": 104,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 54,
+    "data_seed": 241054,
+    "z_seed": 242054,
+    "seed_position": 105,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 55,
+    "data_seed": 241055,
+    "z_seed": 242055,
+    "seed_position": 296,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 56,
+    "data_seed": 241056,
+    "z_seed": 242056,
+    "seed_position": 155,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 57,
+    "data_seed": 241057,
+    "z_seed": 242057,
+    "seed_position": 296,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 58,
+    "data_seed": 241058,
+    "z_seed": 242058,
+    "seed_position": 334,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 59,
+    "data_seed": 241059,
+    "z_seed": 242059,
+    "seed_position": 106,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 60,
+    "data_seed": 241060,
+    "z_seed": 242060,
+    "seed_position": 53,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 61,
+    "data_seed": 241061,
+    "z_seed": 242061,
+    "seed_position": 538,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 62,
+    "data_seed": 241062,
+    "z_seed": 242062,
+    "seed_position": 298,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 63,
+    "data_seed": 241063,
+    "z_seed": 242063,
+    "seed_position": 562,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 64,
+    "data_seed": 241064,
+    "z_seed": 242064,
+    "seed_position": 463,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 65,
+    "data_seed": 241065,
+    "z_seed": 242065,
+    "seed_position": 318,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 66,
+    "data_seed": 241066,
+    "z_seed": 242066,
+    "seed_position": 26,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 67,
+    "data_seed": 241067,
+    "z_seed": 242067,
+    "seed_position": 111,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 68,
+    "data_seed": 241068,
+    "z_seed": 242068,
+    "seed_position": 289,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 69,
+    "data_seed": 241069,
+    "z_seed": 242069,
+    "seed_position": 565,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 70,
+    "data_seed": 241070,
+    "z_seed": 242070,
+    "seed_position": 394,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 71,
+    "data_seed": 241071,
+    "z_seed": 242071,
+    "seed_position": 104,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 72,
+    "data_seed": 241072,
+    "z_seed": 242072,
+    "seed_position": 102,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 73,
+    "data_seed": 241073,
+    "z_seed": 242073,
+    "seed_position": 465,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 74,
+    "data_seed": 241074,
+    "z_seed": 242074,
+    "seed_position": 217,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 75,
+    "data_seed": 241075,
+    "z_seed": 242075,
+    "seed_position": 546,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 76,
+    "data_seed": 241076,
+    "z_seed": 242076,
+    "seed_position": 452,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 77,
+    "data_seed": 241077,
+    "z_seed": 242077,
+    "seed_position": 564,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 78,
+    "data_seed": 241078,
+    "z_seed": 242078,
+    "seed_position": 289,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 79,
+    "data_seed": 241079,
+    "z_seed": 242079,
+    "seed_position": 325,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 80,
+    "data_seed": 241080,
+    "z_seed": 242080,
+    "seed_position": 517,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 81,
+    "data_seed": 241081,
+    "z_seed": 242081,
+    "seed_position": 431,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 82,
+    "data_seed": 241082,
+    "z_seed": 242082,
+    "seed_position": 377,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 83,
+    "data_seed": 241083,
+    "z_seed": 242083,
+    "seed_position": 497,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 84,
+    "data_seed": 241084,
+    "z_seed": 242084,
+    "seed_position": 271,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 85,
+    "data_seed": 241085,
+    "z_seed": 242085,
+    "seed_position": 539,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 86,
+    "data_seed": 241086,
+    "z_seed": 242086,
+    "seed_position": 104,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 87,
+    "data_seed": 241087,
+    "z_seed": 242087,
+    "seed_position": 239,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 88,
+    "data_seed": 241088,
+    "z_seed": 242088,
+    "seed_position": 513,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 89,
+    "data_seed": 241089,
+    "z_seed": 242089,
+    "seed_position": 392,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 90,
+    "data_seed": 241090,
+    "z_seed": 242090,
+    "seed_position": 159,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 91,
+    "data_seed": 241091,
+    "z_seed": 242091,
+    "seed_position": 104,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 92,
+    "data_seed": 241092,
+    "z_seed": 242092,
+    "seed_position": 168,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 93,
+    "data_seed": 241093,
+    "z_seed": 242093,
+    "seed_position": 284,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 94,
+    "data_seed": 241094,
+    "z_seed": 242094,
+    "seed_position": 460,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 95,
+    "data_seed": 241095,
+    "z_seed": 242095,
+    "seed_position": 279,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 96,
+    "data_seed": 241096,
+    "z_seed": 242096,
+    "seed_position": 140,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 97,
+    "data_seed": 241097,
+    "z_seed": 242097,
+    "seed_position": 104,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 98,
+    "data_seed": 241098,
+    "z_seed": 242098,
+    "seed_position": 250,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 99,
+    "data_seed": 241099,
+    "z_seed": 242099,
+    "seed_position": 533,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 100,
+    "data_seed": 241100,
+    "z_seed": 242100,
+    "seed_position": 411,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 101,
+    "data_seed": 241101,
+    "z_seed": 242101,
+    "seed_position": 566,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 102,
+    "data_seed": 241102,
+    "z_seed": 242102,
+    "seed_position": 367,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 103,
+    "data_seed": 241103,
+    "z_seed": 242103,
+    "seed_position": 165,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 104,
+    "data_seed": 241104,
+    "z_seed": 242104,
+    "seed_position": 383,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 105,
+    "data_seed": 241105,
+    "z_seed": 242105,
+    "seed_position": 539,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 106,
+    "data_seed": 241106,
+    "z_seed": 242106,
+    "seed_position": 143,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 107,
+    "data_seed": 241107,
+    "z_seed": 242107,
+    "seed_position": 201,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 108,
+    "data_seed": 241108,
+    "z_seed": 242108,
+    "seed_position": 486,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 109,
+    "data_seed": 241109,
+    "z_seed": 242109,
+    "seed_position": 249,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 110,
+    "data_seed": 241110,
+    "z_seed": 242110,
+    "seed_position": 333,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 111,
+    "data_seed": 241111,
+    "z_seed": 242111,
+    "seed_position": 303,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 112,
+    "data_seed": 241112,
+    "z_seed": 242112,
+    "seed_position": 89,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 113,
+    "data_seed": 241113,
+    "z_seed": 242113,
+    "seed_position": 423,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 114,
+    "data_seed": 241114,
+    "z_seed": 242114,
+    "seed_position": 437,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 115,
+    "data_seed": 241115,
+    "z_seed": 242115,
+    "seed_position": 108,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 116,
+    "data_seed": 241116,
+    "z_seed": 242116,
+    "seed_position": 314,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 117,
+    "data_seed": 241117,
+    "z_seed": 242117,
+    "seed_position": 156,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 118,
+    "data_seed": 241118,
+    "z_seed": 242118,
+    "seed_position": 282,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 119,
+    "data_seed": 241119,
+    "z_seed": 242119,
+    "seed_position": 539,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 120,
+    "data_seed": 241120,
+    "z_seed": 242120,
+    "seed_position": 132,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 121,
+    "data_seed": 241121,
+    "z_seed": 242121,
+    "seed_position": 191,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 122,
+    "data_seed": 241122,
+    "z_seed": 242122,
+    "seed_position": 490,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 123,
+    "data_seed": 241123,
+    "z_seed": 242123,
+    "seed_position": 481,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 124,
+    "data_seed": 241124,
+    "z_seed": 242124,
+    "seed_position": 445,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 125,
+    "data_seed": 241125,
+    "z_seed": 242125,
+    "seed_position": 514,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 126,
+    "data_seed": 241126,
+    "z_seed": 242126,
+    "seed_position": 378,
+    "phi": 0
+  },
+  {
+    "sigma": 0,
+    "organism": 127,
+    "data_seed": 241127,
+    "z_seed": 242127,
+    "seed_position": 122,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 0,
+    "data_seed": 243000,
+    "z_seed": 244000,
+    "seed_position": 310,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 1,
+    "data_seed": 243001,
+    "z_seed": 244001,
+    "seed_position": 415,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 2,
+    "data_seed": 243002,
+    "z_seed": 244002,
+    "seed_position": 78,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 3,
+    "data_seed": 243003,
+    "z_seed": 244003,
+    "seed_position": 409,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 4,
+    "data_seed": 243004,
+    "z_seed": 244004,
+    "seed_position": 27,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 5,
+    "data_seed": 243005,
+    "z_seed": 244005,
+    "seed_position": 42,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 6,
+    "data_seed": 243006,
+    "z_seed": 244006,
+    "seed_position": 185,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 7,
+    "data_seed": 243007,
+    "z_seed": 244007,
+    "seed_position": 89,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 8,
+    "data_seed": 243008,
+    "z_seed": 244008,
+    "seed_position": 358,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 9,
+    "data_seed": 243009,
+    "z_seed": 244009,
+    "seed_position": 569,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 10,
+    "data_seed": 243010,
+    "z_seed": 244010,
+    "seed_position": 403,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 11,
+    "data_seed": 243011,
+    "z_seed": 244011,
+    "seed_position": 31,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 12,
+    "data_seed": 243012,
+    "z_seed": 244012,
+    "seed_position": 502,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 13,
+    "data_seed": 243013,
+    "z_seed": 244013,
+    "seed_position": 533,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 14,
+    "data_seed": 243014,
+    "z_seed": 244014,
+    "seed_position": 297,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 15,
+    "data_seed": 243015,
+    "z_seed": 244015,
+    "seed_position": 109,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 16,
+    "data_seed": 243016,
+    "z_seed": 244016,
+    "seed_position": 379,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 17,
+    "data_seed": 243017,
+    "z_seed": 244017,
+    "seed_position": 38,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 18,
+    "data_seed": 243018,
+    "z_seed": 244018,
+    "seed_position": 248,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 19,
+    "data_seed": 243019,
+    "z_seed": 244019,
+    "seed_position": 567,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 20,
+    "data_seed": 243020,
+    "z_seed": 244020,
+    "seed_position": 237,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 21,
+    "data_seed": 243021,
+    "z_seed": 244021,
+    "seed_position": 246,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 22,
+    "data_seed": 243022,
+    "z_seed": 244022,
+    "seed_position": 15,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 23,
+    "data_seed": 243023,
+    "z_seed": 244023,
+    "seed_position": 177,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 24,
+    "data_seed": 243024,
+    "z_seed": 244024,
+    "seed_position": 555,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 25,
+    "data_seed": 243025,
+    "z_seed": 244025,
+    "seed_position": 258,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 26,
+    "data_seed": 243026,
+    "z_seed": 244026,
+    "seed_position": 336,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 27,
+    "data_seed": 243027,
+    "z_seed": 244027,
+    "seed_position": 402,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 28,
+    "data_seed": 243028,
+    "z_seed": 244028,
+    "seed_position": 533,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 29,
+    "data_seed": 243029,
+    "z_seed": 244029,
+    "seed_position": 84,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 30,
+    "data_seed": 243030,
+    "z_seed": 244030,
+    "seed_position": 344,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 31,
+    "data_seed": 243031,
+    "z_seed": 244031,
+    "seed_position": 177,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 32,
+    "data_seed": 243032,
+    "z_seed": 244032,
+    "seed_position": 281,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 33,
+    "data_seed": 243033,
+    "z_seed": 244033,
+    "seed_position": 569,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 34,
+    "data_seed": 243034,
+    "z_seed": 244034,
+    "seed_position": 289,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 35,
+    "data_seed": 243035,
+    "z_seed": 244035,
+    "seed_position": 171,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 36,
+    "data_seed": 243036,
+    "z_seed": 244036,
+    "seed_position": 504,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 37,
+    "data_seed": 243037,
+    "z_seed": 244037,
+    "seed_position": 462,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 38,
+    "data_seed": 243038,
+    "z_seed": 244038,
+    "seed_position": 550,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 39,
+    "data_seed": 243039,
+    "z_seed": 244039,
+    "seed_position": 78,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 40,
+    "data_seed": 243040,
+    "z_seed": 244040,
+    "seed_position": 521,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 41,
+    "data_seed": 243041,
+    "z_seed": 244041,
+    "seed_position": 523,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 42,
+    "data_seed": 243042,
+    "z_seed": 244042,
+    "seed_position": 471,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 43,
+    "data_seed": 243043,
+    "z_seed": 244043,
+    "seed_position": 512,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 44,
+    "data_seed": 243044,
+    "z_seed": 244044,
+    "seed_position": 508,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 45,
+    "data_seed": 243045,
+    "z_seed": 244045,
+    "seed_position": 407,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 46,
+    "data_seed": 243046,
+    "z_seed": 244046,
+    "seed_position": 254,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 47,
+    "data_seed": 243047,
+    "z_seed": 244047,
+    "seed_position": 327,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 48,
+    "data_seed": 243048,
+    "z_seed": 244048,
+    "seed_position": 452,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 49,
+    "data_seed": 243049,
+    "z_seed": 244049,
+    "seed_position": 3,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 50,
+    "data_seed": 243050,
+    "z_seed": 244050,
+    "seed_position": 68,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 51,
+    "data_seed": 243051,
+    "z_seed": 244051,
+    "seed_position": 345,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 52,
+    "data_seed": 243052,
+    "z_seed": 244052,
+    "seed_position": 21,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 53,
+    "data_seed": 243053,
+    "z_seed": 244053,
+    "seed_position": 438,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 54,
+    "data_seed": 243054,
+    "z_seed": 244054,
+    "seed_position": 357,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 55,
+    "data_seed": 243055,
+    "z_seed": 244055,
+    "seed_position": 519,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 56,
+    "data_seed": 243056,
+    "z_seed": 244056,
+    "seed_position": 539,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 57,
+    "data_seed": 243057,
+    "z_seed": 244057,
+    "seed_position": 72,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 58,
+    "data_seed": 243058,
+    "z_seed": 244058,
+    "seed_position": 345,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 59,
+    "data_seed": 243059,
+    "z_seed": 244059,
+    "seed_position": 253,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 60,
+    "data_seed": 243060,
+    "z_seed": 244060,
+    "seed_position": 516,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 61,
+    "data_seed": 243061,
+    "z_seed": 244061,
+    "seed_position": 177,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 62,
+    "data_seed": 243062,
+    "z_seed": 244062,
+    "seed_position": 493,
+    "phi": 0
+  },
+  {
+    "sigma": 10,
+    "organism": 63,
+    "data_seed": 243063,
+    "z_seed": 244063,
+    "seed_position": 442,
+    "phi": 0
+  }
+]

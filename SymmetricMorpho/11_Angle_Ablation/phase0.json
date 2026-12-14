@@ -1,0 +1,41 @@
+{
+  "A": {
+    "parameters": 5282,
+    "functional_parameters": 5282,
+    "angle_output_gradient": 0.0007178428932093084,
+    "initial_sha256": "700c0cedeb13434cb64ecd5ab2e7da2dc3cbbcaef1ec5cb70f0f40b77d1f25a7",
+    "graph_eager_bitwise": true,
+    "resume_bitwise": true
+  },
+  "B": {
+    "parameters": 5282,
+    "functional_parameters": 5217,
+    "angle_output_gradient": 0.0,
+    "initial_sha256": "700c0cedeb13434cb64ecd5ab2e7da2dc3cbbcaef1ec5cb70f0f40b77d1f25a7",
+    "graph_eager_bitwise": true,
+    "resume_bitwise": true
+  },
+  "C": {
+    "parameters": 5282,
+    "functional_parameters": 5217,
+    "angle_output_gradient": 0.0,
+    "initial_sha256": "700c0cedeb13434cb64ecd5ab2e7da2dc3cbbcaef1ec5cb70f0f40b77d1f25a7",
+    "graph_eager_bitwise": true,
+    "resume_bitwise": true
+  },
+  "C_uniform": {
+    "n": 73728,
+    "ks_discrepancy": 0.003416875998179081,
+    "resultant": 0.003024254459887743
+  },
+  "smoke": {
+    "updates": 50,
+    "seconds": 1.666893554996932,
+    "seconds_per_update": 0.03333787109993864,
+    "peak_allocated_mib": 316.76708984375,
+    "peak_reserved_mib": 832.0,
+    "gpu": "NVIDIA GeForce GTX TITAN X",
+    "torch": "2.5.1+cu118",
+    "proceed": true
+  }
+}

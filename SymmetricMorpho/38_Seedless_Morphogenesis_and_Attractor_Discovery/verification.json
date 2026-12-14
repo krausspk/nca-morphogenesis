@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "code_sha256": "0d49d932bbfb1e450a6062654b3e267a2768f78eb394ce2e42bbcbce37b87783",
+  "old_manifest_entries_unchanged": 1336,
+  "all1120_exact_starts_regenerated": true,
+  "all_condition_sizes_verified": true,
+  "no_explicit_seed": "Only iid draws or translation-equivariant filtering/channelmixing; generation source and exact seeds audited, no location selection or rejection",
+  "filter_checks": [
+    {
+      "ell": 1,
+      "filter_variance": 0.0795939346955383,
+      "theoretical_neighbor_correlation": 0.7786396715061377,
+      "shift_equivariance_error": 1.3322676295501878e-15
+    },
+    {
+      "ell": 2,
+      "filter_variance": 0.019894368150228974,
+      "theoretical_neighbor_correlation": 0.9394130628134759,
+      "shift_equivariance_error": 1.1102230246251565e-15
+    }
+  ],
+  "root_residual_RMS": {
+    "W": 2.0733247781937857e-15,
+    "F0": 1.2160745037110801e-18
+  },
+  "translation_controls": 576,
+  "synthetic_two_F_union_and_fragment_controls": true,
+  "screen_final32_mask_frames": 35840,
+  "screen_GPU_endpoint_metric_max_abs": 0.0,
+  "screen_GPU_endpoint_masks_exact": true,
+  "confirmed_final32_mask_frames": 1536,
+  "NumPy_original_one_step_max_abs": 2.1649348980190553e-15,
+  "confirmed_initial_arrays_exact": true,
+  "precision_replays": 48,
+  "figures_linked_to_actual_states": true,
+  "joint_MDS_distances_and_stress_checked": true,
+  "source_keys_inspected": true,
+  "final_deliverables_checked": true,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/38_Seedless_Morphogenesis_and_Attractor_Discovery",
+    "free_bytes": 1567170277376,
+    "output_bytes": 138314950,
+    "inodes_free": 98303515
+  }
+}

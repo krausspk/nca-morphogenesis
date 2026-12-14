@@ -1,0 +1,109 @@
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{Fig_7.pdf}
+\captionsetup{font=small,singlelinecheck=false}
+\caption{\textbf{Spontaneous spatial organization without an organizer.}
+The learned medium organizes random initial fields into spatial patterns
+without a designated organizer.
+\textbf{(a)} Examples show three outcomes: return to white tissue, formation
+of a stationary pattern, and persistent dynamics.
+\textbf{(b)} The outcome depends on the starting state. Stronger fluctuations
+often generate patterns, whereas perturbations around mature white tissue
+return to white.
+\textbf{(c)} Horizontal stripes dominate the repertoire, accompanied by
+irregular arrangements and small localized structures. The target F does
+not reappear as an isolated, exact pattern.
+\textbf{(d)} Microscopic activity distinguishes settled patterns from
+ongoing dynamics. These selected examples illustrate possible behaviors
+rather than their relative frequencies. The trained rules thus support a
+broader repertoire of self-organization than the target prescribed during
+training, while the preferred orientation remains externally specified.
+Further examples and numerical details are provided in Supplementary
+Figures~S17--S19.}
+\label{fig:spontaneous_morphogenesis}
+\end{figure}
+
+% Supplement additions
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio,page=1]{Fig_S17.pdf}
+\caption{\textbf{Complete repertoire of screening endpoint masks.}
+All 109 classes modulo periodic translations are shown across four pages,
+in catalog order with class IDs and frequencies among 1120 endpoints.
+Each image is the archived canonical mask, displayed with the same fixed
+translation and full $24\times24$ geometry. Rotations and reflections are
+not identified. Separate $W$ and $F$ root references are not additional
+samples. Screening uses float32 on GPU and ends after 1024 or 4096 updates;
+classes include provisional stationary and unresolved endpoints. These
+are binary mask classes, not demonstrated stable attractors, and their
+pooled frequencies are not basin-volume estimates.}
+\label{fig:S17}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=2,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure S17 (continued).} Complete screening morphology atlas, page 2/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=3,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure S17 (continued).} Complete screening morphology atlas, page 3/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=4,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure S17 (continued).} Complete screening morphology atlas, page 4/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S18.pdf}
+\caption{\textbf{Dependence on the statistics of the initial field.}
+All 1120 starts are retained, with condition-specific sample sizes and
+float32 screening frequencies. Initial-field mean, variance, fraction
+outside $[-4,4]$, spatial-neighbor correlation and mean first-four-channel
+correlation are averaged over the actual stored fields. For W-centered
+controls these statistics include the W channel offsets. Spatial filters
+have widths 1/2; channel-correlated fields use correlation 0.5 in the first
+four channels. Only explicitly clipped controls truncate values at
+$\pm4$. Standardized fields are paired across noise levels within each
+family; clipping controls are paired with their Gaussian originals.
+Per-start statistics and pair IDs accompany the source data. Different
+initialization distributions must not be pooled into one basin-volume
+estimate. Screening stationarity is provisional: final-32-update step
+RMS $\leq10^{-6}$ and maximum component step $\leq10^{-4}$.}
+\label{fig:S18}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S19.pdf}
+\caption{\textbf{Long-term activity and numerical comparisons for all selected replays.}
+\textbf{(a)} Actual archived activity samples for all 48 purposively selected
+float64 CPU replays; blue/purple/orange denote W/stationary/open outcomes.
+Filled/open triangles mark zero/positive values below $10^{-20}$.
+\textbf{(b)} Every ID, noise level, final category and final-window metric.
+W/S/U denote 8 white, 7 stationary nonwhite and 33 unresolved cases.
+Maxima and accumulated mask changes refer to the final 32 outgoing
+updates. Strict stationarity requires both RMS $\leq10^{-10}$ and maximum
+component step $\leq10^{-8}$ throughout that window; all 33 open cases
+have late mask changes. ``d same'' compares binary masks at the same
+1024/4096-update horizon (3/48 differ); ``d end'' compares screening-end
+masks with the 10000-update endpoints (36/48 differ). GPU/CPU hardware
+and precision differ, and the latter comparison also changes duration;
+neither isolates precision causality. Selection is not representative
+sampling, and open dynamics does not establish cycles or chaos.}
+\label{fig:S19}
+\end{figure}

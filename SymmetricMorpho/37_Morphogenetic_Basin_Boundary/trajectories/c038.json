@@ -1,0 +1,49 @@
+{
+  "alpha": 0.38,
+  "outcome": "W",
+  "shift": null,
+  "horizon": 504,
+  "sensitivity": {
+    "loose": [
+      "W"
+    ],
+    "primary": [
+      "W"
+    ],
+    "strict": []
+  },
+  "first_persistent_mask": {
+    "W": 47,
+    "F0": null
+  },
+  "initial": {
+    "rms_W": 0.3675348882261123,
+    "rms_F0": 0.5996621860531306,
+    "hamming_W": 0,
+    "hamming_F0": 20,
+    "minimum_absolute_logit": 1.0406215800451328,
+    "interpolation_max_error": 0.0
+  },
+  "final": {
+    "rms_W": 2.2228876436832997e-11,
+    "rms_F0": 0.967197074279313,
+    "inf_W": 4.47769599176695e-10,
+    "inf_F0": 5.965545616167532,
+    "hamming_W": 0.0,
+    "hamming_F0": 20.0,
+    "step_rms": 1.0422702960299736e-12,
+    "margin_W": 11.903655492711216,
+    "margin_F0": -11.903655492924099,
+    "min_abs_logit": 11.903655492711216,
+    "mask_changes": 0.0,
+    "step_inf": 2.1597057475730708e-11
+  },
+  "last512": {
+    "mask_changes": 12,
+    "exact_mask_period_candidates": [],
+    "step_rms_min": 1.0422702960299736e-12,
+    "step_rms_max": 0.04541470202975073
+  },
+  "stationary_candidate": false,
+  "id": "c038"
+}

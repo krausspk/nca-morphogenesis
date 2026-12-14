@@ -1,0 +1,11 @@
+{
+  "activation_mean_symmetric_limit": 3.7083333333333335,
+  "hidden_log10_limits": [
+    -8.0,
+    1.0
+  ],
+  "logit_symmetric_limit": 0.8641928225755692,
+  "all_24_organisms": true,
+  "signs_separate": true,
+  "missing_not_imputed": true
+}

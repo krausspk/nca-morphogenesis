@@ -1,0 +1,70 @@
+{
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "times": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "dtype": "float64",
+  "theta": "identically0 and frozen",
+  "update": "original synchronous deterministic model.step; no ongoing perturbation",
+  "display": "binary logit>0; zero is white; original absolute row/column positions",
+  "d": {
+    "sigma": 0.05,
+    "seed": 380000,
+    "Task38_id": "r0000",
+    "organizer": false,
+    "black_counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "W_RMS_t40": 0.17459011209804826,
+    "W_RMS_t256": 5.74487461497677e-06
+  },
+  "e": {
+    "sigma": 0.05,
+    "seed": 380000,
+    "paired_with_d": true,
+    "organizer": [
+      12,
+      12
+    ],
+    "insertion": "add2 to channels0..3 only at t0",
+    "target_exact_t40": true,
+    "black_counts": [
+      0,
+      9,
+      20,
+      20,
+      20
+    ],
+    "Hamming_to_target": [
+      20,
+      21,
+      10,
+      0,
+      0
+    ]
+  },
+  "f": {
+    "sigma": 2,
+    "seed": 380011,
+    "Task38_id": "r0331",
+    "organizer": false,
+    "selection": "illustrative previously float64-confirmed stationary nonwhite Gaussian run; first confirmed such run at sigma>=2",
+    "black_counts": [
+      206,
+      212,
+      226,
+      245,
+      259
+    ],
+    "known_long_horizon": "Task38 stationary_nonwhite at10000; early snapshots need not yet be stationary"
+  },
+  "archived_replay_max_absolute_error": 1.4241940959891508e-12
+}

@@ -1,0 +1,2 @@
+Selected replays ['r0000', 'r0128', 'r0141'] atlas ['C000', 'C002', 'C003', 'C004', 'C005', 'C006', 'C007', 'C047', 'C095', 'C087']
+Prepared all1120 screens,109 masks,48 selected replays; no dynamics evaluated.

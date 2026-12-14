@@ -1,0 +1,10 @@
+{
+  "host": "research-gpu",
+  "python": "3.12.3",
+  "torch": "2.5.1+cu118",
+  "GPU": "NVIDIA GeForce GTX TITAN X",
+  "physical_GPU": 1,
+  "memory_free_bytes": 12663324672,
+  "disk_free_bytes": 1473025409024,
+  "free_inodes": 98237638
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "r0000",
+    "sigma": 0.05,
+    "family": "gaussian",
+    "final_category": "W",
+    "initial_black": 0
+  },
+  {
+    "id": "r0128",
+    "sigma": 0.2,
+    "family": "gaussian",
+    "final_category": "stationary_nonwhite",
+    "initial_black": 2
+  },
+  {
+    "id": "r0141",
+    "sigma": 0.2,
+    "family": "gaussian",
+    "final_category": "unresolved",
+    "initial_black": 0
+  }
+]

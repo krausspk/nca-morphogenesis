@@ -1,0 +1,38 @@
+# Task31 — Reproduzierbare Lebensdauerbeobachtung
+
+Ergebnis und Interpretation mit `epistemic_status`: [ERGEBNISSE.md](ERGEBNISSE.md).64 neue unabhängige Initialisierungen, originales Task20-F-R1, kein Training und keine Intervention. Der abgeschlossene Lauf endet auf Nutzerwunsch bei100.000; keine Millionenerweiterung.
+
+## Herkunft und Definitionen
+
+`Task31.md` enthält die unveränderte Aufgabe. `plan.json` und `seeds.json` wurden vor dem Versuch archiviert, `RUN_STARTED.json` bindet Plan- und Simulationscodehash. `organisms.json` enthält für jede ID0…63 den CUDA-Datenseed310000…310063, die ursprüngliche absolute Seedposition sowie Anfangszustandshashes. `model.py`, `protocol.py`, `targets.py` sind unveränderte Originalkopien aus Task20. CUDA-Generator und ursprüngliche Initialisierungsfunktion werden verwendet; die kanonische Darstellung ist seedrelativ mit Seed bei row0,col0 und v nach oben. Keine erneute Rotation. Die Orientierung ist homogen0° und bleibt in VarianteB unverändert.
+
+Formation = erste16 aufeinanderfolgende fehlerfreie vollständige576-Pixel-Masken. Formation-start und confirmation sind beide inklusive gespeicherte Zeitpunkte, also Endzeit−Startzeit=15. Lebenszeituhr startet bei confirmation. Fehler vor der bestätigten Formation sind kein Lebensdauerereignis. Event = erster Fehler danach, egal ob falsch schwarzer oder falsch weißer Pixel. Am Beobachtungsende intakte Organismen sind rechtszensiert. Nie gebildete Organismen würden separat aufgeführt und aus der konditionalen Überlebensanalyse ausgeschlossen; hier gibt es keine.
+
+## Daten
+
+- `lifetimes_raw.json`, `lifetimes.tsv`: alle64 Organismen, Formationsstart/-ende, Ereignis-/Zensierungsstatus, Zeitursprung und beobachtete Dauer, Fehlerfelder und ggf.Nachbeobachtung. Kein Event: first_error=−1, event=false; Reparatur-/Persistenz-/Ausbreitungsfelder dann nicht anwendbar und nicht als erfolgreiche Reparatur interpretieren.
+- `traces/part_*.npz`: lückenlose globale Zeit t0…100000 in maximal4096er-Blöcken; `t` (Zeit), `errors` (Zeit,64) int16, Anzahl falsch klassifizierter Pixel; `min_margin` (Zeit,64) float32, kleinste korrekte vorzeichenbezogene Logit-Marge; `min_location` (Zeit,64) int16, flacher kanonischer row-major-Index0…575. Binärer Readout: Logit>0. Eine Marge in Logit-Einheiten ist kein normierter16D-Abstand.
+- `checkpoints/state_*.npz`: vollständiges `h` (64,24,24,16), `logits` (64,24,24), `target` (24,24) und Zeit `t`. Nur0, Zweierpotenzen und erreichte Horizonte10.000/100.000. Diese sparsamen Zustände sind keine dichte Trajektorie. Seedzentrum ist in Rohdaten an der Toruskante; Bilder werden lediglich für die Darstellung um12 Zeilen/Spalten umgebrochen.
+- `hidden_summaries.npz`: `t` mit2132 Abtastzeiten; `step_RMS`, `drift_RMS` je(Zeit,64,3), Regionenreihenfolge alle576/schwarz20/weiß556. Schrittnorm ist RMS(h(t)−h(t−1)) pro Komponente, auch wenn t selbst nur alle10/100 Schritte gespeichert wird; nicht die Differenz zwischen zwei Abtastzeiten. Drift bezieht sich auf den vollständigen individuellen Bestätigungszustand, davor NaN. `region_mean16D` (Zeit,64,2,16), Mittelzustände der schwarzen/weißen Zielregion. Alle Einzelwerte erhalten; `hidden_ensemble.tsv` liefert Mittel und Stichproben-SD, ohne Zeitpunkte oder Zellen als unabhängige Organismen zu behandeln.
+- `life_windows.npz`: frühe16 Zustände nach Bestätigung und ggf.letzte16 intakte Zustände vor einem Ereignis, jeweils(64,16,24,24,16). Hier sind alle frühen Fenster vollständig, die späten ausschließlich NaN, weil kein Fehler eintrat. Keine ausfallbezogene Mittel-/Spätanalyse und keine PCA berechnet. Der prospektive Trigger verlangte mindestens8 Ausfälle.
+- `events/` bleibt leer: keine ersten Fehler. Bei Ereignissen würde der Code Vorzustand, Ereigniszustand, Logits, FP/FN-Masken und CPUfloat64-Diagnostik speichern. Keine Ereignisdatei ist verloren gegangen.
+- `kaplan_meier.tsv`: konditionale Überlebenskurve mit Zensierungen, Risikosätzen und formalem Greenwood-log-log-Intervall. Bei null Ereignissen ist dieses Intervall degeneriert; der Bericht kennzeichnet diese Grenze und gibt ergänzend die exakte einseitige95%-Binomial-Untergrenze am gemeinsamen vollständigen Nachbeobachtungsalter an. Median nicht bestimmbar.
+- `horizons.json`, `horizon_summary.tsv`, `stage_decisions.json`: beide erreichten Grenzen und Stoppregeln; `observation_limit.json`: explizite Nutzerentscheidung100.000. `summary.json`: numerische Übersicht, keine Behauptung unendlicher Stabilität.
+- `spatial_summary.npz`:64 individuelle räumliche Drift-RMS-Karten ab gemeinsamem t64, Zielmaske, korrekte Margen bei64/Ende und erste Fehlerzählkarten (hier alle null). `sparse_hidden_checks.tsv`: pro Organismus ausgewählte originale Kontrollzustände. Vier Hauptfiguren zeigen Überleben, Formation, leere Fehlerkarte mit Erklärung, interne Aktivität und räumliche Margen.
+
+## Programme und Prüfungen
+
+Alle Python-Dateien verwenden zwei Leerzeichen je Einrückungsstufe; textreiche Programme haben eine explizite UTF-8-Deklaration.
+
+1. `prepare.py`: einmalige Planerstellung und Quellenhash-Prüfung; keine Überschreibung vorhandener Pläne.
+2. `experiment.py`: Originalmodell auf physischer GPU1, deterministisch, ohne stochastische Masken. Schutz gegen stillen Neustart durch Startmarker; Fehler würden in `failure.json` dokumentiert. Kein solcher Fehler aufgetreten. Nicht zur bloßen Analyse erneut ausführen.
+3. `analysis.py`: nur gespeicherte Daten, Tabellen und vier Figuren. Bei mindestens8 Ereignissen fordert es explizit die bedingte Fenster-/PCA-Analyse vor einem fertigen Bericht. Hier ist dieser Zweig mangels Ereignissen nicht anwendbar. `report.py` erzeugt README/ERGEBNISSE aus gespeicherten Kennzahlen.
+4. `verify.py --read-only`: Log-Vollständigkeit, unabhängige Formations-/Zensierungsbestimmung, alle Anfangshashes, Originalquellen, erste2 Schritte unabhängig in NumPy, sämtliche gespeicherten Checkpoint-Readouts und Masken, frühe Fenster und räumliche Drift. `--check-rng` reproduziert zusätzlich die64 CUDA-Initialisierungen bytegenau auf derselben Umgebung, ohne einen weiteren NCA-Rollout. Diese vollständige Prüfung wurde auf dem Server ausgeführt und in `verification.json` dokumentiert.
+5. `source_audit.py --read-only`: prüft alle vorhandenen Originalmanifeste von Tasks20…30. Alle früheren Aufgaben blieben unverändert. Ohne Flag schreiben die beiden Prüfprogramme JSON-Prüfergebnisse.
+6. `python manifest.py --check`: Integrität des gesamten fertigen Ordners. Nur zur absichtlichen Neupaketierung ohne `--check` aufrufen. Caches und das Manifest selbst sind ausgenommen.
+
+GPU-Umgebung: `CUDA_VISIBLE_DEVICES=1`, `CUBLAS_WORKSPACE_CONFIG=:4096:8`; PyTorch2.5.1+cu118 auf GTX TITAN X. Analyse/Verifikation mit `OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2` und NumPy; Grafiken zusätzlich Matplotlib. RNG-Verifikation benötigt CUDA; die übrigen Prüfungen CPU-PyTorch zum Gewichte-Lesen. Determinismus und Seed-Bytegleichheit sind an dokumentierte PyTorch-/CUDA-Umgebung gebunden; unveränderte gespeicherte h0-Arrays bleiben als unabhängige Reproduktionsgrundlage erhalten.
+
+`audit.json`, `run.json`, `progress.json`, `experiment.log` dokumentieren den einzigen abgeschlossenen Lauf, Gerät, Kosten und unveränderte Parameter/Winkel. `verification.json`/`.log` und `source_manifest_audit.json`/`source_audit.log` dokumentieren die Prüfung. Keine neue PCA, kein Training, keine schädigenden oder alternden Eingriffe.
+
+Bereitstellung im lokalen Dropbox-Projekt und unter `/home/claus/projects/SymmetricMorpho/31_Spontaneous_Lifetime_and_Hidden_Aging`, persistenter Start in tmux `lifetime31`, Job abgeschlossen. Alle64 Verläufe vollständig bis100.000. Anschließend Stopp.

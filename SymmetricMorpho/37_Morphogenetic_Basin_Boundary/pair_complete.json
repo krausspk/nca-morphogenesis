@@ -1,0 +1,39 @@
+{
+  "completed": true,
+  "selected_ids": [
+    "x0_06",
+    "x1_04"
+  ],
+  "alpha": [
+    0.390078125,
+    0.6434375000000001
+  ],
+  "outcomes": [
+    "W",
+    "F0"
+  ],
+  "horizon": 1722,
+  "snapshot_times": [
+    0,
+    1,
+    2,
+    6,
+    179,
+    861,
+    1722
+  ],
+  "snapshot_selection_initial_divergence": 0,
+  "first_mask_divergence": 0,
+  "first_micro_growth": null,
+  "separation_rms": 0.24504844624121766,
+  "delta_alpha": 0.2533593750000001,
+  "root_separation_rms": 0.9671970742792428,
+  "predicted_separation_rms": 0.24504844624121766,
+  "separation_abs_discrepancy": 0.0,
+  "initial_different_pixels": 19,
+  "initial_logit_difference_max": 7.242767059884168,
+  "robustness_attempt": 0,
+  "precision_sensitive_refined_pair": false,
+  "figure_data_sha256": "bc0db19e46785cea529d6e867a74158b3baac2721b826929322df481292b8be7",
+  "snapshot_rule_revision": "figure_selection_revision.json; presentation only; original frozen-spacing data retained"
+}

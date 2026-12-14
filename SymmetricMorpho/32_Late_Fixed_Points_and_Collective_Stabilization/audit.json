@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source_all8_masks_exact": true,
+  "initial_modes_identical": true,
+  "float64_initial_same_bytes_promoted": true,
+  "actual_impulses_shared_all_modes": true,
+  "no_center_reset": true,
+  "theta_bitwise_frozen": true,
+  "weights_bitwise_unchanged": true,
+  "all_parameter_gradients_none": true,
+  "replay_control_max_abs32": 0.0,
+  "replay_control_max_abs64": 0.0,
+  "first_step_modes_max_abs32": 0.0,
+  "first_step_modes_max_abs64": 0.0,
+  "device": "physicalGPU1",
+  "torch": "2.5.1+cu118"
+}

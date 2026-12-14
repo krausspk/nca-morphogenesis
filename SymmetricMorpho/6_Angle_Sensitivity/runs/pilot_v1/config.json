@@ -1,0 +1,40 @@
+{
+  "output": "runs/pilot_v1",
+  "device": "cuda",
+  "capture": true,
+  "samples": 8,
+  "batch": 512,
+  "follow": 1024,
+  "quick": false,
+  "resume": false,
+  "checkpoint_sha256": "9f1a45a1cd764ba993639db087adc08d2e87638f5cc95f50d4dec6bcbeb5844f",
+  "seed": 65740,
+  "pulses": [
+    90,
+    180
+  ],
+  "anchor": 512,
+  "metrics_start": 256,
+  "metrics": [
+    "first_error",
+    "final_error",
+    "maximum_error",
+    "integrated_error",
+    "first_recovery",
+    "mean_iou",
+    "minimum_iou"
+  ],
+  "features": [
+    "omega",
+    "abs_omega",
+    "angle_R",
+    "angle_mean",
+    "phase_R",
+    "phase_mean",
+    "gx",
+    "gy",
+    "gradient",
+    "laplacian"
+  ],
+  "torch": "2.5.1+cu118"
+}

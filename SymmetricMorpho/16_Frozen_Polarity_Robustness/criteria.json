@@ -1,0 +1,34 @@
+{
+  "selection": "Eligibility: 0-degree continuous_to128 AND formed48 at least source validation counts. Rank: continuous5, formed48_5, continuous10, formed48_10, then earlier update. Only validation data enter selection.",
+  "validation_samples_per_sigma": 32,
+  "validation_sigmas_degrees": [
+    0,
+    5,
+    10
+  ],
+  "test_samples_per_sigma": 64,
+  "test_sigmas_degrees": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "training_mixture": {
+    "0": 0.25,
+    "5": 0.5,
+    "10": 0.25
+  },
+  "lr": 0.0001,
+  "batch": 8,
+  "clip": 1,
+  "first_budget": 400,
+  "max_budget": 800,
+  "source_candidate_included": true
+}

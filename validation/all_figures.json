@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "prepared_from_raw_archives": false,
+  "work": "work/figures_20261214_143711",
+  "figures": [
+    {
+      "figure": "1",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_1",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_1/Fig_1.pdf"
+      ]
+    },
+    {
+      "figure": "2",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/Fig_2.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/supplementary/Fig_S5.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/supplementary/Fig_S2.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/supplementary/Fig_S4.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/supplementary/Fig_S3.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_2/supplementary/Fig_S1.pdf"
+      ]
+    },
+    {
+      "figure": "3",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_3",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_3/Fig_3.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_3/supplementary/Fig_S8.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_3/supplementary/Fig_S6.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_3/supplementary/Fig_S7.pdf"
+      ]
+    },
+    {
+      "figure": "4",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4/Fig_4.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4/before_T4_revision/Fig_4.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4/before_T16_revision/Fig_4.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4/supplementary/Fig_S9.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_4/supplementary/Fig_S10.pdf"
+      ]
+    },
+    {
+      "figure": "5",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5/Fig_5.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5/supplementary/Fig_S13.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5/supplementary/Fig_S14.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5/supplementary/Fig_S11.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_5/supplementary/Fig_S12.pdf"
+      ]
+    },
+    {
+      "figure": "6",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_6",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_6/Fig_S16.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_6/Fig_S15.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_6/Fig_6.pdf"
+      ]
+    },
+    {
+      "figure": "7",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_7",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_7/Fig_S19.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_7/Fig_S18.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_7/Fig_S17.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_7/Fig_7.pdf"
+      ]
+    },
+    {
+      "figure": "8",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_8",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_8/Fig_8.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_8/Fig_S20.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_8/Fig_S21.pdf",
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_8/Fig_S22.pdf"
+      ]
+    },
+    {
+      "figure": "S23",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_S23_Untrained_Media",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_S23_Untrained_Media/Fig_S23.pdf"
+      ]
+    },
+    {
+      "figure": "S24",
+      "directory": "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_S24_Low_Dimensional_Media",
+      "pdfs": [
+        "work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_S24_Low_Dimensional_Media/Fig_S24.pdf"
+      ]
+    }
+  ]
+}

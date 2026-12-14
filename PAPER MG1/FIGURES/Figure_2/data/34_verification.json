@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verification_code_sha256": "43424babae583d4d5210a8083a6de073058e20aabcc1ac97a996d276506258d2",
+  "raw_files_checked": 33,
+  "original_model_and_code_unchanged": true,
+  "previous_tasks_unchanged": [
+    "20_Frozen_Robustness_From_Scratch",
+    "21_Frozen_Robustness_J",
+    "22_Relative_Position_Probes",
+    "23_Position_Probe_Followup",
+    "24_F_Activation_Timing",
+    "25_Hidden_Morphogenetic_Fields",
+    "26_PCA_Causal_Interventions",
+    "27_Early_PCA_Morphogenesis",
+    "28_Hidden_Individuality",
+    "29_Local_Cell_Attractors",
+    "30_Collective_Stabilization_D",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging",
+    "32_Late_Fixed_Points_and_Collective_Stabilization",
+    "33_Seedless_Background_and_Seed_Propagation"
+  ],
+  "previous_manifest_entries": 813,
+  "T0_replication": {
+    "all64_masks0_1024_bitwise": true,
+    "all64_state1024_bitwise": true,
+    "first8_early_fields_bitwise": true
+  },
+  "all_interventions_exact": true,
+  "zero_pulse_checks_recorded": true,
+  "all_masks_independently_checked": true,
+  "paired_timepoints_checked": 1471339,
+  "binary_masks_checked": 2942678,
+  "original_float32_late_step_bitwise": true,
+  "float64_late_steps_bitwise": true,
+  "periodic_distances_BFS_and_translated_Euclidean_checked": true,
+  "projection_max_squared_error": 2.3447910280083306e-13,
+  "NumPy_uniform_root_residual_L2": 8.504627225660836e-15,
+  "first_update_max_abs_error": 0.0,
+  "float64_initial_arrays_exact": true,
+  "nonfinite_values": 0,
+  "completed_cohorts": 28
+}

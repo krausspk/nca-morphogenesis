@@ -1,0 +1,41 @@
+{
+  "stages": [
+    {
+      "stage": "audit",
+      "start_unix_seconds": 1795081354,
+      "end_unix_seconds": 1795081361.3765984,
+      "wall_seconds": 7.376598358154297,
+      "method": "log birth to completion mtime; start resolution1s; includes graph setup, validation and output"
+    },
+    {
+      "stage": "phase1",
+      "start_unix_seconds": 1795081451,
+      "end_unix_seconds": 1795081515.2055354,
+      "wall_seconds": 64.20553541183472,
+      "method": "log birth to completion mtime; start resolution1s; includes graph setup, validation and output"
+    },
+    {
+      "stage": "phase2_400",
+      "start_unix_seconds": 1795081572,
+      "end_unix_seconds": 1795081583.9517894,
+      "wall_seconds": 11.951789379119873,
+      "method": "log birth to completion mtime; start resolution1s; includes graph setup, validation and output"
+    },
+    {
+      "stage": "phase3",
+      "start_unix_seconds": 1795081781,
+      "end_unix_seconds": 1795081845.481078,
+      "wall_seconds": 64.4810779094696,
+      "method": "log birth to completion mtime; start resolution1s; includes graph setup, validation and output"
+    },
+    {
+      "stage": "phase2_800",
+      "start_unix_seconds": 1795081932,
+      "end_unix_seconds": 1795081943.910675,
+      "wall_seconds": 11.910675048828125,
+      "method": "log birth to completion mtime; start resolution1s; includes graph setup, validation and output"
+    }
+  ],
+  "gpu_inventory": "index, uuid, name, driver_version, memory.total [MiB]\n0, GPU-4aa189c7-ade2-4516-f297-4f96e2f42ad0, NVIDIA GeForce GTX TITAN X, 580.178.04, 12288 MiB\n1, GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4, NVIDIA GeForce GTX TITAN X, 580.178.04, 12288 MiB\n",
+  "note": "Historical stages were not individually timed by perf_counter. File timestamps give coarse actual process wall durations, not profiler kernel time. Phase4 and correction have instrumented elapsed_seconds."
+}

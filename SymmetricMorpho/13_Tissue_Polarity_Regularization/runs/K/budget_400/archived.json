@@ -1,0 +1,24 @@
+{
+  "files": {
+    "best.json": "0f5b0cee9a35673dcfc030fee38ed25390ca3935b79408edd65daac29315d61f",
+    "test_128.json": "b7f140269ca1d3e2b2a0fa34cc2c61cfb83dae7a8f16f7758f216fde18a7bd00",
+    "traces_0_48.npz": "89306094c67eb769c98e5882c659ada936c0fe496e039afe275cc2ef2087dfcd",
+    "config.json": "304a233e9ff536fdd57244d2fbd88c8c33c9ebccee60813465919ec53d7df9e1",
+    "traces_256_512.npz": "5b4c3c83269ddaee2f2777024dd0cbda3e260dac6aa49d046c0d167064489443",
+    "example_0_48.npz": "718d5505bc79c229c2f9d66730235cb6489dcc48ad6617547731615454b4109e",
+    "history.json": "3419d4f8b615fbcf074c4e650032bbaf426b228edda15baf75e3fd3f47abb348",
+    "example_256_512.npz": "3a334c64a0efc9a29662efa4ca0e9cedc7f1e03ad072f86f8209318369fb587d",
+    "dynamics_256_512.json": "af30b4b43e4e421f67b8b7817443d2be18c70295e44e2b8cad4529f207e3b600",
+    "dynamics_0_48.json": "9a598e6ea892fee6531be72736a5e223e547c9cd89c9d8109723f9ff60e7a8ae",
+    "best.pt": "aa8871bf47cefc87c62f1a62416238b28f42f04b42431e3826fd144d34ff28e6",
+    "initial.json": "f6b1cec52b2b848702026e22998470776ce049086cc166ba8f3d5d43a887829d",
+    "dynamics_256_512.npz": "8bcb3b459f083b06311970f4b9f98a1df10b764b64dc6d9dedc8753b1a505fa5",
+    "test_128.npz": "ad5dc566c6c35fc0f8fd66c780b5c1febe3b205eec707717ea95d8e0834a8fcc",
+    "dynamics_0_48.npz": "c7fbf896112ff00c8aa2a52889091ece5d30d2a0ca25943f614109b9b273682a",
+    "diagnostic_originals/test_128.json": "7434297873d2bb52c99d00a719f8cb45618c93d81db7a9b8e363cdbe9be0f025",
+    "diagnostic_originals/archived.json": "f065cf13c9575b24423b139e7e36cd6a37b91f9d036d87c5c79946ff5d9b9ab5",
+    "diagnostic_originals/test_128.npz": "c565935470cfb2bc1e568e7b0956ee858216e64eec0464118f0c3ef0494df764"
+  },
+  "reason": "Preserve phase 1/2 before the only optional extension.",
+  "correction": "Original diagnostic arrays retained in diagnostic_originals; corrected pose_errors verified against prescribed errors. All other arrays bitwise identical."
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "organisms": 24,
+  "branches": 18,
+  "max_time": 48,
+  "activation_checks": 8640,
+  "hidden_shell_checks": 15120,
+  "max_saved_h_linear_readout_error": 4.096789933072387e-06,
+  "sham_saved_logits_and_hidden_snapshots_bitwise": true,
+  "runtime_sham_all_times_bitwise": true,
+  "counts_independently_recomputed": true,
+  "support_light_cone": true,
+  "impulses_and_immediate_effects_verified": true,
+  "no_additional_rollouts_or_refits": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "basis_sha256": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+  "plan_sha256": "e0ba1037701ff6a860ac616aba6b96a026b22958988f64c0ec862289e6d8baec"
+}

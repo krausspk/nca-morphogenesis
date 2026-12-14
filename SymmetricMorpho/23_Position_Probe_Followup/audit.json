@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "source_hashes": {
+    "model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "source_cohort_hashes": {
+    "cohort_sigma0_train.npz": "3240241e1f11cbf1ea7536e1bbd373b02d90dcf8ca028a00ba9cb76a6e51b6c2",
+    "cohort_sigma0_validation.npz": "9d0afdb0c0ff0e5e3517682388f8b9d951d49a73406f2e9232fbac29ca428a85",
+    "cohort_sigma0_test.npz": "ab6c73b28af08b5c7437e9a0f0a43a61224a2768fe2a0d7a7937a149381a4d5c",
+    "cohort_sigma10_train.npz": "b1fec056279193644f17be7b89472acce7bf4f1900a64b96b031702c856bfeb7",
+    "cohort_sigma10_validation.npz": "19898f0390585cb96b2f5863c695e72cb6538df2b6af857df8ac046d612a32d7",
+    "cohort_sigma10_test.npz": "edfb0de1c41219d34845d7032f885ec01d5835bafcb6f311ea7dcfe627a810cd"
+  },
+  "short_rollouts": 96,
+  "max_new_time": 24,
+  "all_h16_bitwise": true,
+  "all_steps_theta_bitwise_frozen": true,
+  "nca_weights_unchanged": true,
+  "all576_seed_positions_all4_poses_verified": true,
+  "cohort": "exact Task22",
+  "checks": [
+    {
+      "sigma": 0,
+      "split": "train",
+      "n": 24,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    },
+    {
+      "sigma": 0,
+      "split": "validation",
+      "n": 8,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    },
+    {
+      "sigma": 0,
+      "split": "test",
+      "n": 16,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    },
+    {
+      "sigma": 10,
+      "split": "train",
+      "n": 24,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    },
+    {
+      "sigma": 10,
+      "split": "validation",
+      "n": 8,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    },
+    {
+      "sigma": 10,
+      "split": "test",
+      "n": 16,
+      "h16_bitwise": true,
+      "position_pose_mask_labels_exact": true
+    }
+  ],
+  "torch": "2.8.0+cpu",
+  "device": "cpu",
+  "threads": 2,
+  "elapsed_seconds": 0.6601970000000001,
+  "plan_sha256": "b2b6b020942176f0ccb49cf1890b1cfd33a48c9cfe7f4ae16d67c7d1f0ace76b",
+  "probe_reference_sha256": "09388367b1d7fdc5ae89a5d7d57c17540e2fa9fdaf690bc7187ad65fd9f2a511"
+}

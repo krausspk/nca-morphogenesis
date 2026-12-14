@@ -1,0 +1,12 @@
+{
+  "continue": true,
+  "next_end": 4000,
+  "evidence": {
+    "smoke_seconds_per_update": 0.034037360140355306,
+    "early_exact_at_1500": 64,
+    "early_samples": 64,
+    "per_phi_exact": [16,16,16,16],
+    "soft_iou_1500": 0.99915
+  },
+  "reason": "Clear early formation in all four prescribed orientations, normal GPU performance and a Soft-IoU increase from 0.03167 to 0.99915 justify resuming the saved Adam/RNG state to at most 4000 updates. Stop and assess the first run before considering a second replicate."
+}

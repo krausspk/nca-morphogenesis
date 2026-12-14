@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "main_figures_redrawn": 8,
+  "supplemental_figures_redrawn": 24,
+  "pdfs_open_and_contain_text": 32,
+  "raw_archive_preparations_passed": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "S24"
+  ],
+  "retrained": false,
+  "original_source_directories_modified": false,
+  "TeX_compilation_on_server": false,
+  "TeX_reason": "No TeX installation on server; supplied manuscript sources/PDFs preserved",
+  "credential_pattern_matches": []
+}

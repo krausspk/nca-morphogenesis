@@ -1,0 +1,25 @@
+{
+  "completed": [
+    {
+      "id": "r0368",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    },
+    {
+      "id": "r0563",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    },
+    {
+      "id": "r0625",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    }
+  ]
+}

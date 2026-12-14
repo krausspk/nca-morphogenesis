@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "previous_manifest_entries": 1440,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "roots": {
+    "F0": {
+      "independent_step_error": 4.440892098500626e-16,
+      "residual": 2.1646882501761355e-16
+    },
+    "W": {
+      "independent_step_error": 4.440892098500626e-16,
+      "residual": 2.1348350335325573e-15
+    }
+  },
+  "all_680_events_schedules_and_final_observables": true,
+  "event_count": 583342,
+  "max_pulse_logit_scaling_error": 1.0658141036401503e-14,
+  "max_final_observable_error": 8.743006318923108e-16,
+  "selected_numpy_next_state_error": 8.881784197001252e-16,
+  "frozen_theta": true,
+  "threshold": "strict logit>0",
+  "no_recovery_pulses": true,
+  "common_random_schedule_bitwise_regenerated": true,
+  "all_recovery_labels_and_phase_summaries": true,
+  "selected_checks": [
+    {
+      "id": "r0625",
+      "pulse_locality": true,
+      "actual_next_state": true,
+      "all_archived_projection_frames": true
+    },
+    {
+      "id": "r0368",
+      "pulse_locality": true,
+      "actual_next_state": true,
+      "all_archived_projection_frames": true
+    },
+    {
+      "id": "r0563",
+      "pulse_locality": true,
+      "actual_next_state": true,
+      "all_archived_projection_frames": true
+    }
+  ],
+  "PCA_weighted_variance_and_projection": true,
+  "figure_linkage": true,
+  "io_cache_scientific_function_unchanged": true,
+  "controls_deterministic_not_independent_evidence": true,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566882754560,
+    "output_bytes": 287175249,
+    "inodes_free": 98303348
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "model": 16,
+    "id": "m16",
+    "kind": "trained",
+    "field": 0,
+    "role": "trained",
+    "B_all4_stationary": true
+  },
+  {
+    "model": 1,
+    "id": "m01",
+    "kind": "untrained",
+    "field": 3,
+    "role": "typical",
+    "B_all4_stationary": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "scipy": "1.16.3",
+  "torch": "2.5.1+cu118",
+  "host": "research-gpu",
+  "machine": "x86_64",
+  "main_threads": 2,
+  "eigen_threads": 4,
+  "dtype": "torch.float64 / numpy.float64; complex128 for eigenpairs"
+}

@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "ac22ca091f22b10f8e7a464fbf9a88869b50c7f0aa1d93dd61edc67ed0203d17",
+  "full_controls": 8,
+  "full_pulses": 96,
+  "replay_pulses": 96,
+  "new_frozen": 0,
+  "max_tau": 64
+}

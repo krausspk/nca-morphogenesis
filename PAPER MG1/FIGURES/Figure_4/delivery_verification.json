@@ -1,0 +1,21 @@
+{
+  "main": {
+    "pages": 13,
+    "sha256": "df7d851c8f332cdc7f1c14707b00bd856253c3f74a7ebcfc1d986d27cd754585",
+    "unresolved_references": false
+  },
+  "suplemental": {
+    "pages": 10,
+    "sha256": "34014bae7cc5091f5aa3a157fa0718df39235b62497d23b365a16c3431f46fa1",
+    "unresolved_references": false
+  },
+  "previous_figures_and_bibliography_unchanged": true,
+  "sources_match_review_copies": true,
+  "figure_copies_match": true,
+  "revision": "Panel(a), second snapshot row: T16, original ID0; earliest tested age with all64 endpoints white; all64 remain white throughout tau0..1024",
+  "snapshot_ages": [
+    0,
+    16
+  ],
+  "supplement_unchanged": true
+}

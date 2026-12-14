@@ -1,0 +1,92 @@
+{
+  "analyze.py": {
+    "executed_or_preformat_sha256": "49038dc2fff65fd82b58be6d97c7da187529dac05bb2a9527248bd6302d22ee1",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "cf2ccf5aef1a8a120569b2b091c34375cbe480630452d72edcbcc5a634c8f201"
+  },
+  "common.py": {
+    "executed_or_preformat_sha256": "75f13a9657f05d7cacbb76c41334f6a433ba2e1e436c52e45fa1a0e0fce2fcda",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "44107d5983dc727b5136bfe8bc79bf96960aa6794f2d0502b826834025b3384e"
+  },
+  "continue_stages.py": {
+    "executed_or_preformat_sha256": "8e53a4b2eca5acd1bfb189dcf27ea8f0d0e576267121b3a6f8e9bae5d0e0b946",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "e786375d4d75f2f5ee1858e5a52be46c5f463bc3f50a0c6709e397fdfb54f576"
+  },
+  "figures.py": {
+    "executed_or_preformat_sha256": "b915ed0e6709603f003f2aa1aafbaf88923b6848031f208d78071daff318f23d",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "8dee3b047ba4762304f4036c8290fcc52df73cae2ba79a1f5efb56d955b66eb1"
+  },
+  "left_worker.py": {
+    "executed_or_preformat_sha256": "5896ce75fe607deec8e20f56ec6523904c031ac1783fc007c3cc86a71588a2d1",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "8bf4b2578037a8ac4fd816d05225e07e5d38ffc1304e70653ee44b76faf32217"
+  },
+  "pilot.py": {
+    "executed_or_preformat_sha256": "3afe00992852f50a7899c727b099447b5a852026a8c22337997710f4e212e7a1",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "f7aaa0ad3641edf04f9924b7190f65bd3c2d4f7acef747882ba026ef163853d0"
+  },
+  "prepare.py": {
+    "executed_or_preformat_sha256": "e98420d71a6b7d723245116d026daa735a94246fa51892e46130b2ddea5a8797",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "87f152d2914ec8f8820a21eebb5d5c46e1d0a2550a9d60a3b377cf924065561c"
+  },
+  "report.py": {
+    "executed_or_preformat_sha256": "1a76d51aee1ddffe0ef8a9c526af332c7698cd5bb3910d68649d1e8c3b9db77d",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "1d92e264a5c5cf3aa27bd3ea66a73aecc057615c64f76407d5934bef5ac78bb0"
+  },
+  "stage_causal.py": {
+    "executed_or_preformat_sha256": "cd7edf1dd8b06fa5c09424416f7a59af550cec91c5d62eb6f2f1a86160272cb4",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "c8b1f02901f882039f573e0db63f52149f1ceb05c5b4234873763e33be27e5da"
+  },
+  "stage_linear_maps.py": {
+    "executed_or_preformat_sha256": "786566af9256012ec44fdec1c56c45a9e49f33d0984a00e70e1cc222fcbf1d10",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "d8e063f84117999a1bd60aa6db2b9178e93679fe41520799ac79acaf49e4ae63"
+  },
+  "stage_natural.py": {
+    "executed_or_preformat_sha256": "95940b2801620138d640c851de120da8ca3ea881c9b54c6fbd92f0e827f3bf07",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "b6de2b1dfba3b1c36846061f6f4f3624034a82af6dd55ccd9863a17970562821"
+  },
+  "stage_screen.py": {
+    "executed_or_preformat_sha256": "7cdb0ace8c00b31569bb6635501dd17d00bd8fe4fde3045463eb641faaa7f160",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "cdf891ed071a30409df10d7ace4568a12f04dccb595799af3783062d4c6ed1b2"
+  },
+  "stage_small_signal.py": {
+    "executed_or_preformat_sha256": "02a4e8fbf2258a3b8e3102415da0727933d655739217e72480ce05b3aa758db3",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "896555212f0af4b2679b0c681be5486656cf03808c85cb7640e24e05d7d6b038"
+  },
+  "stage_spectral.py": {
+    "executed_or_preformat_sha256": "9319243afa361941ee6076fc890b2f084c4aeb8055180a54168d88a902689157",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "40e21c3687fd04c540242a06075a3afd4ba259d6e191abd2b5a9458c03735337"
+  },
+  "verify.py": {
+    "executed_or_preformat_sha256": "30c7479b45b458c1659c4d5c97bd12740e5ac78bbdbc2392119092db77b0ed57",
+    "semantic_AST_unchanged": true,
+    "reason": "format-only two-space indentation after completed execution; no experimental rerun",
+    "two_space_sha256": "1b47e8ca3949a2890138ba4097e7af747a21c8068d88e2dd2664612f143821b7"
+  }
+}

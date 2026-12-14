@@ -1,0 +1,41 @@
+{
+  "source_candidate": 0,
+  "eligibility": "sigma0 continuous_to128 >= source baseline",
+  "rank": [
+    "sigma5 continuous_to128",
+    "sigma10 continuous_to128",
+    "sigma5 formed48",
+    "sigma10 formed48",
+    "earlier update"
+  ],
+  "early_times": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late_times": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "early_weight": 0.5,
+  "late_weight": 0.5,
+  "pilot_updates": 100,
+  "automatic_extension": false,
+  "early_stop": "At50 stop if zero-noise continuous count is more than8/32 below source baseline.",
+  "train_seed": 175720,
+  "validation_seed": 175730,
+  "test_seed": 175740,
+  "sigma_mixture": {
+    "0": 0.25,
+    "5": 0.5,
+    "10": 0.25
+  },
+  "batch": 8,
+  "lr": 0.0001,
+  "gradient_clip": 1
+}

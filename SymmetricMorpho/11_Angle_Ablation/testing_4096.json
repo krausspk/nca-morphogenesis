@@ -1,0 +1,59 @@
+{
+  "F_A_r1": {
+    "eligible": false,
+    "criterion": "At least 32/64 starts formed by 48 and continuously exact through 512.",
+    "checkpoint_sha256": "817f920edbdfdbcaadf1a45b0e012d95b0b7383becbd45ac8c2a36b99738e27d"
+  },
+  "F_A_r2": {
+    "eligible": false,
+    "criterion": "At least 32/64 starts formed by 48 and continuously exact through 512.",
+    "checkpoint_sha256": "1a5a1ef85c4f386cdf91fce87a4d028d1ad98dec1588f14a47e420d9e0448290"
+  },
+  "F_B_r1": {
+    "eligible": true,
+    "criterion": "At least 32/64 starts formed by 48 and continuously exact through 512.",
+    "checkpoint_sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf",
+    "test": {
+      "samples": 128,
+      "steps": 4096,
+      "formed48": 128,
+      "first48_median": 28.0,
+      "ever_formed": 128,
+      "continuous": 128,
+      "continuous_formed48": 128,
+      "denominator_formed48": 128,
+      "end_exact": 128,
+      "exact48": 128,
+      "end_mean_errors": 0.0,
+      "end_max_errors": 0,
+      "mean_soft_iou": 0.9953451156616211,
+      "mean_min_soft_iou": 0.03170151263475418,
+      "end_mean_soft_iou": 0.9998263716697693,
+      "formed_then_failed": 0,
+      "recovered": 0,
+      "first_failure_median": null,
+      "seed": 115741,
+      "angle_seed": 2115741,
+      "checkpoint_sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf",
+      "checkpoint": "best_comparison.pt",
+      "variant": "B",
+      "max_fixed_angle_error": 0.0,
+      "continuation_from": null
+    }
+  },
+  "F_B_r2": {
+    "eligible": false,
+    "criterion": "At least 32/64 starts formed by 48 and continuously exact through 512.",
+    "checkpoint_sha256": "995e6cc0986a22c98fd2262ece6a10ba357703a1080fc36628c81f1b1949e0b1"
+  },
+  "F_C_r1": {
+    "eligible": false,
+    "criterion": "No eligible completed t=512 test.",
+    "checkpoint_sha256": "d7c87e50591c4e783d7e6f83120b84b563ba1575f8a1b8b14c8790ea4c25058d"
+  },
+  "F_C_r2": {
+    "eligible": false,
+    "criterion": "No eligible completed t=512 test.",
+    "checkpoint_sha256": "e15031942d7389bf38494424f0bad9acb2afaaf3e0ac442a5757637b032e7435"
+  }
+}

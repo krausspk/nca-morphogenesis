@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "runs": 48,
+  "horizon": 10000,
+  "seconds": 332.9865985950455,
+  "archive_sha256": "77ed5cd442eb0a57e928017216758e31512ddf4ec32a7aaff0d55cdc4087350b",
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/38_Seedless_Morphogenesis_and_Attractor_Discovery",
+    "free_bytes": 1567188496384,
+    "output_bytes": 120224240,
+    "inodes_free": 98303572
+  }
+}

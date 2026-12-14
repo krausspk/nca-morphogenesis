@@ -1,0 +1,33 @@
+organism	split	test_id	first_above	above_unique_first_grid	first_exact	exact48	continuous_exact_after_first
+0	fit		2	True	27	True	True
+1	fit		2	True	27	True	True
+2	fit		2	True	27	True	True
+3	fit		2	True	28	True	True
+4	fit		2	True	28	True	True
+5	fit		2	True	28	True	True
+6	fit		2	True	27	True	True
+7	fit		2	True	27	True	True
+8	fit		2	True	28	True	True
+9	fit		2	True	27	True	True
+10	fit		2	True	27	True	True
+11	fit		2	True	27	True	True
+12	fit		2	True	28	True	True
+13	fit		2	True	27	True	True
+14	fit		2	True	27	True	True
+15	fit		2	True	28	True	True
+16	fit		2	True	28	True	True
+17	fit		2	True	28	True	True
+18	fit		2	True	27	True	True
+19	fit		2	True	27	True	True
+20	fit		2	True	27	True	True
+21	fit		2	True	28	True	True
+22	fit		2	True	28	True	True
+23	fit		2	True	27	True	True
+24	test	0	2	True	27	True	True
+25	test	1	2	True	27	True	True
+26	test	2	2	True	27	True	True
+27	test	3	2	True	27	True	True
+28	test	4	2	True	27	True	True
+29	test	5	2	True	27	True	True
+30	test	6	2	True	27	True	True
+31	test	7	2	True	28	True	True

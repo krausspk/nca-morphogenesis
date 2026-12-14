@@ -1,0 +1,5 @@
+{
+  "continue": true,
+  "replicas_total": 2,
+  "reason": "The first model forms the correctly positioned and prescribed-oriented F in 64/64 independent starts, 16/16 for each polarity. All starts later lose one pixel, with median first failure at t=73. A second independently initialized mixed-polarity run is justified to distinguish reproducible early formation from weight-dependent long-term preservation. Use a 1500-update pilot first and inspect it before continuing to 4000."
+}

@@ -1,0 +1,26 @@
+{
+  "task": "45_1D_R1_Continuation",
+  "passed": true,
+  "test_seed": 448100,
+  "validation_seed": 446100,
+  "archived_test_positions_and_pose_balance_checked": true,
+  "test_position_hashes": {
+    "R1": {
+      "pose": "da4f627dd528182ae5cb1cc6c541b48975439b797b622e590b28f10dc4a797a0",
+      "seed_position": "e49f9b3b5b80cf4a4de56b40e15a2e7b224be5fc6cdf4a37641ef8a56a568819"
+    }
+  },
+  "models": [
+    {
+      "run": "R1",
+      "D": 1,
+      "parameters": 452,
+      "checkpoint_sha256": "6e6ed6543c0adfb6d92d6a8ce4a36e47cff3f25925cd6220f5a75bff3f0bed0c"
+    }
+  ],
+  "reference16D_parameters": 5282,
+  "initial_field_regeneration": "Not performed: current CUDA driver/library mismatch; full initial test fields were not archived",
+  "original_code_hashes_match": true,
+  "new_NCA_updates": 0,
+  "new_optimization_steps": 0
+}

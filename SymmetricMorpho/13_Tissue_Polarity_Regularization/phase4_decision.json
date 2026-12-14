@@ -1,0 +1,7 @@
+{
+  "eligible_512": ["K", "M", "A", "MA"],
+  "gate": "continuous_formed48 >= 48/64 through128",
+  "observed_counts": {"K":64, "M":64, "A":64, "MA":62},
+  "decision": "Continue the same 64 starts to512 for all four. If >2 regularized arms survive, independently validate32 starts to512 before selecting at most2 by a fixed morphology gate then late far angle RMS.",
+  "cost_benefit": "Early morphology alone missed two MA failures. 512 is necessary for all arms. Long tests are capped at three models; one existing model, no further optimization or parameter search. Estimated 512 gate <1 minute, three long cohorts plus compact dynamics a few minutes. Measure actual wall time in phase4_complete.json."
+}

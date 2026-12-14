@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "variant": "B",
+  "source_hashes": {
+    "model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "all_576_seeds_all_4_poses_verified": true,
+  "u": "right",
+  "v": "up",
+  "seed_uv": [
+    0,
+    0
+  ],
+  "shape": [
+    24,
+    24,
+    16
+  ],
+  "minimal_image_interval": "[-12,12)",
+  "local_window": "[-6,6]^2",
+  "nca_parameters_require_grad": false,
+  "hypothesis": "Nonlinear probes may decode positions better than linear probes; not presumed true."
+}

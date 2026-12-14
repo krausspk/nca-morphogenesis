@@ -1,0 +1,64 @@
+{
+  "0": {
+    "n": 128,
+    "invariant_pairs": 153,
+    "mean_modal_relation": 0.9680509868421052,
+    "first_unique_cell": [
+      0,
+      1
+    ],
+    "first_t2": 128,
+    "first_t1": 0,
+    "organizer_ever_black": 0,
+    "stable_missing_cells": [],
+    "background_ever_range": [
+      9,
+      10
+    ],
+    "background_black_at128": 0,
+    "first_exact_range": [
+      27,
+      29
+    ]
+  },
+  "10": {
+    "n": 64,
+    "invariant_pairs": 131,
+    "mean_modal_relation": 0.9504111842105263,
+    "first_unique_cell": [
+      0,
+      1
+    ],
+    "first_t2": 63,
+    "first_t1": 1,
+    "organizer_ever_black": 0,
+    "stable_missing_cells": [
+      [
+        3,
+        19
+      ],
+      [
+        58,
+        19
+      ]
+    ],
+    "background_ever_range": [
+      9,
+      17
+    ],
+    "background_black_at128": 0,
+    "first_exact_range": [
+      26,
+      46
+    ]
+  },
+  "independent_confirmation": {
+    "n": 64,
+    "first_cell": [
+      0,
+      1
+    ],
+    "first_time": 2,
+    "source": "Task33"
+  }
+}

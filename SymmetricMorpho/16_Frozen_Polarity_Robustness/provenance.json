@@ -1,0 +1,22 @@
+{
+  "model.py": {
+    "source": "14_Frozen_Polarity/model.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "archived_b.py": {
+    "source": "14_Frozen_Polarity/archived_b.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "targets.py": {
+    "source": "14_Frozen_Polarity/targets.py",
+    "sha256": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "protocol.py": {
+    "source": "14_Frozen_Polarity/protocol.py",
+    "sha256": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad"
+  },
+  "source_B.pt": {
+    "source": "14_Frozen_Polarity/source_B.pt",
+    "sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf"
+  }
+}

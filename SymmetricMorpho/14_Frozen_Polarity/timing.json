@@ -1,0 +1,10 @@
+{
+  "audit_seconds": 0.4555114359827712,
+  "test_seconds": 0.2854215240222402,
+  "training_seconds": 0,
+  "torch": "2.5.1+cu118",
+  "numpy": "2.5.4",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce GTX TITAN X",
+  "note": "Inference only, eager execution, no CUDA graph setup; walltime includes scoring and synchronization."
+}

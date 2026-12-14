@@ -1,0 +1,13 @@
+Bitte übernimm das vorbereitete Reproduktionspaket zu unserem NCA-Morphogenese-Paper und lade es nach Absprache mit Patrick bei GitHub hoch.
+
+Auf dem Research-PC (research-gpu) liegt die vollständige Kopie hier:
+/data/shared-claus/MG1_NCA_Reproduction_20261214
+
+Die getrennten GitHub-/Datenarchive und SHA256SUMS liegen hier:
+/data/shared-claus/MG1_NCA_Reproduction_20261214_release
+
+Lies zuerst README.md, REPRODUCTION.md und PUBLISHING.md. Das Paket enthält Originalcode, Modellstände, numerische Ergebnisse, sämtliche Figurengeneratoren sowie Paper-/Supplemental-LaTeX. Die tatsächlich ausgeführten Paketprüfungen stehen unter validation/.
+
+Bitte mit Patrick GitHub-Konto und Repository-Namen klären. Aus MG1_Code_20261214.tar.gz in einem NEUEN Arbeitsordner zunächst ein privates Repository anlegen. Die MG1_Data_*.tar.gz samt SHA256SUMS als GitHub-Release-Assets hochladen; nicht die großen Daten in Git committen. Danach einen frischen Clone plus alle Datenarchive mit reproduce.py verify und smoke prüfen. Erst nach Freigabe und Klärung der Lizenz öffentlich schalten.
+
+Die bestehende Projektkopie und fremde GPU-Jobs unverändert lassen. Keine Neutrainings starten, keine Zugangsdaten veröffentlichen. Die konkreten Befehle und die Figuren-Zuordnung stehen in PUBLISHING.md bzw. REPRODUCTION.md. Bitte abschließend Repository- und Release-Link zurückmelden.

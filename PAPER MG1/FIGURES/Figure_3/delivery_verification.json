@@ -1,0 +1,14 @@
+{
+  "main": {
+    "pages": 12,
+    "sha256": "d46b09678aef6e20de0435b45321518760fc95e52e43db16e56ffe7163e1aede",
+    "unresolved_references": false
+  },
+  "suplemental": {
+    "pages": 8,
+    "sha256": "3399a4276fec29cf5bb680e3b31187b7be0ef85c1ba1bfe3e995478a403b4a24",
+    "unresolved_references": false
+  },
+  "previous_assets_unchanged": true,
+  "sources_match_review_copies": true
+}

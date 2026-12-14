@@ -1,0 +1,127 @@
+{
+  "model_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "ages": [
+    0,
+    1,
+    4,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    10000
+  ],
+  "n": 64,
+  "precision_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "base": "Task33 archived initial arrays, no new background draw; same seed-relative coordinates row0,col0, v=-row",
+  "primary_dtype": "float32",
+  "precision_dtype": "float64, identical archived float32 initial arrays promoted before first update",
+  "device": "CPU,2threads,deterministic,original Task20 model.step; preserves Task33 environment",
+  "horizon": 1024,
+  "late_ages": [
+    512,
+    10000
+  ],
+  "late_extension": 10000,
+  "extension_rule": "all successful primary late-age branches; if none succeed first8 per age/protocol; uniform successes to10000",
+  "protocols": [
+    "add +2 to channels0..3 once",
+    "replace all16 seed components with same organism original seeded t0 vector"
+  ],
+  "uniform": "empirical hstar both precisions, root float64 if converged; additive n1 deterministic, replacement original vectors IDs0..7, not independent tissue trials",
+  "controls": "matched no-intervention branch in each cohort; explicit zero-pulse check; no clipping",
+  "success": "exact all576 mask; first correct and first completion of16 consecutive; uninterrupted after confirmation; final correctness",
+  "saved_early_times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "early_field_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "baseline_reconstruction64": "both branches IDs0..7 full0..10000, collect ages and compare to Task33 float32",
+  "conditional_doses": [
+    0.5,
+    1,
+    2,
+    3,
+    4
+  ],
+  "conditional_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "conditional_noise_sigmas": [
+    0.01,
+    0.05
+  ],
+  "noise_seeds": [
+    340000,
+    340001
+  ],
+  "dose_trigger": "any standard additive T10000 failure by1024; standard a2 reused",
+  "noise_trigger": "no standard nor replacement T10000 branch succeeds by1024; same8 and matched no-seed noisy controls",
+  "decay": "positive-distance run shell median D; minimum5 distinct distances; logD residual equal-shell error scale for all3 models; F Manhattan primary, F Euclidean secondary; no forced length",
+  "floor": "10x maximum of float32 seedless cell L2 distance from empirical hstar and late one-step float64 seedless cell L2 residual; alternative1x/100x; float64 own controls",
+  "decay_sensitivity": "median vsmean; d>=1 vs>=2 vs>=3; distanceF Manhattan vsEuclidean; floor factors1,10,100",
+  "bootstrap": "2000 paired-run resamples seed340100; 95% percentile intervals of shell summaries, fit parameters and energy fractions; independentunit isrun, notcell",
+  "directional": "four seed cardinal rays0..11,+u,-u,+v,-v, F geometry not radially symmetric; torus maxManhattan24",
+  "root": "float64 damped Newton uniform16D residual, tolerance L2<1e-12, maximum50, no global stability claim",
+  "source_manifest_hashes": {
+    "20_Frozen_Robustness_From_Scratch": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7",
+    "21_Frozen_Robustness_J": "e45ffa3d6089be392bd2ab02768247186160e3ae8de79188adccd08044fe4385",
+    "22_Relative_Position_Probes": "c5c9511a9eca8315d9ab655f888d07ba24c258125e3f8035f8741776a49b8212",
+    "23_Position_Probe_Followup": "c4b2f2cf9892bb2eb3878292fcbd3e6c61edd77370cc005b7cd79fa2961c207b",
+    "24_F_Activation_Timing": "454493c57f635e9d0def48c45cb376b98016587c22cccaf3ef523dc8a2973385",
+    "25_Hidden_Morphogenetic_Fields": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5",
+    "26_PCA_Causal_Interventions": "001e5d76951635fd8808bec8a9f3216749cf2f464544ee83cfc7b14e18b712f1",
+    "27_Early_PCA_Morphogenesis": "1f2e4c3394c72346932e8bafad2110afc931ccd065213e285150c74fcd1525c7",
+    "28_Hidden_Individuality": "8747bba21d4a4d913b820c83edd8e647fe93d39a20e9396b9179f5f3ab45428e",
+    "29_Local_Cell_Attractors": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182",
+    "30_Collective_Stabilization_D": "d103ca92978b24d6d6af59d27b09765ebba1ff4e9ce93e4c46cb29c2e6580bb5",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging": "100d17cdaa83d8f3d985af36a121310713b6347f611225adc2386d3d814f1512",
+    "32_Late_Fixed_Points_and_Collective_Stabilization": "40dc144db0f652d56d565d473613db9bcf358b57599762ddd203f75483c825cd",
+    "33_Seedless_Background_and_Seed_Propagation": "4b277263121af159336f8d21ecc633683de33b592e8f35969e33f4aaa5177c6a"
+  },
+  "task33_hashes": {
+    "manifest.sha256": "4b277263121af159336f8d21ecc633683de33b592e8f35969e33f4aaa5177c6a",
+    "verification.json": "90b9f680c638f6eb5300939910501689fd8183d536358aa0fbb465096f0f9584",
+    "model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "experiment.py": "52a1d15b4c75e0cffda6cb4eb9ed0e7b6a71f309b1317894fe921207dce7c409",
+    "initial_states.npz": "8e66b664e214e3b72c45ef278489201bdef16bc83c3843745085a85b21b45561",
+    "checkpoints/state_10000.npz": "522231143b4720bf9025a0efc38dafc3238560699fd4d5fa2750717a9e7ca226"
+  },
+  "stop": "Task34 only; no training/no seed removal"
+}

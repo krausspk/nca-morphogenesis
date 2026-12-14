@@ -1,0 +1,18 @@
+{
+  "continue_phase2": false,
+  "qualifying_updates": [],
+  "last_update": 400,
+  "last_continuous0": 32,
+  "last_continuous5": 30,
+  "source_continuous5": 30,
+  "rule": "Last400 cont0>=31 and cont5>=29 AND some new eligible cont10>=16.",
+  "safety_stop": false,
+  "mixture_unchanged": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "resume": "Exact end400 weights, Adam and all four RNG streams; not best.pt.",
+  "final_test_not_run": true,
+  "continue": false
+}

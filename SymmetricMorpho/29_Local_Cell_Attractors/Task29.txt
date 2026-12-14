@@ -1,0 +1,191 @@
+TASK 29 — Lokaler 16D-Attraktortest bei eingefrorener Nachbarschaft
+==================================================================
+
+FRAGE UND INTERPRETATION
+------------------------
+Wir untersuchen, ob der 16D-Zustand einer einzelnen Zelle nach einmaliger
+Störung bei FESTEN Zuständen ihrer unmittelbaren Nachbarn zur ungestörten
+lokalen Trajektorie zurückkehrt. Dieser Test ist von der vollständigen
+Regeneration einer F-Form zu unterscheiden.
+
+Begriffliche Korrektur: Auch alle WEISSEN Positionen gehören zum vollständigen
+F-MUSTER. Ohne sie wäre die Figur nicht korrekt. „Schwarze Zielzellen“ und
+„weiße Zielzellen“ bezeichnen hier nur den Binärreadout, nicht Zugehörigkeit
+oder Nichtzugehörigkeit zum Gesamtmuster.
+
+QUELLEN
+-------
+Projektwurzel:
+C:\Dropbox\RECENT\RESEARCH\Neural Cellular Automata\SymmetricMorpho
+
+- Nur originales eingefrorenes F-R1-Modell aus
+  20_Frozen_Robustness_From_Scratch/runs/R1/best.pt (Update 2500).
+  Checkpoint-SHA256:
+  09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc
+- Fertige Zustände aus Task25/raw_full.npz, t=48, insbesondere die acht
+  vorab festgelegten Testorganismen IDs 24..31. Diese Datei enthält bereits
+  seedrelative h-Vollgitter 24x24x16, Logits und Orientierungen (θ=0).
+- PC2-Richtung optional aus Task25/pca_basis.npz mit festem SHA
+  8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69
+- Prüfe alle Quellhashes und die vollständige F-Maske bei t=48.
+- Nichts an alten Aufgaben/Dateien verändern; kein Training, kein neues PCA-Fit.
+
+AUSWAHL: GENAU 12 SEEDRELATIVE ZELLPOSITIONEN
+---------------------------------------------
+Konvention: u rechts, v oben, (row,col)=(-v,u) mod 24.
+
+Schwarze Zielpositionen:
+  A=( 0,+1) erste schwarze Zelle des mittleren Balkens
+  B=(-1,+1) Nachbar links
+  C=(-3,+1) späterer mittlerer Balken
+  D=(-4,+1) Schnittpunkt von Stamm und mittlerem Balken
+  E=(-1,+4) empfindliche Zelle des oberen Balkens
+  F=(-4,-3) unterstes Stammende
+
+Weiße Zielpositionen:
+  G=( 0, 0) Seed
+  H=( 0,+2) oberhalb der ersten schwarzen Zelle
+  I=(+2,+1) jenseits des rechten Endes des mittleren Balkens
+  J=(-3, 0) unterhalb des mittleren Balkens
+  K=(+5,+5) Außenbereich
+  L=(-6,-6) ferner Hintergrund
+
+Alle Klassifikationen anhand der gespeicherten Zielmaske überprüfen. Keine
+nachträgliche Auswahl nach Größe des Effekts; Abweichungen dokumentieren.
+
+EXAKTER LOKALER DYNAMISCHER VERSUCH
+----------------------------------
+Für jede der 8 x 12 Kombinationen:
+
+1. Nimm den gespeicherten vollständigen Organismuszustand bei t=48.
+   Zelle i hat Anfangszustand h_i*(48). Ihre acht Nachbarn im 3x3-Block
+   werden einmal extrahiert und für ALLE späteren lokalen Schritte fest
+   eingefroren. Die unveränderte NCA-Regel verwendet tatsächlich nur
+   N/S/E/W; die vier diagonalen Nachbarn sind nicht direkt beteiligt.
+2. θ der zentralen Zelle bleibt ebenfalls konstant (=0). Es wird einzig
+   der 16D-Vektor dieser zentralen Zelle aktualisiert.
+3. Definiere eine normale lokale Update-Funktion F_N(h_i) mit exakt der
+   Perzeption/MLP/Tanh-Regel des Originalmodells:
+   east, west, north, south aus den eingefrorenen Nachbarn;
+   gx=(east-west)/2, gy=(north-south)/2;
+   lap=(east+west+north+south)/4-h_i;
+   Perzeption concat[h_i,lap,cosθ*gx+sinθ*gy,cosθ*gy-sinθ*gx];
+   delta=model.update(perception);
+   h_next=4*tanh((h_i+0.2*delta[:16])/4).
+   NICHT das Netz approximieren oder den lokalen Zustand nach dem ersten
+   Impuls künstlich wiederherstellen.
+4. Verifiziere für ungestörte h_i(48) den ersten lokalen Update numerisch
+   gegen model.step auf dem ungestörten gesamten Grid. Nord/Süd/Koordinaten
+   besonders sorgfältig prüfen (Originalmodell: north=h.roll(+1,row)).
+
+WICHTIGE UNGESTÖRTE REFERENZ
+----------------------------
+Der gespeicherte Zustand bei t=48 muss unter eingefrorenen Nachbarn KEIN
+Fixpunkt sein. Deshalb zwei parallele Folgetrajektorien mit denselben
+statischen Nachbarn N:
+
+  h_control(0) = h_i*(48)
+  h_pulse(0)   = h_i*(48) + ε d
+  h_control(τ+1) = F_N(h_control(τ))
+  h_pulse(τ+1)   = F_N(h_pulse(τ))
+
+Beide entwickeln sich anschließend frei, ohne weitere Pulse. Der
+ursprüngliche Zustand wird NICHT zurückkopiert. Auch die eingefrorenen
+Nachbarn dürfen sich weder mit der Kontroll- noch mit der Pulstrajektorie
+ändern. Beobachte τ=0..64 einschließlich beider Endpunkte.
+
+IMPUlSE / DOSIS
+---------------
+Nur zwei festgelegte 16D-Normen ε=0.10 und 0.40, jeweils mit +/- Vorzeichen.
+Für jede Dosis und beide Vorzeichen genau drei normierte Richtungen:
+
+  P  = w / ||w||: readout-parallel (Positivkontrolle)
+  O2 = norm(PC2-(PC2·P)*P): readout-orthogonaler PC2-Anteil
+  OR = eine einmalige zufällige readout-orthogonale Richtung,
+       np.random.default_rng(290029), für alle Zellen/Starts gleich.
+
+Die Richtungen, Normen, Orthogonalität, tatsächlichen angewandten Pulse und
+sofortige ΔLogits prüfen und speichern. O2/OR dürfen den Logit unmittelbar
+bis auf float32-Rundung nicht verändern; P verändert ihn vorhersehbar um
++/-ε||w||. Kein Clipping und keine adaptive Dosiswahl.
+
+Budget: 8 Organismen * 12 Positionen * (1 Kontrolle + 12 Pulse) = 1248
+sehr kleine lokale 16D-Zeitreihen bis τ=64. Die 96 Kontrollen nur je
+Organismus/Position einmal simulieren und bei Vergleich wiederverwenden.
+Kein zusätzlicher vollständiger Morphogenese-Rollout.
+
+MESSGRÖSSEN
+-----------
+Primär für jeden Organismus/Ort/Puls/τ:
+  d_pair(τ)=||h_pulse(τ)-h_control(τ)||_2.
+  R(τ)=d_pair(τ)/d_pair(0).
+
+Ergänzend:
+  ||h_control(τ)-h_i*(48)||_2,
+  ||h_pulse(τ)-h_i*(48)||_2,
+  ||h_control(τ+1)-h_control(τ)||_2,
+  Δlogit(τ) und beide Schwarz/Weiß-Readouts.
+
+Primärer Deskriptor „starke Synchronisation im Beobachtungsfenster“:
+  R(τ)<0.01 für alle τ=49..64.
+Kein mathematischer Beweis asymptotischer Attraktion. Dokumentiere Endwert,
+Minimum, Maximum, Zahl synchronisierender Organismen (Nenner 8), und
+nichtmonotone Verläufe. Getrennte Werte pro Ort/Dosis/Richtung/Vorzeichen;
+keine signierte Mittelung von + und - vor der Primäranalyse.
+
+Wichtig: Gleiche Schwarz/Weiß-Ausgabe ist NICHT gleich dem gleichen
+16D-Zustand. Zeige explizit, wie oft binärer Readout übereinstimmt, obwohl
+R(64) deutlich größer null ist.
+
+BEOBACHTETE DYNAMIK VS. ECHTER FIXPUNKT
+--------------------------------------
+Prüfe, ob ungestörte Zentralzustände unter den fixierten Nachbarn gegen
+einen Fixpunkt laufen oder weiterdriften / periodisch werden.
+Dazu ||h_control(τ+1)-h_control(τ)|| in τ=48..63 berichten.
+
+Ergänzend darf für die kontrollierten Zustände bei τ=0 und τ=64 der exakte
+16x16-Jacobian ∂F_N/∂h_i via Autograd berechnet werden, mit Spektralradius
+ρ(J) und größter Singularzahl. Diese Analyse benötigt keine neuen Rollouts.
+ρ(J)<1 ist nur an einem tatsächlichen lokalen Fixpunkt ein direkter
+Linearstabilitätsnachweis; bei nichtstationären Trajektorien darf man daraus
+keine asymptotische Stabilität folgern. Auch nichtnormale Verstärkung und
+zeitabhängige Tangentendynamik berücksichtigen.
+
+ERGEBNISSE / FIGUREN
+--------------------
+Maximal vier gut lesbare Abbildungen:
+1. 3x3-Schema Zentrum frei, Nachbarn eingefroren (vier direkt relevant).
+2. R(τ)-Kurven für vorab fest gewählte Bedingungen an allen 12 Orten,
+   aufgeschlüsselt nach schwarzem/weißem Zielstatus; zeige Mittel und
+   Organismusstreuung, keine Best-Case-Auswahl.
+3. Ort x Interventionsbedingung: R(64) bzw. starke Synchronisation.
+4. Baseline-Drift/Jacobian und verbliebene h-Unterschiede trotz identischem
+   Readout als ergänzende Übersicht.
+
+Bericht ERGEBNISSE.md soll vier Möglichkeiten klar unterscheiden:
+(A) Lokale Synchronisation zweier unterschiedlicher 16D-Startzustände.
+(B) Stationärer lokaler Fixpunkt und dessen Stabilität.
+(C) Gleicher Readout bei weiter unterschiedlichen 16D-Zuständen.
+(D) Fehlende lokale Konvergenz trotz insgesamt stabilem F-Muster:
+    möglicher Hinweis auf kollektive Stabilisierung, noch kein Beweis.
+
+Alle weißen Zielzellen werden ausdrücklich als Teil der vollständigen
+F-Morphologie behandelt. Der lokale Test betrifft eine eingefrorene
+Nachbarschaft und ist NICHT dasselbe wie Regeneration des Gesamt-F.
+
+AUDIT / LIEFERUMFANG
+-------------------
+Schreibe vor Ausführung plan.json mit Quellen/Hashes, festen Orten,
+Organismen, Dosen, Richtungen, RNG-Seed, τ-Horizont und Abbruchregeln.
+Begrenze den Aufwand strikt auf oben festgelegte Fälle; keine nachträgliche
+Dosis-, Orts-, Zeit- oder Kohortenerweiterung.
+
+Neuer Ordner:
+  29_Local_Cell_Attractors
+
+Dateien: Task29.txt, README.md, ERGEBNISSE.md, komplette lokale 16D-Zeitreihen
+(npz), aggregierte und organismenweise TSV/JSON-Ergebnisse, 2–4 Abbildungen,
+Audit/Verifikation, SHA-Manifest. Prüfe bitgleiche unveränderte Quellgewichte,
+keine Winkeländerungen, keinen Eingriff in alte Projekte. Python-Code stets
+mit ZWEI Leerzeichen pro Einrückungsstufe. Nach Bericht vollständig STOPP;
+keine automatische Task30.

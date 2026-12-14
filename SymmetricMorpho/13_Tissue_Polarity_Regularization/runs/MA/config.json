@@ -1,0 +1,14 @@
+{
+  "arm": "MA",
+  "lambda_m": 0.01,
+  "lambda_a": 0.01,
+  "lr": 0.0001,
+  "batch": 8,
+  "source_sha256": "ac67e37f662868b4f3e924b3d1d9b5b651b1fbd5896f07a788b6f05f456b6510",
+  "data_seed": 135720,
+  "pose_seed": 2135720,
+  "validation_seed": 135730,
+  "validation_samples": 32,
+  "max_updates": 800,
+  "torch": "2.5.1+cu118"
+}

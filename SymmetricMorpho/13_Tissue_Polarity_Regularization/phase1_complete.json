@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "K",
+    "M",
+    "A",
+    "MA"
+  ],
+  "updates_per_arm": 400,
+  "total_updates": 1600,
+  "next_step": "Test all four independently selected checkpoints on 64 new starts through t=128."
+}

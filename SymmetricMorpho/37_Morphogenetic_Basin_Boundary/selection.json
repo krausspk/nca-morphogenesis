@@ -1,0 +1,17 @@
+{
+  "primary": null,
+  "visual": {
+    "left": "x0_06",
+    "right": "x1_04",
+    "width": 0.2533593750000001
+  },
+  "identical_mask_prioritized": false,
+  "fallback_pairs": [
+    {
+      "left": "x0_06",
+      "right": "x1_04",
+      "width": 0.2533593750000001
+    }
+  ],
+  "nearest_if_no_adjacent_primary": true
+}

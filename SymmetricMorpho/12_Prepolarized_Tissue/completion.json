@@ -1,0 +1,40 @@
+{
+  "F_complete": true,
+  "replicates": 2,
+  "regular_training_updates": 8000,
+  "updates_per_replicate": 4000,
+  "smoke_updates": 50,
+  "successful_long_model": "F_r2",
+  "long_test_samples": 128,
+  "long_per_pose_samples": 32,
+  "long_continuous_formed48": 128,
+  "selected_checkpoints": {
+    "F_r1": 3300,
+    "F_r2": 3600
+  },
+  "test_horizons": {
+    "F_r1": [
+      128
+    ],
+    "F_r2": [
+      128,
+      512,
+      4096
+    ]
+  },
+  "diagnostics": {
+    "F_r1": [
+      "256_512"
+    ],
+    "F_r2": [
+      "256_512",
+      "1024_4096"
+    ]
+  },
+  "optional_angle_penalty": "not performed; preserve the unregularized minimal baseline",
+  "optional_J": "not performed",
+  "long_term_retraining": "not performed",
+  "additional_angle_noise": "not performed",
+  "neighbor_angle_coupling": "not performed",
+  "conclusion": "The single position marker and perfect common initial polarity suffice for learning a prescribed-position/prescribed-orientation F that remains exact through 4096, with dynamic angles."
+}

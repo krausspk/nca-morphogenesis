@@ -1,0 +1,82 @@
+{
+  "rng": 95744,
+  "follow": 512,
+  "ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "response_times": [
+    1,
+    8,
+    32,
+    128,
+    256,
+    512
+  ],
+  "hidden_pilot_sites": [
+    0,
+    2,
+    8,
+    20,
+    21,
+    92,
+    225
+  ],
+  "patches": {
+    "sensitive": [
+      21,
+      22,
+      45,
+      46
+    ],
+    "robust": [
+      0,
+      1,
+      24,
+      25
+    ],
+    "far": [
+      200,
+      201,
+      224,
+      225
+    ]
+  },
+  "amplitude_factors": [
+    1,
+    4
+  ],
+  "amplitude_floor_norm": 0.1,
+  "pca_sign": "largest coefficient positive",
+  "checkpoint_sha256": "b2cc7d69e91983963ca7c90e44b6cb3b0e2ce3881b82b3c79838d06fb7a68a59"
+}

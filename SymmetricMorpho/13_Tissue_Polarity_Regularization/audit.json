@@ -1,0 +1,94 @@
+{
+  "periodicity": true,
+  "modulo": true,
+  "normalized_means": true,
+  "anchor_gradient_zero_inside_F": true,
+  "penalty_gradients_nonzero": true,
+  "rotations": {
+    "0": {
+      "loss_abs_errors": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gradient_relative_errors": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trajectory_max_errors": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "90": {
+      "loss_abs_errors": [
+        2.9103830456733704e-11,
+        5.960464477539063e-08,
+        5.960464477539063e-08
+      ],
+      "gradient_relative_errors": [
+        6.396690150722861e-05,
+        0.00010371450480306521,
+        0.00037799373967573047
+      ],
+      "trajectory_max_errors": [
+        0.00012946128845214844,
+        0.00026202204753644764,
+        7.009506225585938e-05
+      ]
+    },
+    "180": {
+      "loss_abs_errors": [
+        2.6193447411060333e-10,
+        0.0,
+        0.0
+      ],
+      "gradient_relative_errors": [
+        0.0001865202357294038,
+        9.506916831014678e-05,
+        0.00036615889985114336
+      ],
+      "trajectory_max_errors": [
+        0.00030135177075862885,
+        0.0002231597900390625,
+        0.0001392364501953125
+      ]
+    },
+    "270": {
+      "loss_abs_errors": [
+        6.111804395914078e-10,
+        0.0,
+        5.960464477539063e-08
+      ],
+      "gradient_relative_errors": [
+        0.0001717515115160495,
+        3.8501846574945375e-05,
+        0.00032691494561731815
+      ],
+      "trajectory_max_errors": [
+        0.0002725627273321152,
+        5.745887756347656e-05,
+        0.00012493133544921875
+      ]
+    }
+  },
+  "K_reference_bitwise": true,
+  "resume_bitwise": true,
+  "smoke": {
+    "updates": 30,
+    "seconds": 1.0442974680336192,
+    "seconds_per_update": 0.03480991560112064,
+    "peak_allocated_mib": 561.318359375,
+    "peak_reserved_mib": 1094.0,
+    "arm": "MA",
+    "proceed": true,
+    "losses": [
+      5.274981231195852e-05,
+      0.8190765380859375,
+      0.9339611530303955,
+      0.017583126202225685
+    ]
+  }
+}

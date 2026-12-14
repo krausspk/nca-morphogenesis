@@ -1,0 +1,10 @@
+{
+  "training_updates": 4500,
+  "variants": [
+    "A",
+    "B",
+    "C"
+  ],
+  "replicas": 1,
+  "next_step": "Review pilot progress and measured cost before deciding on phase 2."
+}

@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "updates": 400,
+  "train_seconds": 30.93821695796214,
+  "stage_update_seconds": 15.505755711987149,
+  "stage_process_seconds": 18.16928925999673,
+  "selected_update": 400,
+  "stopped_for_review": true,
+  "continuation": {
+    "from_update": 200,
+    "state_file_sha256": "9615d9df00917e83598a0a234b6761783cf08f484b590d8b35c35723bfead7db",
+    "weights_adam_rng_bitwise_restored": true,
+    "from_end_state_not_best": true
+  }
+}

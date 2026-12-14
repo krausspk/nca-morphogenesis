@@ -1,0 +1,395 @@
+{
+  "archive_sha256": "b88402a8d0423f49b02932629f0274d2567426af7b4450965ed1ce96ff68c6eb",
+  "records": [
+    {
+      "id": "r0616",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 8,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 0
+    },
+    {
+      "id": "r0617",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 9,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 1
+    },
+    {
+      "id": "r0618",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 10,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 2
+    },
+    {
+      "id": "r0619",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 11,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 3
+    },
+    {
+      "id": "r0620",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 12,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 4
+    },
+    {
+      "id": "r0621",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 13,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "other_stationary_candidate",
+        "shift": null
+      },
+      "final": {
+        "outcome": "other_stationary_candidate",
+        "shift": null
+      },
+      "batch": 39,
+      "local_index": 5
+    },
+    {
+      "id": "r0622",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 14,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 6
+    },
+    {
+      "id": "r0623",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 0.6,
+      "replicate": 15,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 7
+    },
+    {
+      "id": "r0624",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 0,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 8
+    },
+    {
+      "id": "r0625",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 1,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 9
+    },
+    {
+      "id": "r0626",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 2,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 10
+    },
+    {
+      "id": "r0627",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 3,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "other_stationary_candidate",
+        "shift": null
+      },
+      "final": {
+        "outcome": "other_stationary_candidate",
+        "shift": null
+      },
+      "batch": 39,
+      "local_index": 11
+    },
+    {
+      "id": "r0628",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 4,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 12
+    },
+    {
+      "id": "r0629",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 5,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 13
+    },
+    {
+      "id": "r0630",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 6,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 14
+    },
+    {
+      "id": "r0631",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 7,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 15
+    }
+  ],
+  "seconds": 54.16445300390478,
+  "code_sha256": "6eb0ff1501482acdf405472376cb31e80a2cd764a02ddcc8add99fd0a58cfce8"
+}

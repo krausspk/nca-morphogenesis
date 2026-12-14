@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "00f4f231bd16fd7c9eb0a7581fed57da895b09678f6c7faf6077728152057b04",
+  "code_sha256": "52a1d15b4c75e0cffda6cb4eb9ed0e7b6a71f309b1317894fe921207dce7c409",
+  "backgrounds": 64,
+  "branches": 2,
+  "max_time": 10000,
+  "device": "cpu",
+  "threads": 2
+}

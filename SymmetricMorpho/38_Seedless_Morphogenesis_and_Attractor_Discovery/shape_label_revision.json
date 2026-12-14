@@ -1,0 +1,8 @@
+{
+  "reason": "Complete contained F templates with extra pixels are reported separately, not mislabeled as fragments. Only derived descriptive labels; no scientific trajectory, exact-mask success criterion, canonical class or confirmation selection changed.",
+  "original_metadata_hashes": {
+    "runs_screen.json": "68c9c5e1dce46614c423f721e4f68a2bbbfd53ef46b6c28a18fc16cb024bceda",
+    "runs_confirmed.json": "155768a0d3b2933f0c5699f84e725017e389f41b486dc8943dc3efbed7fe2cb5"
+  },
+  "changed_flags": []
+}

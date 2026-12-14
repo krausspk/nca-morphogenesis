@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r0625",
+    "role": "robust",
+    "P": 1.0,
+    "sigma": 1.0,
+    "max_ordinary_error": 0,
+    "max_postpulse_error": 0,
+    "fixed_outcome": "F0",
+    "final_outcome": "F0",
+    "horizon_main": 8192,
+    "horizon_archived": 8192
+  },
+  {
+    "id": "r0368",
+    "role": "regenerative",
+    "P": 0.03,
+    "sigma": 4.0,
+    "max_ordinary_error": 1,
+    "max_postpulse_error": 1,
+    "fixed_outcome": "F0",
+    "final_outcome": "F0",
+    "horizon_main": 8192,
+    "horizon_archived": 8192
+  },
+  {
+    "id": "r0563",
+    "role": "nonreturn",
+    "P": 0.3,
+    "sigma": 4.0,
+    "max_ordinary_error": 16,
+    "max_postpulse_error": 16,
+    "fixed_outcome": "unresolved",
+    "final_outcome": "other_stationary_candidate",
+    "horizon_main": 8192,
+    "horizon_archived": 14096
+  }
+]

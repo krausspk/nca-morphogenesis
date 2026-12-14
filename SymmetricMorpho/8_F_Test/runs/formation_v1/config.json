@@ -1,0 +1,21 @@
+{
+  "output": "runs/formation_v1",
+  "device": "cuda",
+  "capture": false,
+  "control_updates": 6000,
+  "validate_every": 200,
+  "validation": 64,
+  "batch": 8,
+  "torch": "2.5.1+cu118",
+  "train_seed": 85720,
+  "validation_seed": 85730,
+  "learning_rate": 0.001,
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "ink_weight": 4.0
+}

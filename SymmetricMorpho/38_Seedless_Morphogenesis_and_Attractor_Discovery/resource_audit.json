@@ -1,0 +1,30 @@
+{
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/38_Seedless_Morphogenesis_and_Attractor_Discovery",
+    "free_bytes": 1567170273280,
+    "output_bytes": 138317249,
+    "inodes_free": 98303515
+  },
+  "screen_seconds": 131.10519189399201,
+  "confirmation_seconds": 332.9865985950455,
+  "simulation_seconds_sum": 464.0917904890375,
+  "compute_budget_seconds": 14400,
+  "all_mandatory_complete": true,
+  "optional_complete": 96,
+  "screen_GPU": "physical1; processcuda0",
+  "confirmation_CPU_threads": 2,
+  "peak_RAM_GiB_estimate": 3,
+  "peak_RAM_measurement": "not instrumented; estimate, not observed peak",
+  "runtime_estimate": {
+    "max_compute_seconds": 14400,
+    "estimated_screen_seconds": 94.59986967086792,
+    "estimated_total_seconds": 1294.599869670868,
+    "estimated_peak_output_MiB": 210,
+    "estimated_RAM_GiB": 3,
+    "target_MiB": 256,
+    "hard_MiB": 512,
+    "data_reserve_GiB": 5,
+    "inode_reserve": 5000
+  },
+  "no_system_archives": true
+}

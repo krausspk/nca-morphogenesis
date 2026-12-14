@@ -1,0 +1,19 @@
+{
+  "training_complete": true,
+  "continue_training": false,
+  "regular_updates": 100,
+  "selected_update": 100,
+  "validation_continuous_source": {
+    "0": 32,
+    "5": 21,
+    "10": 2
+  },
+  "validation_continuous_selected": {
+    "0": 32,
+    "5": 27,
+    "10": 8
+  },
+  "reason": "Credible fixed-validation gain at5 and10 degrees without zero-noise regression. Select update100 by the predeclared rule and finish the prescribed short pilot with one independent paired test. No automatic extension to200.",
+  "final_seed_fixed_before_training": 175740,
+  "optional_task16_reference_evaluation": false
+}

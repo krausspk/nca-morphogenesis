@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "35_Fixed_Point_Verification_and_Spectral_Stability/roots.json": "5b51b5b823074f0387560d3e8af0e5db9a25721ccacb1239284d596035727f5f",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/summary.json": "b73ed3f73997f4804ae93f15896f7c67718b3ef7e9856e2295f85ab77c5d9345",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_spectral.json": "69ffdf0c24e4057f48c4327f1df89b2bca8258dd349b1e204d928907b92c4c26",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_local.json": "485a40299740dc9f115fc91ea9ccc62a05ec5fee3e48ee5f27cb954af372843c",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/derivative_checks.json": "284b34140f10fe92c187164f0839aaf317969f6c34deac31c981c24d842b7ea2",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/nonlinear_per_trial.tsv": "8579229ae5d6757ceb63b419fb4ef8b5c1b63ab31c283aa2c339796b43765364",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_all_modes.tsv": "cf8acd15aa7bb0540e8aa3ab8bcb8fbe022d3213bc0a4f5f9bd6c77ab2f75aa1",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F_eigenpairs.tsv": "08c3a4d83bbe804c882e125b1afbabe14b553053c4d9fae813d5e40a79606c6f",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/verification.json": "596bde45ef85301ae9575f005569ff81930f00f3c9e77c23c9a755bf99b8e653",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/README.md": "a58100a94e2a83e218c5927043d0cb2d681994566735323ce6d7334662d31872",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/summary.json": "7fb2ec6834be293ae3784bfaca6c07635ff4497e215919233a913358fd669195",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/lifetimes.tsv": "434d18efbf6b88eea70dc621b8a9fdbbca89b74d3b81fe29b873615dc5ffc7cb",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/README.md": "d170d1193aaff308f7fe0e0bd0ba7633379ce024180fcea8c8a3fbde988f750e",
+    "34_Localized_Excitations_and_Background_Competence/README.md": "df4bf905d8f926a1923c86b7f8f9e6daac795d59c62e64946cd96562e99bbb66",
+    "20_Frozen_Robustness_From_Scratch/runs/R1/best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/roots.npz": "8b1605c1393434ef2bd21db256e865e83be62f895f36c9b056f7d81a4efd4ed9",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/target.npz": "8be4407caf38a8eb60381a81b4cd328663600a465e56ab336a14ef69bed3a7bb",
+    "34_Localized_Excitations_and_Background_Competence/reconstruction64.npz": "a1b6d6a8fd8ae1ebd99b0e08badb199ae9673c13d19d1a57f67256c28b11982b",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_relaxation.npz": "3f7eadfac671698afcfb775fa4405968c881bc7553a0ef867b84794f0e439470",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_trials.json": "3adf5d97c9e5c2cf1044edd43df8f2d430bcd8bb8a405a09cce9c85c0be68c56",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_blocks.npz": "1a635154eb0c7a207754dff222ed54038b66f4b5fcb52152da66d0e5b2f5ed4a",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_relaxation.npz": "03b86fec5f68b345bcd5940f3bf25f273b7ca1627814afadc322178fb962dc7f",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_trials.json": "513c3b4823f1165e6cee777d645f655c758d61320f73b1a35774bf4cf2b54ea9",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_blocks.npz": "4a24b655bc006e659dd72bfaba91183eb0867c7df1fc7fe8b6e3a16b78ba9156",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/W_fourier.npz": "6e5c28a8282afede6b4765e346cc0aa5fda5597415d182927e92710d3e107a64",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_dense.npz": "d148af407a622fed7a225bdca0a5a2e73a3d581914719dc89443e2b29b8bde07",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/hidden_summaries.npz": "ae3bfddb700db19a8ebf6efd2625bc8aebc05e4dbb211f9912ddafba3260e7bb",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0000.npz": "2aae347fb4a9d4099428f5a713e0c0f9ec29bc899d156e72292e89f40511abf6",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0001.npz": "d3b35b3ab55ce8b2d5491eb236e94636cf0b8f4253fb57ee2d27ff919e88247e",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0002.npz": "25099d8102f2da302670001d47280e02b18991130354af095c6c4ae136bf5200",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0003.npz": "d3099a2043305efa55d81fdd1f5e37652db71b59288d66c584b9724b37e79ca7",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0004.npz": "49ee3c6e88f2ad13579abec7bad9db8b632fb0b71acc5cf3ae68d373fd5ba1d7",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0005.npz": "2f5ab577445581719b09530a140e9eb4adbe052bc456603c3dabb5a395198553",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0006.npz": "03bc24248be888ff33bdf1140a3d50bd8309dc4bcdac6a1aa7efe3fdaa98e40b",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0007.npz": "68c01257f01e507404108ea0dc5c510e06b046149863f08cffa9d8c0f8ab9218",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0008.npz": "1f1ef3fcbaa5570e334819b6909aa182f51bd4a98116e9f3c7c6527509f1f000",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0009.npz": "6409f7ee5d8f884ceb13b2bf61c95d2f58c357cc6e1af3c94b32345ed50b08a3",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0010.npz": "182bada50822e957c0218a1396fd137925610c53d375a295504ef38620eac657",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0011.npz": "8dc2a49d81ff299376d8d07d3540447cb16fb919ad858408a24ffb00c504c02b",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0012.npz": "349a5f4b0331d820ca00c112b0a96901e3bcd91aa24b2c2e40289da659fcb914",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0013.npz": "814fade30c355f48a1f1960990513a46957ecc593925f9ef01e67fff7b760817",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0014.npz": "5f4fe3c503a8bf628ed9f1a269eebafa00ce7d461a496caa40af121c8953f9dd",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0015.npz": "920a18d53391f770d26a03de139a943a317904a32a279225f1424389cdc4036c",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0016.npz": "8014b91074c945edf14c3523e479ce03b8cf1a4981d06605f55f7348ebc9c983",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0017.npz": "74ed1b0256165499a86d45fc12653f3edb508d22d397cdc67dad45c048e6be31",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0018.npz": "15c3534c6528bef99bb2317128dc960a321f8526efe5bf9f2b1a80cee1fed61b",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0019.npz": "10e8d0e5200756976df0be9e7d15aa286400c62d840642c21ae91ea193656d51",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0020.npz": "01de51d2729ed6e9eb0ecfb783f54fc16ebf6dce678cfbc81432cf0a95f1553b",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0021.npz": "5f2eaa20cf9d6145e39c5b258647e5335d50677d80e8c9c0a8349863310a162f",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0022.npz": "f9482e8bb13ce6475a7b9f0b594b578b7e3a64570eb01fb57b7d0cdf1cefe316",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0023.npz": "3caf3f9b11bdb6e7da15e1f43c232bbc52ea164f93dc2e9924a7e0a9af13d53a",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/traces/part_0024.npz": "0fc67a7d67644ee8bb4a0d90cb5a37d7d9331d543f9de64c448c07da32b38134"
+  },
+  "figure_data_sha256": "88e86cff82efb557f380a993a07def68ffa0e2a294361e11ef86737d7f8610b4",
+  "PCA": {
+    "times": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      9999,
+      10000
+    ],
+    "organisms": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "weighting": "equal weight per archived organism/time pair (112 samples)",
+    "features": "all9216 C-order state components; centered, no standardization, fixed organizer-relative alignment",
+    "explained_variance": [
+      0.9758564736109474,
+      0.016885653220247498
+    ],
+    "new_simulations": false
+  },
+  "coverage": "Task34 fields at14 archived times only; transition to persistently sampled-correct F bracketed by16 and32, exact intervening time unavailable for all8 float64 runs",
+  "root_F_pairwise_max_RMS": 4.3161300080877726e-16,
+  "rhos": [
+    0.9552511607045773,
+    0.9891312868530506
+  ],
+  "modal_times": [
+    21.843133391577254,
+    91.50630180733214
+  ],
+  "return_counts": [
+    42,
+    30
+  ],
+  "root_residuals": [
+    2.0733247781937857e-15,
+    1.2160745037110801e-18
+  ],
+  "new_simulations": false,
+  "seven_panel_revision": {
+    "panel_order": [
+      "a: fixed points",
+      "b: stabilization",
+      "c: original PCA",
+      "d: residual PCA",
+      "e: V(t)",
+      "f: spectra",
+      "g: nonlinear return"
+    ],
+    "residual_source_sha256": "c66aab072de9771663ca2b37d210ec8c58b9bb17e5f2ef7d22d6a25d1a9311e6",
+    "new_simulations": false
+  }
+}

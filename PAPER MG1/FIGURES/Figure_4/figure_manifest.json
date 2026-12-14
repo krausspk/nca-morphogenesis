@@ -1,0 +1,19 @@
+{
+  "outputs": {
+    "Fig_4.pdf": "f3b0676871551fc682a5dfa404b06f92ac6e51647fa73c77f9c9d5004147e458",
+    "Fig_4.svg": "7cdac57e7a581e3f07f5cc7c0bc97091469946ac395754f9e50cca53686dfd56",
+    "Fig_4.png": "301084a28aa706a407959c5995e2a341cf84b9700fcd2dd10ef38c96b6f7cdfd",
+    "supplementary\\Fig_S10.pdf": "f88a76003787f2c46b2eec3844b74cf694d85bd57d9514625f282efab7df36fb",
+    "supplementary\\Fig_S10.png": "edd8ff49fe3a0398a72f90a453d5a7948e896dfac075c866354146fd3ced1227",
+    "supplementary\\Fig_S10.svg": "eed2cc8fcbaa59f198c7abccb46ea8cc9bb35caa137d7747f55405d1c7b8d3fd",
+    "supplementary\\Fig_S9.pdf": "ccf0143572502f38449e43ed29711d75cc885f4cb35c7dbe8893c678c4b060cc",
+    "supplementary\\Fig_S9.png": "a9158173a1640d6301665b7d7c35542ff1fdcf20ca21aabdedd0db479e62139d",
+    "supplementary\\Fig_S9.svg": "6badda853f393abe9abe737589db34bd3fb4c9a56d90f72511a8ecb22ce6014f"
+  },
+  "width_mm": 180,
+  "panels": "lowercase (a),(b),...",
+  "snapshot_ages": [
+    0,
+    16
+  ]
+}

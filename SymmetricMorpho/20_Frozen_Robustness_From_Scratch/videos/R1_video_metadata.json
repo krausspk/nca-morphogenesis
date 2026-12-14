@@ -1,0 +1,50 @@
+{
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "selected_update": 2500,
+  "seed": 205740,
+  "pose_seed": 2205740,
+  "z_seed": 205742,
+  "examples": "First test-set organism per pose, chosen without looking at outcome",
+  "organism_ids": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "seed_positions": [
+    199,
+    414,
+    388,
+    505
+  ],
+  "phi_degrees": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "sigma_degrees": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "all_angles_bitwise_frozen": true,
+  "steps": 256,
+  "illustrative_trajectories": 16,
+  "elapsed_seconds": 0.9351545919780619,
+  "note": "Additional visualization only; original training/test results unchanged.",
+  "video_file": "R1_Morphogenese_t0-256.mp4",
+  "output_fps": 24,
+  "encoded_frames": 782,
+  "duration_seconds": 32.583333333333336,
+  "simulation_frames": 257,
+  "dimensions": [
+    1376,
+    1440
+  ],
+  "render": "grayscale probabilities, nearest-neighbor pixels, seed-centered torus",
+  "video_sha256": "8b7f8b371f2342abbfcce89479de3ac41a81dccef4edb83105dffdaedf63d9f2",
+  "verified_codec": "H.264 / yuv420p",
+  "verified_final_frame": "Decoded frame at32.5s shows t=256/256."
+}

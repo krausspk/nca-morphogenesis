@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "all_six_figure_copies_identical": true,
+  "all_figures_pure_vector": true,
+  "final_main_pages": 9,
+  "final_supplement_pages": 5,
+  "all_supplement_labels_resolved": true,
+  "oversized_floats": false,
+  "figure_data_SHA256": "3817ec2d58b57cd028d3496b850cf5f3dab718bba115db4d5dc07d51cd1e9cf8",
+  "main_pdf_SHA256": "e13ce772b7f610023b4b4f4d02253514f821951f6e3eda20b04736fa07402a19",
+  "supplement_pdf_SHA256": "e406d54974d562c56528f8a0b5c0e87b36d6687afa3018ad9fe3addb5c7710ce",
+  "main_tex_SHA256": "9dff7141c9df9536450de3e49025b6cab2ad3565f75115355658158cd135d1fe",
+  "supplement_tex_SHA256": "8afa9fa3350d06f1d96e2558b5ada5130eb87d41b57500f7f7d83828d53c4e9c",
+  "source_audit_SHA256": "f0e8995255f773635c5bf8803b01358807a8b76e1a03945991f830a42a9a43cc",
+  "environment": {
+    "python": "3.9.5",
+    "numpy": "1.23.5",
+    "matplotlib": "3.4.3",
+    "torch": "2.8.0+cpu"
+  }
+}

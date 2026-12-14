@@ -1,0 +1,12 @@
+{
+  "old_sha256": "abe4eca73d95ea119742f057f85c33e24cbff7ed1b65adb1162db1c6a9437ee0",
+  "new_sha256": "14e0bfcf7ff6e239d03d5cce24b127d2e9cd223490d6e1a87cd1e547257332f1",
+  "caption_only": true,
+  "caption_words": 137,
+  "start_byte": 41844,
+  "end_byte": 43040,
+  "rendered_page_checked": 17,
+  "old_text_outside_caption_preserved": true,
+  "no_new_float_or_reference_warning": true,
+  "new_caption": "\\textbf{Spontaneous spatial organization without an organizer.}\nThe learned medium organizes random initial fields into spatial patterns\nwithout a designated organizer.\n\\textbf{(a)} Examples show three outcomes: return to white tissue, formation\nof a stationary pattern, and persistent dynamics.\n\\textbf{(b)} The outcome depends on the starting state. Stronger fluctuations\noften generate patterns, whereas perturbations around mature white tissue\nreturn to white.\n\\textbf{(c)} Horizontal stripes dominate the repertoire, accompanied by\nirregular arrangements and small localized structures. The target F does\nnot reappear as an isolated, exact pattern.\n\\textbf{(d)} Microscopic activity distinguishes settled patterns from\nongoing dynamics. These selected examples illustrate possible behaviors\nrather than their relative frequencies. The trained rules thus support a\nbroader repertoire of self-organization than the target prescribed during\ntraining, while the preferred orientation remains externally specified.\nFurther examples and numerical details are provided in Supplementary\nFigures~S17--S19."
+}

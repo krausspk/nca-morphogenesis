@@ -1,0 +1,18 @@
+{
+  "audit_seconds": 2.1131797109846957,
+  "discarded_smoke_updates": 20,
+  "smoke_seconds_included_in_audit": 0.6106519339955412,
+  "regular_updates": 400,
+  "update_wall_seconds": 12.069297667010687,
+  "training_process_wall_seconds_approx": 17,
+  "training_log_birth_unix_seconds": 1795092737,
+  "training_complete_mtime_unix_seconds": 1795092754,
+  "process_timing_method": "Server stat %W for train400.log to stat %Y for phase_400.json; ~1s resolution, includes startup/capture/validation/output.",
+  "final_test_seconds": 1.9320146319805644,
+  "validation_trajectories": 480,
+  "final_test_trajectories": 512,
+  "gpu": "physical GPU1, GTX TITAN X",
+  "torch_training": "2.5.1+cu118",
+  "numpy_training": "2.5.4",
+  "sequential": true
+}

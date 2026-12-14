@@ -1,0 +1,16 @@
+{
+  "continue": true,
+  "replicas": 2,
+  "next_end": 4000,
+  "evidence": {
+    "smoke_seconds_per_update": 0.03333787109993864,
+    "peak_allocated_mib": 316.76708984375,
+    "A_best_exact32_48": "32/32 at update 900; subsequent training fluctuates",
+    "B_best_exact32_48": "32/32 at update 1200, retained at update 1500",
+    "C_best_soft_iou": 0.372041791677475,
+    "C_initial_soft_iou": 0.03172,
+    "pilot_training_seconds": 138.92014085000847
+  },
+  "reason": "Normal GPU performance, exact early F formation for A and B, and visible improvement for C justify the specified comparison to 4000 updates. Resume the existing pilot states and add one independent paired seed. C remains included despite the more difficult learning task. Stop after 4000 and inspect all six validation histories before deciding on 6000.",
+  "pilot_assessed": true
+}

@@ -1,0 +1,14 @@
+{
+  "host": "research-gpu",
+  "address": "100.96.211.21",
+  "user": "claus",
+  "tmux": "nca4d42",
+  "directory": "/data/claus/private/SymmetricMorpho/42_4D_F_Morphogenesis",
+  "log": "training.log",
+  "status": "status.json",
+  "physical_GPU": 1,
+  "runs": 2,
+  "updates_per_run": 10000,
+  "wall_limit_hours": 6,
+  "monitoring": "None after startup; inspect only on user request"
+}

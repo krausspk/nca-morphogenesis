@@ -1,0 +1,15 @@
+{
+  "host": "research-gpu",
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "scipy": "1.16.3",
+  "torch": "2.5.1+cu118",
+  "actual_output_directory": "/data/claus/private/SymmetricMorpho/36_Spatial_Structure_of_Morphogenetic_Eigenmodes",
+  "storage": {
+    "path": "/data/claus/private/SymmetricMorpho/36_Spatial_Structure_of_Morphogenetic_Eigenmodes",
+    "free_bytes": 1567438159872,
+    "total_bytes": 1584180465664
+  },
+  "dtype": "float64/complex128",
+  "CPU_threads": 2
+}

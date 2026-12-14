@@ -1,0 +1,65 @@
+{
+  "phase_a": [
+    [
+      64,
+      400,
+      0.0002
+    ],
+    [
+      96,
+      500,
+      0.0002
+    ],
+    [
+      128,
+      900,
+      0.00012
+    ]
+  ],
+  "phase_b": [
+    128,
+    1500,
+    0.0001
+  ],
+  "seed_times": [
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "pool_times": [
+    1,
+    8,
+    16,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "pool_ages": [
+    48,
+    64,
+    96,
+    128,
+    192,
+    256
+  ],
+  "training_seeds": [
+    85820,
+    85821
+  ],
+  "pool_seed": 85822,
+  "validation_seed": 85830,
+  "f_source_sha256": "b2cc7d69e91983963ca7c90e44b6cb3b0e2ce3881b82b3c79838d06fb7a68a59",
+  "validation": 64,
+  "batch": 8,
+  "validate_every": 100,
+  "device": "cuda",
+  "early_stop": "64/64 validation starts exact in every step 32\u2013512"
+}

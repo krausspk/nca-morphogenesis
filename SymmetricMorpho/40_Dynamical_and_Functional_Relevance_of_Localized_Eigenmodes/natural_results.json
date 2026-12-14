@@ -1,0 +1,159 @@
+{
+  "floor": 1e-13,
+  "checkpoint_checks": [
+    {
+      "t": 0,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 1,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 2,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 4,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 8,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 16,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 32,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 64,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 128,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 256,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 512,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    },
+    {
+      "t": 1024,
+      "component_RMS": 0.0,
+      "maximum_component": 0.0,
+      "bitwise": true
+    }
+  ],
+  "onsets": [
+    {
+      "organism": 0,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 362,
+      "linear_onset_E05": 64
+    },
+    {
+      "organism": 1,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 354,
+      "linear_onset_E05": 67
+    },
+    {
+      "organism": 2,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 362,
+      "linear_onset_E05": 63
+    },
+    {
+      "organism": 3,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 361,
+      "linear_onset_E05": 64
+    },
+    {
+      "organism": 4,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 347,
+      "linear_onset_E05": 65
+    },
+    {
+      "organism": 5,
+      "first_exact": 28,
+      "stable_exact_through1024": 28,
+      "linear_onset_E01": 368,
+      "linear_onset_E05": 63
+    },
+    {
+      "organism": 6,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 368,
+      "linear_onset_E05": 64
+    },
+    {
+      "organism": 7,
+      "first_exact": 27,
+      "stable_exact_through1024": 27,
+      "linear_onset_E01": 371,
+      "linear_onset_E05": 64
+    }
+  ],
+  "archive_times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    9999,
+    10000
+  ],
+  "prediction_rows": 600,
+  "projector_reliability": {
+    "P11": true,
+    "P45": true
+  },
+  "ratio_definition": "full-vector nonlinear residual; omit ratios below unperturbed-control floor",
+  "oblique_warning": "squared oblique norms not additive fractions; cross term reported",
+  "seconds": 95.86319065093994
+}

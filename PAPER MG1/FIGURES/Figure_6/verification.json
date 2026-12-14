@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "source_files_unchanged": 128,
+  "all_endpoint_rows": 115,
+  "coarse_points": 101,
+  "coarse_counts": {
+    "W": 40,
+    "F0": 36,
+    "other_stationary_candidate": 25
+  },
+  "coarse_unique_masks": 11,
+  "additional_coarse_masks": 9,
+  "expanded_unique_masks": 13,
+  "all_affine_readout_masks_checked": true,
+  "stationarity_tails_checked": 35,
+  "max_independent_tail_RMS_error": 4.81482486096809e-35,
+  "M7_same_mask_different_state_RMS": 0.013399047280897337,
+  "independent_replay_max_RMS": 1.1266301844728975e-13,
+  "independent_replay_binary_masks_exact": true,
+  "figures": [
+    {
+      "name": "Fig_6",
+      "pages": 1,
+      "width_mm": 180,
+      "embedded_raster_images": 0,
+      "PNG_dpi": [
+        359.9942,
+        359.9942
+      ],
+      "pdf_sha256": "29e80fc51cfb568e6ee513fbf88a695609971e37eead09d42deaf6470ed95e50"
+    },
+    {
+      "name": "Fig_S15",
+      "pages": 1,
+      "width_mm": 180,
+      "embedded_raster_images": 0,
+      "PNG_dpi": [
+        359.9942,
+        359.9942
+      ],
+      "pdf_sha256": "1dda99b7736f298f2c6648815ffc1ac321d9ae8bf53bb287f33f26ed7730f95c"
+    },
+    {
+      "name": "Fig_S16",
+      "pages": 1,
+      "width_mm": 180,
+      "embedded_raster_images": 0,
+      "PNG_dpi": [
+        359.9942,
+        359.9942
+      ],
+      "pdf_sha256": "b12356a5ceade2173f988d148b9b24078490d630c2309f863e663bf5c7ab428d"
+    }
+  ],
+  "documents": {
+    "main.tex": {
+      "original_bytes_preserved": true,
+      "no_new_float_or_reference_errors": true
+    },
+    "suplemental.tex": {
+      "original_bytes_preserved": true,
+      "no_new_float_or_reference_errors": true
+    }
+  },
+  "new_simulations": 0,
+  "new_training": 0,
+  "existing_template_warning": "Frontiers class already reports an8.53581pt title hbox and3.49998pt output vboxes in original supplement; new figures have no oversized floats or undefined references",
+  "script_sha256": {
+    "assemble_documents.py": "d25cecfb770de59afbfbb997b9b05d7a43b9a2819d2cdcf62e82fada6674f918",
+    "plot_figures.py": "7bb4af9d4d69c29c188cc9348d803ae74add8fb66944147302cc82f11dfd4720",
+    "prepare_data.py": "37b0bd5919d4ffeaf8c90c9d3d62adf97348049061cadc5b50fe7eae7330c498",
+    "publish.py": "96f3fb4842fac305419a7425153b5dfc0faefd0a94ae621d86400d332c080742",
+    "verify_data.py": "1857be011f3bc1a2490b3bcb0e59bf22ed026b0d22344074b2e47493e7b68644"
+  }
+}

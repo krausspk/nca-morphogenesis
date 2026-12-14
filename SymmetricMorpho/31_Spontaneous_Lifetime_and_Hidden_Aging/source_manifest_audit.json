@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "tasks20_through30": [
+    {
+      "folder": "20_Frozen_Robustness_From_Scratch",
+      "entries": 73,
+      "manifest_sha256": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7"
+    },
+    {
+      "folder": "21_Frozen_Robustness_J",
+      "entries": 74,
+      "manifest_sha256": "e45ffa3d6089be392bd2ab02768247186160e3ae8de79188adccd08044fe4385"
+    },
+    {
+      "folder": "22_Relative_Position_Probes",
+      "entries": 28,
+      "manifest_sha256": "c5c9511a9eca8315d9ab655f888d07ba24c258125e3f8035f8741776a49b8212"
+    },
+    {
+      "folder": "23_Position_Probe_Followup",
+      "entries": 55,
+      "manifest_sha256": "c4b2f2cf9892bb2eb3878292fcbd3e6c61edd77370cc005b7cd79fa2961c207b"
+    },
+    {
+      "folder": "24_F_Activation_Timing",
+      "entries": 33,
+      "manifest_sha256": "454493c57f635e9d0def48c45cb376b98016587c22cccaf3ef523dc8a2973385"
+    },
+    {
+      "folder": "25_Hidden_Morphogenetic_Fields",
+      "entries": 43,
+      "manifest_sha256": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5"
+    },
+    {
+      "folder": "26_PCA_Causal_Interventions",
+      "entries": 65,
+      "manifest_sha256": "001e5d76951635fd8808bec8a9f3216749cf2f464544ee83cfc7b14e18b712f1"
+    },
+    {
+      "folder": "27_Early_PCA_Morphogenesis",
+      "entries": 47,
+      "manifest_sha256": "1f2e4c3394c72346932e8bafad2110afc931ccd065213e285150c74fcd1525c7"
+    },
+    {
+      "folder": "28_Hidden_Individuality",
+      "entries": 33,
+      "manifest_sha256": "8747bba21d4a4d913b820c83edd8e647fe93d39a20e9396b9179f5f3ab45428e"
+    },
+    {
+      "folder": "29_Local_Cell_Attractors",
+      "entries": 34,
+      "manifest_sha256": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182"
+    },
+    {
+      "folder": "30_Collective_Stabilization_D",
+      "entries": 47,
+      "manifest_sha256": "d103ca92978b24d6d6af59d27b09765ebba1ff4e9ce93e4c46cb29c2e6580bb5"
+    }
+  ],
+  "source_files_changed": false
+}

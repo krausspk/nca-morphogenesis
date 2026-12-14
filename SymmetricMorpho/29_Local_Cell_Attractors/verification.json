@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "stored_transition_count": 79872,
+  "independent_numpy_transition_max_abs": 3.570546174280764e-07,
+  "analytic_Jacobian_max_abs": 8.388427841232726e-08,
+  "stored_readout_max_abs": 2.6804357702303605e-06,
+  "source_hashes_pass": true,
+  "all_source_patches_exact": true,
+  "all_initial_impulses_exact": true,
+  "all_R_close_and_sync_exact": true,
+  "float64_metric_atol": 1e-13,
+  "float64_metric_rtol": 1e-12,
+  "recomputed_direction_atol": 2e-14,
+  "saved_direction_sha_exact": true,
+  "organism_and_aggregate_tables_pass": true,
+  "no_new_rollouts": true,
+  "no_new_autograd": true
+}

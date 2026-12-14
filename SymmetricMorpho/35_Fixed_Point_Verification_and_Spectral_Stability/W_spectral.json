@@ -1,0 +1,70 @@
+{
+  "rho": 0.9552511607045773,
+  "margin": 0.04474883929542273,
+  "dominant_index": [
+    0,
+    0,
+    0
+  ],
+  "max_eigenpair_absolute_residual": 5.587578076895997e-15,
+  "conjugate_symbol_max_abs": 2.220717083251841e-16,
+  "k0_uniform_jacobian_max_abs": 3.3306690738754696e-16,
+  "FFT_JVP_relative_error": 3.6688974732846484e-16,
+  "sinusoid_checks": [
+    {
+      "nx": 0,
+      "ny": 0,
+      "relative_error": 3.670555261559701e-16
+    },
+    {
+      "nx": 0,
+      "ny": 1,
+      "relative_error": 2.82133304948181e-16
+    },
+    {
+      "nx": 1,
+      "ny": 0,
+      "relative_error": 3.0167897769218933e-16
+    },
+    {
+      "nx": 7,
+      "ny": 5,
+      "relative_error": 2.8178738590107244e-16
+    },
+    {
+      "nx": 12,
+      "ny": 12,
+      "relative_error": 4.166879018669476e-16
+    }
+  ],
+  "ReLU": {
+    "min_abs": 0.003910670743029657,
+    "quantile_probabilities": [
+      0,
+      0.001,
+      0.01,
+      0.1,
+      0.5,
+      0.9,
+      1
+    ],
+    "absolute_quantiles": [
+      0.003910670743029657,
+      0.003910670743029657,
+      0.003910670743029657,
+      0.21079993515272386,
+      1.300202627136422,
+      2.3857056734419806,
+      3.3611176264731766
+    ],
+    "closest_index": [
+      0,
+      0,
+      21
+    ],
+    "closest_value": 0.003910670743029657,
+    "exact_zeros": 0,
+    "ambiguous_le1e12": 0
+  },
+  "nnz": 737280
+}

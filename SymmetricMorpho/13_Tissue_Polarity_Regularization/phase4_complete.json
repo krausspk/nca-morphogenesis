@@ -1,0 +1,18 @@
+{
+  "arms_512": [
+    "K",
+    "M",
+    "A",
+    "MA"
+  ],
+  "arms_4096": [
+    "K",
+    "M",
+    "MA"
+  ],
+  "elapsed_seconds": 16.890191390004475,
+  "evaluated_cohorts_seconds": 83.06441933102906,
+  "note": "A prior attempt completed the cohort tests, then stopped before dynamics because of a time-variable name collision; see phase4_attempt1.log. Cached cohorts are reused unchanged.",
+  "gpu": "GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4",
+  "sequential": true
+}

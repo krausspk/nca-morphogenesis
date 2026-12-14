@@ -1,0 +1,171 @@
+TASK 26 — Kausale PCA-Interventionen in der frühen F-Morphogenese
+================================================================
+
+ZIEL
+----
+Kurzer, kontrollierter Eingriffspilot: Steuern Änderungen verborgener
+16D-Zustandsrichtungen die spätere Schwärzungssequenz, auch wenn sie den
+aktuellen Readout-Logit NICHT ändern? Vergleiche readout-wirksame mit
+readout-orthogonalen PCA-Impulsen an der ersten schwarzen Zelle (0,+1)
+und am Seed (0,0). Keine neuen NCA-Gewichte, keine Probes, keine PCA-Neufits,
+keine umfassenden Ablationen. Keine Behauptung, PCA-Achsen seien bereits
+kausale Eigenmoden des NCA.
+
+NEUER ORDNER
+------------
+/home/claus/projects/SymmetricMorpho/26_PCA_Causal_Interventions
+Alle bisherigen Task-Ordner unverändert lassen. Task25 ist Daten-/Basisquelle.
+
+QUELLEN UND GEOMETRIE
+--------------------
+- Unveränderter Checkpoint:
+  20_Frozen_Robustness_From_Scratch/runs/R1/best.pt
+  SHA256 09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc.
+- SteerableNCA('B'), h∈R^16, 24×24-Torus, theta exakt eingefroren.
+- Task25: pca_basis.npz (eine globale PCA aus 24 Fitorganismen, Mittelwert
+  mu, Basis E, Eigenwerte, readout w und Bias b). Herkunft/Orthonormalität,
+  w/b und Checkpointhash verifizieren. PCA NICHT neu fitten oder auf
+  Interventionsdaten anpassen.
+- Koordinaten u rechts, v oben, Seed (0,0), (row,col)=(-v,u) mod 24;
+  Task20 protocol.canonical_indices und Task24/25-Geometrie übernehmen.
+- Nur Pose phi=0° und Winkelstreuung sigma=0°. Unabhängige neue h0-/Seed-
+  RNGs; h-Rauschen SD 0.05 und +2 in den ersten vier Seedkanälen.
+- Vor dem Eingriff muss das NCA identische unbeeinflusste Trajektorien
+  für alle Zweige haben. t=0 ist der Initialzustand. Alle Eingriffe NACH
+  dem normalen Update zu t=1, VOR dem Update von 1 nach 2.
+
+INTERVENTIONSRICHTUNGEN — VORAB FESTLEGEN
+----------------------------------------
+Einheitliche e_parallel = w/||w||, mit ORIGINAL-w aus dem Checkpoint.
+Die vier Richtungsfamilien:
+  P:   dP = e_parallel (direkter Readout-Kontrollimpuls).
+  O2:  d2 = normalize(E_PC2 - (e_parallel·E_PC2)e_parallel).
+  O3:  d3 = normalize(E_PC3 - (e_parallel·E_PC3)e_parallel).
+  OR:  eine feste zufällige normierte Richtung im Orthogonalraum von w,
+       aus VORAB fixiertem Seed (z.B. 260026), einheitlich für alle Starts.
+E_PCk bezeichnet die k-te PCA-Eigenrichtung aus Task25 (1-basiert).
+Prüfe numerisch Norm1, (P·w)=||w|| und |O·w|/||w||<1e-6.
+Falls Projektion von PC2/PC3 fast verschwindet (Norm<1e-6), STOPP,
+nicht stillschweigend eine andere PC suchen. Berichte auch Winkel der
+originalen PCs zur Readout-Richtung: O2/O3 sind PROJIZIERTE Richtungen,
+NICHT unveränderte PCs. OR als unspezifische Orthogonalkontrolle.
+
+ORTE, DOSIS, ZWEIGE
+------------------
+Genau zwei Interventionsorte, jeweils seedrelativ:
+  A = (0,+1) — erste schwarze Zelle laut Task24.
+  S = (0,0)  — Seedzelle (die selbst weiß bleibt).
+Bei jedem Ort P/O2/O3/OR mit Vorzeichen + oder -; nur EIN vorab
+festgelegter Betrag epsilon. Keine Dosis-Suche.
+
+Dosisdefinition VOR Sichtung irgendeiner neuen Intervention:
+  epsilon = 0.25 × median(||h_r(2)-h_r(1)||_2)
+  über die 24 PCA-Fitorganismen aus Task25 und die beiden Orte A,S;
+  die UNGESTÖRTEN Trajektorien aus Task25/raw_full.npz verwenden.
+  Den numerischen Wert und die Verteilung protokollieren. Diese Dosis
+  ist eine normierte kleine Störung relativ zu beobachteten normalen
+  Zustandsänderungen, kein garantiert linearer Bereich.
+
+Pro Organismus: 1 unbeeinflusste Kontrolle plus 16 Eingriffszweige
+(2 Orte × 4 Richtungen × 2 Vorzeichen). Zusätzlich ein eigener SHAM-
+Zweig mit Delta h=0, dessen vollständige Trajektorie bitgenau der
+Kontrolle entsprechen MUSS. Damit 18 Zweige pro Organismus.
+Nur die 16 h-Werte der jeweils einen ausgewählten Zelle in EINEM
+Zeitschritt manipulieren: h_r(1) <- h_r(1) +/- epsilon*d.
+Keine Änderung an theta, an anderen Zellen, an Gewichten oder an
+nachfolgenden Updates. Insbesondere NICHT in jedem Schritt neu auf
+PCA-Unterräume projizieren. h-Impuls ggf. außerhalb der typischen
+Zustandsverteilung als Limitation dokumentieren.
+
+KOHORTE UND RECHENBUDGET
+-----------------------
+24 neue unabhängige Testorganismen mit vorab festgelegten disjunkten
+Seeds (keine Task20–25-Starts wiederverwenden). Originalinitialisierung,
+phi=0°, sigma=0°. Für jeden Organismus einen ungestörten Zustand
+bis t=1 berechnen, daraus alle Zweige KLONEN (gleicher h,theta,Seed).
+Dann alle Zweige deterministisch bis einschließlich t=48 ausrollen.
+Maximal 24×18=432 kurze Folge-Trajektorien bis48, seriell/klein gebatcht.
+Keine Optimierung, kein NCA-Training, keine zusätzlichen Zeitpunkte,
+keine Regenerationstests und keine sigma10-/J-Bedingungen.
+Vor Start plan.json mit Seeds, Bedingungen, Dosisdefinition und Endpunkten
+fixieren. Keine adaptive Erweiterung bei Null- oder großen Effekten.
+
+MESSUNGEN UND KONTROLLEN
+-----------------------
+1) SOFORTWIRKUNG bei t=1: Logit des gepulsten Pixels vor/nach Eingriff,
+   exakt aus original w,b; für O2/O3/OR muss |Delta Logit|<1e-5 gelten
+   und der komplette binäre Zustand bei t=1 unverändert bleiben.
+   Bei P muss die Logitänderung ±epsilon*||w|| ergeben (Toleranz für
+   float32 explizit dokumentieren). Wenn Schwelle sofort überschritten
+   wird, diesen Direkt-Effekt separat berichten, NICHT als spätere
+   dynamische Wirkung ausgeben.
+2) UNMITTELBARER NACHFOLGESCHRITT t=2: Logits/16D-Abweichung am
+   Eingriffsort und an dessen vier Nachbarn; bei A insbesondere, ob
+   (0,+1) weiterhin als einzige erste schwarze Zelle auftritt.
+3) SPÄTERE MORPHOGENESE t=2…48: Für jede der 20 F-Zellen first_on
+   (einschließlich aller Zeiten t=0…48), Differenz zur GLEICHEN
+   ungestörten Organismus-Kontrolle; außerdem Exaktheit der gesamten
+   576-Zellen-Maske bei t=48, erster Zeitpunkt vollständiger Exaktheit,
+   maximale/integrierte Pixelabweichung zur Kontrolltrajektorie und
+   Anzahl vorübergehend schwarzer Hintergrundzellen.
+4) HIDDEN-STATE-FOLGEN: RMS(||Delta h||) in räumlichen Entfernungsschalen
+   0,1,2,3,4+ um den Eingriffsort bei t=2,3,5,8,16,32,48; vollständige
+   Ausbreitung vs. anfängliche lokale Wirkung unterscheiden. Optional
+   PC1–4-Projektionen der Delta-h-Felder auf die UNVERÄNDERTE Task25-
+   Basis, ohne neue PCA. Keine Schlussfolgerung aus reiner Readoutgleichheit
+   auf Gleichheit der späteren h-Trajektorien.
+5) NEGATIVE/VERGLEICHSKONTROLLEN: Kontrolle vs. SHAM bitidentisch;
+   exakt gleiche Startzustände und theta für alle Paare; O2/O3/OR
+   als readout-neutrale Richtungen; P als direkte Readoutkontrolle.
+   P und O unterscheiden sich im instantanen Logit-Effekt, obwohl
+   ||Delta h|| gleich ist — diese Asymmetrie bei Interpretation beachten.
+
+AUSWERTUNG
+----------
+- Paarweise Unterschiede PRO ORGANISMUS, getrennt nach Ort, Richtung,
+  Vorzeichen. Mittel/Median und Streuung über 24 Organismen; keine
+  Zellen/Zeiten als unabhängige Stichproben ausgeben.
+- Vorzeichen NICHT vorab zusammenwerfen: + und - können asymmetrisch wirken.
+- Erste Aktivierungszeit bei fehlender Aktivierung als missing kennzeichnen,
+  NICHT 48 einsetzen. Für differierende Start-/Ersteinschaltzeiten
+  beide tatsächlichen Werte nennen. Zahl veränderter Zellen und Zahl
+  betroffener Organismen angeben.
+- Unterscheide explizit: (a) sofortige Logitveränderung, (b) spätere
+  Änderungen des Readouts, (c) verdeckte h-Dynamik ohne sichtbaren
+  Pixelunterschied, (d) vorübergehende vs. persistierende Änderungen.
+- Nur deskriptive Aussagen. Positiver Effekt einer O-Richtung zeigt
+  kausale Sensitivität in dieser Richtung bei diesen Bedingungen, aber
+  NICHT, dass die entsprechende PC eine natürliche kausale Eigenmode
+  ist oder ein internes Positionsfeld darstellt.
+
+AUSGABEN
+--------
+ERGEBNISSE.md — kompakte wissenschaftliche Interpretation, mit klarer
+Antwort: Können readout-neutrale Eingriffe die spätere Schwärzungszeit
+und/oder gesamte F-Morphogenese verändern? Wo, in welcher Richtung,
+welches Vorzeichen, wie häufig und wie stark? Unterschied zur P-Kontrolle.
+README.md — vollständiges Protokoll/Seeds/Dosis/Checkpoint-/Basis-Hashes.
+conditions.tsv — fixierte 18 Zweige je Organismus.
+organism_effects.tsv — paarweise Kennzahlen; activation_shifts.tsv —
+alle 20 Pixel mit first_on und Delta pro gepaartem Zweig.
+hidden_response.tsv — RMS-Schalenantworten und ggf. PC-Projektionen.
+results.json, audit.json, verification.json, manifest.sha256.
+Maximal 2–3 klar beschriftete Figuren:
+  (i) Delta-first_on-Karten für O2/O3/P nach Ort/Vorzeichen (ggf. Facetten),
+  (ii) Logit-Zeitreihen der ersten Zelle und ausgewählter Nachbarn,
+  (iii) verdeckte Ausbreitung der h-Differenzen.
+Originale Readouts/Impulse/Kontrollen so speichern, dass jede Kennzahl
+ohne erneuten NCA-Rollout geprüft werden kann. Figuren nicht aus
+nachträglich ausgesuchten Best-Case-Organismen ableiten.
+
+TECHNISCHE ABSICHERUNG / STOPP
+------------------------------
+- SHA256 von Task20-Checkpoint und Task25-PCA-Datei prüfen; Basis gegen
+  w und Rekonstruktionsgleichung auditieren. Gewichte vor/nachher gleich.
+- Winkel jedes Schritts bitgenau unverändert. Keine Gradientenschritte.
+- GPU nur falls frei, vorhandene Jobs nicht stören; kurzer CPU-Lauf
+  ist ebenfalls akzeptabel. Tatsächliche Zeiten/Gerät dokumentieren.
+- Keine nachträgliche Modifikation von epsilon, Kohorte, Zeiten oder
+  Bedingungen aufgrund erster Resultate. Bei Fehlern dokumentiert
+  STOPP, nicht automatisch neu suchen/optimieren.
+- Task26 nach den festgelegten Messungen vollständig beenden.

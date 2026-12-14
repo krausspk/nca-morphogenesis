@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "source_only_Task25": true,
+  "no_rollouts": true,
+  "no_neural_fits": true,
+  "all32_final_masks_exact": true,
+  "all49_pair_distance_maps_recomputed": true,
+  "positions_centered": true,
+  "residual_covariances_and_fixed_axes_verified": true,
+  "memory_endpoints_checked": 18,
+  "all999_block_permutations_reproduced": true,
+  "direct_endtime_label_null_verified": true,
+  "bootstrap1000_organism_recentered": true,
+  "source_hashes": {
+    "raw_full.npz": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+    "README.md": "ed80b12eba8a0b38b3950fe1bacf48949aa3638eb78e47be631f198d93ab9764",
+    "audit.json": "5da6c0d30ed3e8481dab9ae80365c4915507c1de8ada36b57d59061eef224990",
+    "organisms.json": "f223584a53c24101668a408e2efe2c905658c8a8415f41716ed780b31bc28c4d",
+    "pca_basis.npz": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+    "simulation.json": "b81fa40ce8be7e2f7cbd15d0c89285a26810a85730b242dc66c4920f5b05da10"
+  },
+  "plan_sha256": "abd0dc4670e50cf62c6ecad445e6e6c3ec11ec3b968836fbd6b39320af465157"
+}

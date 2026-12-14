@@ -1,0 +1,37 @@
+{
+  "output": "runs/main_v1",
+  "device": "cuda",
+  "capture": true,
+  "control_updates": 6000,
+  "individual_updates": 6000,
+  "validate_every": 200,
+  "validation": 64,
+  "test_samples": 256,
+  "test_steps": 256,
+  "batch": 8,
+  "torch": "2.5.1+cu118",
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "lr_control": 0.001,
+  "lr_individual": 0.0006,
+  "train_seeds": [
+    22720,
+    22721
+  ],
+  "validation_seeds": [
+    22730,
+    22731
+  ],
+  "test_seeds": [
+    22740,
+    22741,
+    22742
+  ],
+  "threshold": 0.9,
+  "ink_weight": 4.0
+}

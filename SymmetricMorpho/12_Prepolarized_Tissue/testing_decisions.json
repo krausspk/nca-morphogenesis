@@ -1,0 +1,24 @@
+{
+  "criterion_512": "At least 50% of the 64 early test starts form the prescribed F by t=48 and preserve it continuously through t=128.",
+  "criterion_4096": "At least 75% of the same 64 starts preserve their prescribed F continuously through t=512.",
+  "F_r2": {
+    "test_128": true,
+    "continuous_formed48_128": 64,
+    "samples": 64,
+    "test_512": true,
+    "continuous_formed48_512": 64,
+    "test_4096": true,
+    "test_4096_samples": 128,
+    "continuous_formed48_4096": 128,
+    "per_phi_continuous_4096": [32,32,32,32],
+    "reason": "The second model retains the prescribed F in all 64 independent early starts through both 128 and 512, 16 per polarity. It qualifies for the balanced independent final cohort."
+  },
+  "F_r1": {
+    "test_128": true,
+    "continuous_formed48_128": 0,
+    "samples": 64,
+    "test_512": false,
+    "test_4096": false,
+    "reason": "All 64 correct early formations develop one erroneous pixel before t=128. The continuation gate is not passed. Four selected diagnostic organisms may still be observed to 512 to characterize the late wrong form."
+  }
+}

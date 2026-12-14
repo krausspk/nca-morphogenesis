@@ -1,0 +1,45 @@
+[
+  {
+    "attempt": 0,
+    "pair": {
+      "left": "x0_06",
+      "right": "x1_04",
+      "width": 0.2533593750000001
+    },
+    "ids": [
+      "x0_06",
+      "x1_04"
+    ],
+    "horizon": 1722,
+    "expected": [
+      "W",
+      "F0"
+    ],
+    "original_outcomes": [
+      "W",
+      "F0"
+    ],
+    "numpy_outcomes": [
+      "W",
+      "F0"
+    ],
+    "source_comparison": [
+      {
+        "id": "x0_06",
+        "metrics_max_abs": 2.220446049250313e-16,
+        "mask_exact": true,
+        "final_rms": null
+      },
+      {
+        "id": "x1_04",
+        "metrics_max_abs": 2.220446049250313e-16,
+        "mask_exact": true,
+        "final_rms": 0.0
+      }
+    ],
+    "numpy_checkpoint_rms_max": 1.1266301844728975e-13,
+    "numpy_scalar_max_abs": 1.7220003201146028e-11,
+    "numpy_masks_exact": true,
+    "passed": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "source_manifests": [
+    {
+      "folder": "20_Frozen_Robustness_From_Scratch",
+      "manifest_sha256": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7",
+      "verified_entries": 73
+    },
+    {
+      "folder": "25_Hidden_Morphogenetic_Fields",
+      "manifest_sha256": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5",
+      "verified_entries": 43
+    }
+  ],
+  "source_files_modified": false
+}

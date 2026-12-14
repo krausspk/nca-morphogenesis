@@ -1,0 +1,4 @@
+/home/claus/projects/mg1-reproduction-build-20261214/python-extras/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+/data/shared-claus/MG1_NCA_Reproduction_20261214/work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_1/panel_C.svg
+Built /data/shared-claus/MG1_NCA_Reproduction_20261214/work/figures_20261214_143711/PAPER MG1/FIGURES/Figure_1/Fig_1.pdf

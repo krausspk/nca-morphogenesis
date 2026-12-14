@@ -1,0 +1,190 @@
+{
+  "status": "passed",
+  "figures": [
+    {
+      "figure": "A_Natural_Excitation",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        2244
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "A_Spatial_Residuals",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        2066
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "B_Descriptive_Associations",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        1003
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "B_Linear_Susceptibility",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        1358
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "B_Nonlinear_Screen",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        2480
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "C_All_Matched_Cases_01",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        2503
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "C_Paired_Effects",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        1003
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "S_Primary_Units",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        2007
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "S_Projector_Audit",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        1653
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "S_Siteclasses_Directions",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        1535
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "S_Small_Signal",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        944
+      ],
+      "width_mm": 179.99999491373697
+    },
+    {
+      "figure": "S_Task36_Envelope_Comparison",
+      "pdf_pages": 1,
+      "embedded_raster_images": 0,
+      "SVG_raster_images": 0,
+      "PNG_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "PNG_size": [
+        2125,
+        885
+      ],
+      "width_mm": 179.99999491373697
+    }
+  ],
+  "Poppler_rendered_PDFs": [
+    "B_Nonlinear_Screen",
+    "C_All_Matched_Cases_01",
+    "S_Siteclasses_Directions"
+  ]
+}

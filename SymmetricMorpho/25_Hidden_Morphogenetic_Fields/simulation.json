@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "rollouts": 32,
+  "max_time": 48,
+  "h_shape": [
+    32,
+    49,
+    24,
+    24,
+    16
+  ],
+  "logit_shape": [
+    32,
+    49,
+    24,
+    24
+  ],
+  "nca_weights_bitwise_unchanged": true,
+  "theta_bitwise_frozen_all_steps": true,
+  "unique_h0": 32,
+  "raw_sha256": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+  "plan_sha256": "27df8c91274970973d9d362380ac7decf60c46ef435ef0877519b0a598b376be",
+  "elapsed_seconds": 2.882045692007523
+}

@@ -1,0 +1,10 @@
+{
+  "main.tex": {
+    "original_sha256": "5d1010791ad373df683c196ef6006cae07b7bb323b6edcbaeffbb76bafaf55be",
+    "updated_sha256": "9e7d79338dcbdbe311c2d21a301898ea14e3d94fa77598767d37928c2c722166"
+  },
+  "suplemental.tex": {
+    "original_sha256": "d467d39e6997ecb3e890309f7ba2186db8dc84eaaaf712214e4c8f8935d181b4",
+    "updated_sha256": "3078ec28dc0983f42e28d05d3919bde904e649cf54f9a91f02935f0016d2d1d2"
+  }
+}

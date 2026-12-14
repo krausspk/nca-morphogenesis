@@ -1,0 +1,3 @@
+# Preserve exact archived source bytes (including original CRLF/LF conventions).
+# Manifest hashes must remain valid after Git clone on Windows and Linux.
+* -text

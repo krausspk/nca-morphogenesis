@@ -1,0 +1,58 @@
+[
+  {
+    "organism": 0,
+    "data_seed": 310000,
+    "absolute_seed_position": 183,
+    "absolute_h0_sha256": "a7a03aa5dae9fcf997b3c36e339ef2fb706a4a0de0868a2c37430fe5baf61a63",
+    "canonical_h0_sha256": "5a8deb3e9c4fea929fa939fb819b4599a4636fe45b9f10c48bcbe3044e8aaaf0"
+  },
+  {
+    "organism": 1,
+    "data_seed": 310001,
+    "absolute_seed_position": 526,
+    "absolute_h0_sha256": "36252f0d2b26ef32052d637ddc155c63d4c376f5fcd76b3f77f4d46a5508903e",
+    "canonical_h0_sha256": "b4fe3ff0133b241c1ddb2109159076c01277008f566e466355751242d4b36437"
+  },
+  {
+    "organism": 2,
+    "data_seed": 310002,
+    "absolute_seed_position": 20,
+    "absolute_h0_sha256": "1acc278f4766a71f675883fa950ca21998059925dcca28fa3a2c7fd9460653a0",
+    "canonical_h0_sha256": "0a8bbe361f5be6ceddbbd864433f134fcb2edd3b934dddb6e64ab20f08dbe1a4"
+  },
+  {
+    "organism": 3,
+    "data_seed": 310003,
+    "absolute_seed_position": 170,
+    "absolute_h0_sha256": "28954a90747d4374fb3b5226c11e0870af3c68e114087d7b62a1b76fd2b89b82",
+    "canonical_h0_sha256": "e413d8a97b3e20c3088e674a81495d4eb31ed3c58c887b13f193b970faf31f72"
+  },
+  {
+    "organism": 4,
+    "data_seed": 310004,
+    "absolute_seed_position": 300,
+    "absolute_h0_sha256": "9292beeddb1848271556838ff6f5780af2b991ea08c503fdf9b10a8b2e4e1a42",
+    "canonical_h0_sha256": "a65e965e94d76cc032342896e2efa93866cd4b930114649d57f372b9c224ccd1"
+  },
+  {
+    "organism": 5,
+    "data_seed": 310005,
+    "absolute_seed_position": 112,
+    "absolute_h0_sha256": "a3a8208e03f7e1c5685c47f3a09daac65155d1b6e1f8f2d395bfe884739a5579",
+    "canonical_h0_sha256": "fe81e0f864a96135705efa38f6ed6594c8b999eb9be12f82efa985f3bd6a467c"
+  },
+  {
+    "organism": 6,
+    "data_seed": 310006,
+    "absolute_seed_position": 356,
+    "absolute_h0_sha256": "b8d61305d9760f90dcfa3cf609fa98fa2bbe1cd9a847e26aff3098bd1077c84a",
+    "canonical_h0_sha256": "ba173b60af89d1e03d6134d489a382731b79979db8417a7093726e314a17a92c"
+  },
+  {
+    "organism": 7,
+    "data_seed": 310007,
+    "absolute_seed_position": 21,
+    "absolute_h0_sha256": "fe405d265eee769114532a74cc755a15d0758d285073551cc6776086f3d48ba6",
+    "canonical_h0_sha256": "dfa9011714e3b1ab369b9a88f1cdab947200dfebe9adc07687343d830b247c00"
+  }
+]

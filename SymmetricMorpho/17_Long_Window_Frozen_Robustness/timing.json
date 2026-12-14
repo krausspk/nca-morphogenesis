@@ -1,0 +1,18 @@
+{
+  "audit_seconds": 2.4142320100218058,
+  "discarded_dry_updates": 3,
+  "dry_seconds_included_in_audit": 0.23131740203825757,
+  "regular_updates": 100,
+  "update_wall_seconds": 7.723653024993837,
+  "training_process_wall_seconds_approx": 12,
+  "training_log_birth_unix_seconds": 1795093820,
+  "training_complete_mtime_unix_seconds": 1795093832,
+  "process_timing_method": "Server stat %W for train.log to stat %Y for phase_100.json; ~1s resolution, includes startup/capture/validation/output.",
+  "final_test_seconds": 1.9065027059987187,
+  "validation_trajectories": 288,
+  "final_test_trajectories": 512,
+  "gpu": "physical GPU1, GTX TITAN X",
+  "torch_training": "2.5.1+cu118",
+  "numpy_training": "2.5.4",
+  "sequential": true
+}

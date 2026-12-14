@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "checkpoint_update": 2500,
+  "variant": "B",
+  "source_hashes": {
+    "model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "geometry_all576_seeds": true,
+  "C4_target_rotations": true,
+  "above_seed_uv": [
+    0,
+    1
+  ],
+  "above_seed_canonical_index": 552,
+  "above_seed_is_middle_bar": true,
+  "target_count": 20,
+  "background_count": 556,
+  "black_threshold": "logit>0, including t=0",
+  "no_gradients": true,
+  "plan_sha256": "d181614efb20a0d98c83c1df55601e0e4c1e426aa7cf438b64127aeb67db4789",
+  "torch": "2.5.1+cu118",
+  "cuda_visible_devices": "GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4",
+  "first_batch_h_shape": [
+    16,
+    24,
+    24,
+    16
+  ],
+  "t0_readout_checked_before_first_step": true,
+  "t0_first_batch_black_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "t0_above_seed_logits": [
+    -0.926888644695282,
+    -1.0441069602966309,
+    -0.9205712676048279,
+    -1.1092976331710815,
+    -0.9760827422142029,
+    -1.0628196001052856,
+    -0.8742688894271851,
+    -1.0176317691802979,
+    -1.0051273107528687,
+    -0.8580614924430847,
+    -0.9374182820320129,
+    -1.0876648426055908,
+    -1.0582211017608643,
+    -1.0700936317443848,
+    -0.9590568542480469,
+    -0.9516088962554932
+  ]
+}

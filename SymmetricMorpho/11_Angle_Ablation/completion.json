@@ -1,0 +1,31 @@
+{
+  "F_complete": true,
+  "replicas": 2,
+  "final_updates": 4000,
+  "regular_training_updates": 24000,
+  "remaining_optional_training_updates": 12000,
+  "training_stages": [
+    1500,
+    4000
+  ],
+  "test_horizons": [
+    128,
+    512,
+    4096
+  ],
+  "long_test_models": [
+    "F_B_r1"
+  ],
+  "test_4096_samples": 128,
+  "short_dynamics_samples_per_model": 4,
+  "mature_dynamics_models": [
+    "F_B_r1"
+  ],
+  "optional_J": "not performed; the primary F feasibility question is answered",
+  "long_term_finetuning": "not performed",
+  "decisions": [
+    "phase1_decision.json",
+    "phase2_decision.json"
+  ],
+  "main_conclusion": "Fixed zero angles suffice for learning this F formation and preserving it through 4096 on 128 independent test starts."
+}

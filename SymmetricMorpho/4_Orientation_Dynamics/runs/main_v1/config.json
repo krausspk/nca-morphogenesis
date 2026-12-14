@@ -1,0 +1,26 @@
+{
+  "output": "runs/main_v1",
+  "device": "cuda",
+  "samples": 256,
+  "steps": 4096,
+  "batch": 32,
+  "capture": true,
+  "checkpoint_sha256": "9f1a45a1cd764ba993639db087adc08d2e87638f5cc95f50d4dec6bcbeb5844f",
+  "anchor": 64,
+  "seed": 44740,
+  "permutation_seeds": [
+    44741,
+    44742,
+    44743
+  ],
+  "conditions": [
+    "A",
+    "B",
+    "C1",
+    "C2",
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "torch": "2.5.1+cu118"
+}

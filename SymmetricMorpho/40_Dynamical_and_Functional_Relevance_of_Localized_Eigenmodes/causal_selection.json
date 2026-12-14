@@ -1,0 +1,62 @@
+{
+  "rule": {
+    "conditional": "reliable primary projector, measurable slow activity and remaining runtime; prioritize6 first damaged/recovering cases per siteclass and maxD1/>=2 severity stratum",
+    "max_cases": 6,
+    "intervention_times": [
+      0,
+      512
+    ],
+    "horizon": 2048,
+    "alphas": [
+      0,
+      0.5,
+      1
+    ],
+    "controls_per_kind": 2,
+    "control_seed": 400100,
+    "controls": [
+      "normmatched random",
+      "per-cell-norm spatial-support matched",
+      "complementary invariant (I-P) direction"
+    ],
+    "replay": "selected originalB batches at unchanged precision/batchsize, match saved histories, no new random realizations",
+    "if_no_damage": "restrict to microscopic relaxation: IDs0,1 atdevelopmentt128,256,512",
+    "budget_seconds": 400
+  },
+  "selected": [
+    {
+      "trial": 1487,
+      "site_class": "black",
+      "severity": "one"
+    },
+    {
+      "trial": 1866,
+      "site_class": "adjacent_white",
+      "severity": "one"
+    }
+  ],
+  "replay_checks": [
+    {
+      "batch": 1408,
+      "t": 0,
+      "max_RMS_difference": 0.0
+    },
+    {
+      "batch": 1408,
+      "t": 512,
+      "max_RMS_difference": 0.0
+    },
+    {
+      "batch": 1792,
+      "t": 0,
+      "max_RMS_difference": 0.0
+    },
+    {
+      "batch": 1792,
+      "t": 512,
+      "max_RMS_difference": 0.0
+    }
+  ],
+  "matched_control_norm": "all controls match full alpha1 removal norm; alpha.5 is dose comparison",
+  "fallback_to_microscopic_only": false
+}

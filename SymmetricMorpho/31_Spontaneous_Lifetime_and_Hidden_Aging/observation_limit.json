@@ -1,0 +1,7 @@
+{
+  "user_choice_verbatim": "Bei 100.000 Schritten abschließen",
+  "final_observation_horizon": 100000,
+  "reason_presented": "Measured forecast approximately25 minutes GPU total for1M steps exceeds the prospective15-minute criterion.",
+  "no_extension_to_one_million": true,
+  "no_change_to_model_or_ongoing_trajectories": true
+}

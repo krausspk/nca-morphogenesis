@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "cohort": 8,
+  "primary_pulses": 288,
+  "precision_validation_pulses": 288,
+  "extended_condition_ids": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "extended_pulses_per_precision": 144,
+  "base_horizon": 256,
+  "max_horizon": 1024,
+  "plan_sha256": "67a65f2d8978add9ba95482341b013a860c43a168d6410325c51923ca511f7f0",
+  "experiment_sha256": "2cb5e8defdcfb89dedc27a211d74b8691be69710eb7a2dd3ae8f4bc23106d315",
+  "elapsed_seconds": 23.600622571015265,
+  "raw_hashes": {
+    "primary_256.npz": "7a4a294b384eb32f65f85befc410da5247338b9ff501ca808a4088a54298dbf9",
+    "initial_states.npz": "31f49c110f5b6a283e96b529fdf2a51107e38150350fda6114135ad56b6df0f6",
+    "precision64_256.npz": "482823413f9d1a63c1c8a90290e4a76604287df126f281c19c22bd9b27bf14d5",
+    "directions.npz": "b7a9625f0e8cfa9c61b373191a85183c6f802c723bc9e8bbf4f0be9def7ee56b",
+    "precision64_1024.npz": "f25181a0a1fc2bc1257031f1b7b2c9b876e7f3d17278849ce1faa705d5eadaab",
+    "primary_1024.npz": "1c5edb8cd1793d14d2eb5e5e086d46c7747e04df9185aa055727d18b48a54518",
+    "fixed_analysis.npz": "bb65a0108b515091e0fce39dc8a2b9c14777c15478e77c22d0b074a042b9c622"
+  }
+}

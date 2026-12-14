@@ -1,0 +1,7 @@
+{
+  "runs": [
+    "runs/F_global_0.001_r3",
+    "runs/F_local_1_r1"
+  ],
+  "rule": "Exploratory contrast of two robust base-models, displaying high versus low figure angular RMS."
+}

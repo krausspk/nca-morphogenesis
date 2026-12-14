@@ -1,0 +1,30 @@
+{
+  "audit_seconds": 2.381118512013927,
+  "dry_updates_discarded": 3,
+  "dry_seconds_included_in_audit": 0.2314048710395582,
+  "dry_seconds_per_update": 0.07713495701318607,
+  "peak_allocated_mib": 397.50341796875,
+  "regular_updates": 400,
+  "stage1": {
+    "completed": true,
+    "updates": 400,
+    "train_seconds": 30.99016072798986,
+    "stage_update_seconds": 30.99016072798986,
+    "stage_process_seconds": 34.87542297801701,
+    "selected_update": 400,
+    "stopped_for_review": true,
+    "continuation": null
+  },
+  "stage2": null,
+  "total_update_wall_seconds": 30.99016072798986,
+  "training_process_seconds": 34.87542297801701,
+  "final_test_seconds": 3.5428612619871274,
+  "validation_trajectories": 480,
+  "final_trajectories": 512,
+  "train_horizon": 128,
+  "test_horizon": 256,
+  "sequential": true,
+  "gpu": "physical GPU1 GTX TITAN X",
+  "torch_training": "2.5.1+cu118",
+  "numpy_training": "2.5.4"
+}

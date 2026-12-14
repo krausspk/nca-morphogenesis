@@ -1,0 +1,5 @@
+sigma_degrees	both_success	original_only	finetuned_only	neither	net_success_change
+0	64	0	0	0	0
+5	26	16	9	13	-7
+10	5	3	6	50	3
+15	0	0	1	63	1

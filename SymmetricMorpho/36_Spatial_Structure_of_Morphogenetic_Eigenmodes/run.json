@@ -1,0 +1,21 @@
+{
+  "completed": true,
+  "primary_algebraic": 11,
+  "selected_units": [
+    "U00",
+    "U01",
+    "U02"
+  ],
+  "code_hashes": {
+    "common.py": "37654ce2ae60e1e62791c37c78a2bba328e1fb7f95d294ac4733165636fdc0eb",
+    "analyze_modes.py": "afc7fd53baded09aae020c0d3bf5675651608a5c833e5044d6f6389bbe2a0cdc",
+    "dynamics.py": "fc6b0b84865b0e57a05d2216f98230a5a39954220c3a68705794a7bd8653f8ca"
+  },
+  "npz_hashes": {
+    "demo_U00.npz": "e88b85fabe5c60926215558e8993b578c4d5ded66bc6acbcb7b29f22e32f570c",
+    "demo_U01.npz": "67cfbdce867f7c998978125c3d2155d7524cc7c56b57077f57a4d8553b45a6d4",
+    "demo_U02.npz": "f4a7549f76d6e985813e6e97c23bfd9e1ec9a456fd6444e7544716fffdd502fc",
+    "modes.npz": "46c8d71fef60d3f92d49e693b322b128259a965f2fe34ef3c97aaa3e8a09ae2f"
+  },
+  "plan_sha256": "f2b51d7f71fe9fa14d519c41cce67e6956f5d936520471ffc34af4a3e57f4584"
+}

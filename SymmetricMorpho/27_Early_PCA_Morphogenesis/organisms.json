@@ -1,0 +1,226 @@
+[
+  {
+    "organism": 0,
+    "data_seed": 271000,
+    "seed_position": 286,
+    "h0_sha256": "cd7e9876f3ffee19924da186996e9f47fc77da6f76e70224dffc1244a07bad71",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 1,
+    "data_seed": 271001,
+    "seed_position": 296,
+    "h0_sha256": "b72fad793c43c2a7c65fb43bb9073ac756c2dc51d003d22893849be08eb87638",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 2,
+    "data_seed": 271002,
+    "seed_position": 169,
+    "h0_sha256": "b289789b8a34610c6e62c407cc87f5f96759173acf0ae22cfc7da41ae36e8a14",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 3,
+    "data_seed": 271003,
+    "seed_position": 480,
+    "h0_sha256": "c44f885b8dea50520d00f494fd5a49971fa882425637e052e33277d8c71d549f",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 4,
+    "data_seed": 271004,
+    "seed_position": 267,
+    "h0_sha256": "5093720f2ef8cbec730b69c2d2f908cb3a6e3138704f0f16290afb7ff86024c4",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 5,
+    "data_seed": 271005,
+    "seed_position": 385,
+    "h0_sha256": "8807077b78e808f928ce5b5ada30652fb7feb6725e445f35b2fcba231f7a1b6a",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 6,
+    "data_seed": 271006,
+    "seed_position": 425,
+    "h0_sha256": "847e1b7abfe79b12594d3cddebce19a0509c6df511aadfb5c8b6dc003fc7bbf1",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 7,
+    "data_seed": 271007,
+    "seed_position": 188,
+    "h0_sha256": "3b2a2d6c3426eb78e182cbb49afc94deff40d5279e4728ff31b3892531cb8e54",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 8,
+    "data_seed": 271008,
+    "seed_position": 13,
+    "h0_sha256": "6a77bafa5a0589563c1690937b314352490fab92e9da9eaae05cd74c90422a1a",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 9,
+    "data_seed": 271009,
+    "seed_position": 167,
+    "h0_sha256": "102567b00ea62574589555a7d0b64db1c152809cd48eb627fa88629dfc94557b",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 10,
+    "data_seed": 271010,
+    "seed_position": 161,
+    "h0_sha256": "6382639017fb4d4301036254ea6e2b5ea1eadd65464c8d3bf72fc10b1c34b3a2",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 11,
+    "data_seed": 271011,
+    "seed_position": 76,
+    "h0_sha256": "b288ce1759f0144ce32695174d62db81a256083abea5cfe060c39a4420f3c2cf",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 12,
+    "data_seed": 271012,
+    "seed_position": 503,
+    "h0_sha256": "8505cce0c5253977644b0d7f23e79be809d0e6a32dfe458963357c8a46675801",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 13,
+    "data_seed": 271013,
+    "seed_position": 164,
+    "h0_sha256": "56254687629d370969f6fb91f6d7fdbe221c39c4cbdac8d76415305c15eb0b5d",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 14,
+    "data_seed": 271014,
+    "seed_position": 23,
+    "h0_sha256": "acf85d5ae4320065cc0707802f8eeee107d3e28b57cabab0f8ff74a2230ff283",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 15,
+    "data_seed": 271015,
+    "seed_position": 116,
+    "h0_sha256": "453395e10b1794ab2d0df8e324c55afd12a01fa859919344894159655954bc13",
+    "predictor_split": "fit"
+  },
+  {
+    "organism": 16,
+    "data_seed": 271016,
+    "seed_position": 133,
+    "h0_sha256": "ae7acf2200d5dfb9dabbf8ff4decfb79b3d91e0f97125b5687546aa26f903ffa",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 17,
+    "data_seed": 271017,
+    "seed_position": 124,
+    "h0_sha256": "e6349b1b8d46b9df4c462274a58ce174831da5ff7a68c6504e64c759e33d4d53",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 18,
+    "data_seed": 271018,
+    "seed_position": 391,
+    "h0_sha256": "bf9ccd4076359b42cd052fa2275ecaebd50fce33cc4ab88e8530552451e94385",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 19,
+    "data_seed": 271019,
+    "seed_position": 63,
+    "h0_sha256": "28f2c801c4f6a9bc8dd298c8037be389aa0b189032771a031cb6ecc1380b60bb",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 20,
+    "data_seed": 271020,
+    "seed_position": 255,
+    "h0_sha256": "8421e4ed4a968b8828dc7ead5ce4b4918f4351b8cac85472ffd7551e91117563",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 21,
+    "data_seed": 271021,
+    "seed_position": 293,
+    "h0_sha256": "e811a6e75a9e9f238d85d6444b1e3927a7ba1c7cbe573d9a3160fd73ff96ffbe",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 22,
+    "data_seed": 271022,
+    "seed_position": 495,
+    "h0_sha256": "a8f57a07d4fa4b1dce240e1d111c3052b9da8fa7846602c3a41c62056be2581b",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 23,
+    "data_seed": 271023,
+    "seed_position": 175,
+    "h0_sha256": "a91cbd17dc9391eeb9f62c96cbdb44ccc1f91d305d7f09fc3a5296cff986eb51",
+    "predictor_split": "validation"
+  },
+  {
+    "organism": 24,
+    "data_seed": 271024,
+    "seed_position": 275,
+    "h0_sha256": "db6aedca9e979b87e0601c23d6876991c0069d7e1e447f85b2f65881951d234d",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 25,
+    "data_seed": 271025,
+    "seed_position": 70,
+    "h0_sha256": "30c7f75ebc0dbfaee9ab5ea74d1b0d97d3357abd33dbad5c6c7138864ec6c6b0",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 26,
+    "data_seed": 271026,
+    "seed_position": 571,
+    "h0_sha256": "a571f0774718404a607339dfa77487ca2eb1f5aeae92f70888d917aac11a0a65",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 27,
+    "data_seed": 271027,
+    "seed_position": 485,
+    "h0_sha256": "c061cc63e5a51008a489ad6872bac22d90bd321495f12cace2e0c50bc384bc1d",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 28,
+    "data_seed": 271028,
+    "seed_position": 515,
+    "h0_sha256": "ae62760f5bec5cd11004ae039f0af8f9252eb17b8c03d3bfebda74a0d51f24af",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 29,
+    "data_seed": 271029,
+    "seed_position": 63,
+    "h0_sha256": "6dcf57db11cb86e0e145a875edefdcaa0714318f93fdfa93ca04d890ff618975",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 30,
+    "data_seed": 271030,
+    "seed_position": 501,
+    "h0_sha256": "ba16d12ef7917e380d3b34594f4cdc70dd3a2cbc483a500c1782359e730718e8",
+    "predictor_split": "test"
+  },
+  {
+    "organism": 31,
+    "data_seed": 271031,
+    "seed_position": 47,
+    "h0_sha256": "d300a06873d3648cc0dfa3e68cc99a5ee5cdb6f7a44d9c72746fcd91992d9736",
+    "predictor_split": "test"
+  }
+]

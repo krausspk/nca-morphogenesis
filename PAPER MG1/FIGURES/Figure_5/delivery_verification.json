@@ -1,0 +1,17 @@
+{
+  "main": {
+    "pages": 15,
+    "sha256": "8088f627ab09fb95461ae3d2a65382b6bcb666576392e3e1ced8e3d60bd1f12d",
+    "unresolved_references": false
+  },
+  "suplemental": {
+    "pages": 14,
+    "sha256": "9d801f2d172ed15c85dc1fba8d455c228f32d647eba210ee06eed02e08004276",
+    "unresolved_references": false
+  },
+  "panels": 7,
+  "original_data_and_PCA_preserved": true,
+  "residual_source_unchanged": true,
+  "previous_figures_and_all_supplement_graphics_unchanged": true,
+  "caption_on_following_page": true
+}

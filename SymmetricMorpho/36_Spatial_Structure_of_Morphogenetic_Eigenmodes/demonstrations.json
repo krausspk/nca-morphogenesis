@@ -1,0 +1,159 @@
+[
+  {
+    "unit": "U00",
+    "file": "demo_U00.npz",
+    "representative_mode": 0,
+    "kind": "real",
+    "horizon": 512,
+    "trials": [
+      {
+        "amplitude": 1e-07,
+        "actual_initial_RMS": 9.999999999986901e-08,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 1.7643596600176219e-06,
+        "maximum_valid_relative_error": 8.712905583581631e-06,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 3.715464823315625e-10,
+        "final_linear_RMS": 3.715496142654845e-10,
+        "minimum_margin": 3.5151165561944593
+      },
+      {
+        "amplitude": 1e-05,
+        "actual_initial_RMS": 9.999999999999432e-06,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 0.0001764782810527965,
+        "maximum_valid_relative_error": 0.0008417614977090014,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 3.712417450641285e-08,
+        "final_linear_RMS": 3.715496142649035e-08,
+        "minimum_margin": 3.515116584626489
+      }
+    ],
+    "reuse_Task35": true,
+    "source_matches": [
+      {
+        "source_trial": 24,
+        "direction_generator_relative_difference": 1.6780973190356498e-16,
+        "direction_from_subtraction_relative_difference": 1.1761018042468706e-09,
+        "initial_state_max_abs_difference": 0.0
+      },
+      {
+        "source_trial": 25,
+        "direction_generator_relative_difference": 1.6780973190356498e-16,
+        "direction_from_subtraction_relative_difference": 1.1727880162138474e-11,
+        "initial_state_max_abs_difference": 0.0
+      }
+    ],
+    "checkpoint_matches": [
+      {
+        "t": 256,
+        "max_abs": 0.0,
+        "component_RMS": 0.0,
+        "source_RMS_max_difference": 0.0,
+        "bitwise": true
+      },
+      {
+        "t": 512,
+        "max_abs": 0.0,
+        "component_RMS": 0.0,
+        "source_RMS_max_difference": 0.0,
+        "bitwise": true
+      }
+    ],
+    "control_index": 2,
+    "precision_floor": 1e-13,
+    "dual_identity_max_abs": 2.9976021664879227e-15,
+    "invariance_relative_error": 9.998826126740824e-14,
+    "basis_condition": 1.0,
+    "basis_interpretation": "single real invariant-subspace least-squares fit, not independent amplitudes of allright eigenvectors",
+    "elapsed_seconds": 3.446395187987946
+  },
+  {
+    "unit": "U01",
+    "file": "demo_U01.npz",
+    "representative_mode": 1,
+    "kind": "real",
+    "horizon": 512,
+    "trials": [
+      {
+        "amplitude": 1e-07,
+        "actual_initial_RMS": 1.0000000000001927e-07,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 8.626760660156852e-07,
+        "maximum_valid_relative_error": 6.5854758121484855e-06,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 1.6000970943016481e-10,
+        "final_linear_RMS": 1.6001009466919239e-10,
+        "minimum_margin": 3.5151164978476896
+      },
+      {
+        "amplitude": 1e-05,
+        "actual_initial_RMS": 9.99999999999986e-06,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 8.62738470924622e-05,
+        "maximum_valid_relative_error": 0.0004993021931481047,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 1.5997892412980847e-08,
+        "final_linear_RMS": 1.6001009467127078e-08,
+        "minimum_margin": 3.5151107499865817
+      }
+    ],
+    "reuse_Task35": false,
+    "source_matches": [],
+    "checkpoint_matches": [],
+    "control_index": 2,
+    "precision_floor": 1e-13,
+    "dual_identity_max_abs": 2.1094237467877974e-15,
+    "invariance_relative_error": 1.211566201311392e-13,
+    "basis_condition": 1.0,
+    "basis_interpretation": "single real invariant-subspace least-squares fit, not independent amplitudes of allright eigenvectors",
+    "elapsed_seconds": 3.315691895899363
+  },
+  {
+    "unit": "U02",
+    "file": "demo_U02.npz",
+    "representative_mode": 3,
+    "kind": "complex_pair",
+    "horizon": 512,
+    "trials": [
+      {
+        "amplitude": 1e-07,
+        "actual_initial_RMS": 1.000000000005388e-07,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 2.2947387427676714e-06,
+        "maximum_valid_relative_error": 1.6807259472849745e-05,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 7.282012947036907e-11,
+        "final_linear_RMS": 7.28192825918797e-11,
+        "minimum_margin": 3.515116492991661
+      },
+      {
+        "amplitude": 1e-05,
+        "actual_initial_RMS": 9.999999999999333e-06,
+        "valid_relative_times": 512,
+        "mean_early32_relative_error": 0.00022942674785011012,
+        "maximum_valid_relative_error": 0.0012748534419010139,
+        "max_ReLU_switches": 0,
+        "max_mask_errors": 0,
+        "final_RMS": 7.289530783504926e-09,
+        "final_linear_RMS": 7.281928259080206e-09,
+        "minimum_margin": 3.515110264386879
+      }
+    ],
+    "reuse_Task35": false,
+    "source_matches": [],
+    "checkpoint_matches": [],
+    "control_index": 2,
+    "precision_floor": 1e-13,
+    "dual_identity_max_abs": 4.440892098500626e-16,
+    "invariance_relative_error": 2.269002400222741e-14,
+    "basis_condition": 1.8647297366878568,
+    "basis_interpretation": "single real invariant-subspace least-squares fit, not independent amplitudes of allright eigenvectors",
+    "elapsed_seconds": 3.294446524931118
+  }
+]

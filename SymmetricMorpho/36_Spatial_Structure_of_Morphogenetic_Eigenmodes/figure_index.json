@@ -1,0 +1,104 @@
+[
+  {
+    "name": "01_spectrum_selection",
+    "title": "Spectral selection and complete coverage against the Task35 dense reference",
+    "png": "01_spectrum_selection.png",
+    "svg": "01_spectrum_selection.svg"
+  },
+  {
+    "name": "02_slow_modes_normalized",
+    "title": "All 11 slow eigenvalues: nine real modes / conjugate-pair envelopes; red F, green seed reference",
+    "png": "02_slow_modes_normalized.png",
+    "svg": "02_slow_modes_normalized.svg"
+  },
+  {
+    "name": "03_slow_modes_absolute_log",
+    "title": "All 11 slow eigenvalues: nine real modes / conjugate-pair envelopes; red F, green seed reference",
+    "png": "03_slow_modes_absolute_log.png",
+    "svg": "03_slow_modes_absolute_log.svg"
+  },
+  {
+    "name": "04_localization_summary",
+    "title": "Localization, region-size baselines and geometry: total shell mass differs from energy per cell",
+    "png": "04_localization_summary.png",
+    "svg": "04_localization_summary.svg"
+  },
+  {
+    "name": "05_three_slowest_details",
+    "title": "Three slowest distinct real units: common amplitude scales, global complex L2=1",
+    "png": "05_three_slowest_details.png",
+    "svg": "05_three_slowest_details.svg"
+  },
+  {
+    "name": "06_internal_structure",
+    "title": "Hidden-state structure and readout coupling, independent of binary pixel thresholds",
+    "png": "06_internal_structure.png",
+    "svg": "06_internal_structure.svg"
+  },
+  {
+    "name": "07_complex_quadratures",
+    "title": "Both primary conjugate pairs: envelope is phase-invariant; quadratures are real instantaneous fields",
+    "png": "07_complex_quadratures.png",
+    "svg": "07_complex_quadratures.svg"
+  },
+  {
+    "name": "08_minimal_dynamics",
+    "title": "512-update checks: nonlinear perturbations versus JᵗδH₀ (black dashed); no mask changes",
+    "png": "08_minimal_dynamics.png",
+    "svg": "08_minimal_dynamics.svg"
+  },
+  {
+    "name": "09_complex_dynamical_phase",
+    "title": "Damped rotation within the real two-dimensional subspace of the third-slowest pair",
+    "png": "09_complex_dynamical_phase.png",
+    "svg": "09_complex_dynamical_phase.svg"
+  },
+  {
+    "name": "10_invariant_subspaces",
+    "title": "Basis-independent subspace maps for conjugate pairs and the near-neighbor secondary cluster",
+    "png": "10_invariant_subspaces.png",
+    "svg": "10_invariant_subspaces.svg"
+  },
+  {
+    "name": "appendix_readout_01",
+    "title": "Complete readout coupling atlas · page1/7 · global complex L2=1",
+    "png": "appendix_readout_01.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_02",
+    "title": "Complete readout coupling atlas · page2/7 · global complex L2=1",
+    "png": "appendix_readout_02.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_03",
+    "title": "Complete readout coupling atlas · page3/7 · global complex L2=1",
+    "png": "appendix_readout_03.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_04",
+    "title": "Complete readout coupling atlas · page4/7 · global complex L2=1",
+    "png": "appendix_readout_04.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_05",
+    "title": "Complete readout coupling atlas · page5/7 · global complex L2=1",
+    "png": "appendix_readout_05.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_06",
+    "title": "Complete readout coupling atlas · page6/7 · global complex L2=1",
+    "png": "appendix_readout_06.png",
+    "svg": null
+  },
+  {
+    "name": "appendix_readout_07",
+    "title": "Complete readout coupling atlas · page7/7 · global complex L2=1",
+    "png": "appendix_readout_07.png",
+    "svg": null
+  }
+]

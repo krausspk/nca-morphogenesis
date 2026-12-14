@@ -1,0 +1,282 @@
+TASK 30 — Kollektive Stabilisierung der Zelle D im fertigen F
+===========================================================
+
+FRAGE UND MOTIVATION
+-------------------
+Task 29 untersuchte lokale 16D-Impulse mit eingefrorener Nachbarschaft. Besonders
+auffällig war die schwarze Position D=(-4,+1), am Schnittpunkt von Stamm und
+mittlerem Querbalken: In 0/96 D-Pulstests synchronisierten gestörter und
+ungestörter zentraler 16D-Zustand nach dem strengen Task29-Kriterium. Die
+ungestörte Zelle driftete unter statischen Nachbarn erheblich (mittlere Drift
+bis τ=64: 3,1803; mittlere späte Schrittnorm ~0,0269), während ihr binärer
+Readout schwarz blieb. Das könnte eine kollektive Stabilisierung anzeigen,
+aber auch andere Ursachen haben.
+
+Wir testen jetzt kontrolliert, ob D nach IDENTISCHEM Initialzustand und
+IDENTISCHEM Impuls stärker zur ungestörten Trajektorie zurückkehrt, wenn
+sich das umgebende Gewebe normal mitentwickeln darf.
+
+WICHTIG: Das gesamte F-Muster umfasst sowohl schwarze als auch weiße Zellen.
+Wir testen zwar gezielt die schwarze Position D, aber interpretieren weder
+weiß als „Nicht-F“ noch bloße Schwarzfärbung als Wiederherstellung des
+vollen 16D-Zustands oder der vollständigen Figur.
+
+HYPOTHESEN
+----------
+H1 (kollektive Erholung): Die normierte 16D-Differenz an D zwischen gestörter
+und ungestörter Trajektorie wird bei voller Gewebedynamik deutlich kleiner
+als bei dauerhaft eingefrorener Nachbarschaft.
+
+H2 (dynamische Nachbarschaft versus Rückkopplung): Ein Teil des Unterschieds
+könnte allein dadurch entstehen, dass sich die Nachbarn mit der Zeit ändern,
+auch wenn sie selbst NICHT auf die Störung reagieren. Deshalb zusätzlich ein
+„Replay“-Experiment mit vorgegebener, ungestörter Nachbar-Zeitreihe. Damit
+unterscheiden wir die Rolle zeitabhängiger Nachbarschaft von der möglichen
+Rückkopplung gestörtes D -> Nachbarn -> D.
+
+H0: Die volle Gewebedynamik bewirkt keine deutlich stärkere Konvergenz als die
+statische Umgebung. Kein Ergebnis vorab annehmen.
+
+QUELLEN — KEINE RETRAININGS
+--------------------------
+Projektwurzel:
+  C:\Dropbox\RECENT\RESEARCH\Neural Cellular Automata\SymmetricMorpho
+
+- Originalmodell: Task20 F-R1, „SteerableNCA('B')“, Update 2500.
+  Checkpoint SHA256:
+  09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc
+- Task25/raw_full.npz mit 32 ursprünglichen, bereits seedrelativen
+  24×24×16-Gittern für t=0…48; SHA256:
+  b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7
+- Task29/README.md, ERGEBNISSE.md, directions.npz,
+  local_trajectories.npz, metrics.npz, positions.tsv und conditions.tsv.
+  Task29 enthält die exakt festgelegten Störrichtungen und die bereits
+  berechneten Frozen-Kontroll-/Störverläufe. Diese ohne Neuberechnung
+  als Primärreferenz verwenden.
+- Gleiche acht vorab festgelegte Task25-Organismen IDs 24..31.
+- Start immer vom bereits fertigen t=48-Gitter. Prüfe bei jedem der acht
+  Organismen, dass die volle 576-Pixel-Binärmaske exakt der gespeicherten
+  F-Maske entspricht. Keine nachträgliche Auswahl nach Erfolg.
+- Canonical D=(-4,+1), row=(-v) mod24=23, col=u mod24=20.
+  Kontrolliere Index und Originalreadout gegen Task29.
+- Orientierung 0°, Winkel zeitlich unverändert (Variante B). Keine
+  Positionsverschiebung/Rotation der Task25-Daten erneut durchführen.
+- Kein neues Training, kein neuer PCA-Fit, keine Änderungen an Modellgewichten.
+
+INTERVENTIONEN — EXAKT DIESELBEN WIE TASK 29
+-------------------------------------------
+Alle 12 Bedingungen an D (und eine ungestörte Kontrolle) je Organismus:
+  Dosen ε = 0,10 und 0,40 (tatsächliche float32-Norm dokumentieren);
+  Richtungen P, O2, OR, jeweils + und −.
+
+WICHTIG: Lade P/O2/OR möglichst direkt aus Task29/directions.npz; kopiere
+oder verifiziere die dort gespeicherten tatsächlichen Impulse. Dieselben
+Impulse müssen im Frozen-, Replay- und Full-Modus zur Zeit τ=0 zum
+16D-Vektor von D addiert werden. Weder neu auswürfeln noch nachträglich
+rotieren, neu normieren oder andere Störstärken wählen. Verifiziere
+  h_p(0)-h_c(0) == Task29 actual_impulses an D
+bis auf dokumentierte float32-Rundung. Für O2/OR Logitänderung zu τ=0
+nahe null, für P ±ε||w||; prüfe gegen Task29.
+
+ABSOLUT KRITISCH: Der Impuls ist EINMALIG. Danach keine weiteren Eingriffe
+in h_D. Kein Reset zu t=48, keine erneute Impulsaddition, kein Clamp der
+zentralen Zelle auf den ursprünglichen Wert.
+
+ZEITFENSTER UND NORMIERUNG
+-------------------------
+- Überall τ=0..64 nach global t=48, identisch zu Task29.
+- Benutze zeitgleiche Kontrolltrajektorien pro Modus.
+- Distanzen in 16D-Euklidischer Norm:
+    d_M(τ)=||h_{M,pulse,D}(τ)-h_{M,control,D}(τ)||_2
+    R_M(τ)=d_M(τ)/||actual_impulse||_2,
+  M ∈ {FROZEN, REPLAY, FULL}.
+- R_FROZEN direkt aus Task29 als verbindliche Baseline.
+- Keine naive Distanz zwischen Frozen-Kontrolle und Full-Puls: Wegen
+  verschiedener zeitlicher Randbedingungen können die Kontrollen selbst
+  verschieden driften. Der kausale Vergleich nutzt deshalb den
+  innerhalb jedes Modus gepaarten Puls-Kontroll-Abstand.
+
+DREI MODI
+---------
+
+MODUS 1 — FROZEN (bestehende Task29-Daten)
+  D läuft frei, alle anderen (insbesondere die 8 Nachbarn) bleiben auf
+  ihren t=48-Werten fest. Benutze die gespeicherten Task29-Trajektorien
+  und ihre Normierung direkt. Keine neue Frozen-Simulation nötig.
+
+MODUS 2 — REPLAY / ZEITABHÄNGIGE UMGEBUNG OHNE RÜCKKOPPLUNG
+  Zuerst einmal pro Organismus einen ungestörten vollständigen
+  24×24-NCA-Kontrollrollout von τ=0 bis τ=64 berechnen und speichern.
+  Für Replay erhält die zentrale Zelle D in jedem Schritt die vier
+  direkten Nachbarwerte N/S/E/W aus dem ungestörten FULL-Kontrollgitter
+  zum selben Zeitpunkt τ. Nur D wird frei fortgeschrieben. Die externe
+  Nachbarschaft folgt exakt der Kontrolle und ignoriert den Impuls an D.
+  Replay-Kontrolle: zentrales D startet ungestört bei t=48 und folgt
+  diesen vorgegebenen Nachbar-Zeitreihen. Sie muss mit der Zelle D der
+  ungestörten FULL-Kontrolle an allen Zeiten bis zur numerischen
+  Toleranz übereinstimmen. Das ist ein wichtiger Implementationscheck.
+  Replay-Puls: identischer t=48-D-Impuls, danach zeitabhängige,
+  aber vom Puls unbeeinflusste Nachbarschaft. Keine Rückwirkung.
+
+MODUS 3 — FULL / VOLLSTÄNDIG GEKOPPELTES GEWEBE
+  Zwei voneinander unabhängige volle NCA-Läufe, beide bei global t=48:
+    Kontrolle: unverändertes vollständiges h-Gitter.
+    Puls: dasselbe vollständige h-Gitter, nur D wird um actual_impulse
+          verändert.
+  Danach werden ALLE 576 Zellen in beiden Zweigen mit der normalen
+  unveränderten NCA-Regel aktualisiert. Die gesamte Nachbarschaft darf
+  somit auf D reagieren; keine Zellen einfrieren. θ in Variante B
+  unverändert. Stochastische Update-Masken AUS; deterministischer
+  Original-Update (`advance(..., stochastic=False)` / `step`).
+
+Die ersten Updates bei τ=0→1 in Replay und Full haben für D dieselben
+Nachbarn bei τ=0 und denselben eigenen Anfangszustand. Daher MUSS
+  h_D,REPLAY,pulse(1) ≈ h_D,FULL,pulse(1)
+  h_D,REPLAY,control(1) ≈ h_D,FULL,control(1)
+gelten. Danach können sich die Modi wegen Feedback unterscheiden.
+
+ACHTUNG ZUR KAUSALEN INTERPRETATION
+-----------------------------------
+- FROZEN versus REPLAY isoliert den Effekt der ZEITABHÄNGIGKEIT einer
+  ungestörten Umgebung; diese Umgebungen sind unterschiedlich.
+- REPLAY versus FULL isoliert im vorliegenden Interventionsdesign
+  die Reaktion des umgebenden Gewebes auf den gestörten D-Zustand.
+- Der Unterschied ist eine operational definierte Rückkopplungswirkung,
+  nicht automatisch Beweis positiver „Reparaturabsicht“ oder eines
+  asymptotischen kollektiven Attraktors.
+- FULL gegenüber FROZEN ist der Hauptvergleich, REPLAY klärt seine
+  Interpretation.
+
+WEITERE MESSGRÖSSEN
+-------------------
+Für alle acht Organismen und alle zwölf Bedingungen:
+
+1. R_FROZEN, R_REPLAY, R_FULL(τ) inkl. d(τ); logarithmische Darstellung
+   nur grafisch mit explizitem Boden, Rohwerte nicht abschneiden.
+2. Primärer, mit Task29 IDENTISCHER Erfolg:
+   R(τ)<0,01 für JEDES τ=49..64.
+   Zähle Erfolge pro Modus und Bedingung. Nenner 8; keine
+   Pseudoreplikation durch Zellen, Zeiten oder Bedingungen.
+3. Sekundär R(64), Mittel/Median und Spannweiten, sowie Flächenmaß
+   z.B. mittleres R(τ) in 49..64. Falls eine Zusatzmetrik benutzt
+   wird, vor Resultatsicht in plan.json fixieren.
+4. Unterschied der Modi pro gepaartem Organismus+Impuls, vorzugsweise
+   log10((R_FULL(64)+δ)/(R_FROZEN(64)+δ)) und
+   log10((R_FULL(64)+δ)/(R_REPLAY(64)+δ)),
+   mit vorab festgelegtem kleinem δ und zusätzlich untransformierten
+   Rohwerten. δ dient nur zur stabilen Kennzahl, nicht zur
+   künstlichen Behauptung exakter Synchronisation.
+5. Kontroll-Drift in jedem Modus:
+   ||h_control,D(τ)-h*(48)_D|| und
+   ||h_control,D(τ+1)-h_control,D(τ)||.
+   FULL und REPLAY-Kontrollen sollten identisch sein, FROZEN anders.
+6. Binärer Readout von D bei allen Zeiten für Kontrolle/Puls, und
+   deren Logit-Differenz. „Schwarz“ allein ist keine 16D-Rückkehr.
+7. FULL: Zustand des GESAMTEN ORGANISMUS:
+   - gesamter 576-Pixel-Readout-Vergleich zu seiner ungestörten
+     FULL-Kontrolle sowie zur F-Zielmaske bei jedem τ;
+   - Anzahl fehlerhafter Pixel und Dauer solcher Abweichungen;
+   - Ganzgitter-Abstand ||h_full_pulse-h_full_control||, mit
+     sinnvoll begründeter Norm, sowie Abstand innerhalb des 3×3-Rings
+     und in größeren Distanzschalen um D;
+   - Veränderung der vier direkten Nachbarn relativ zur
+     ungestörten FULL-Kontrolle: 16D-Normen, Zeitverlauf;
+   - lokale Nachbarrückkopplung quantitativ darstellen, ohne
+     eine unbekannte Kausalrichtung aus Korrelationsdaten zu behaupten.
+8. REPLAY: gestörter lokaler D-Readout und Unterschied zur
+   FULL-Kontrolltrajektorie; Baseline-Prüfung.
+
+Falls FULL den sichtbaren Zielzustand zeitweise verliert, muss dies
+ungefiltert berichtet werden. „Vollständiges F bei τ=64“ nur behaupten,
+wenn die echte Originalzielmaske im ganzen 24×24-Gitter geprüft ist.
+
+DESIGN / STATISTIK
+------------------
+- Einheit der unabhängigen Ausgangsbedingungen ist der Organismus:
+  genau acht IDs 24..31. Bedingungen sind innerhalb jedes Organismus
+  gepaart; 96 Pulspaare sind NICHT 96 unabhängige Organismen.
+- Zeige alle zwölf Bedingungen separat und die acht individuellen
+  Verläufe bzw. Werte, danach passende deskriptive Zusammenfassungen.
+- Für die zentrale wissenschaftliche Frage kann zusätzlich ein
+  organismusweise aggregiertes Maß über die zwölf Pulsbedingungen
+  berichtet werden, aber keine übertriebenen Signifikanzbehauptungen.
+- Ein gepaarter Vergleich oder exakter Organismus-Block-Vorzeichentest
+  darf ergänzend erfolgen, sofern vorab festgelegt und dokumentiert.
+- Keine Selektions-/Dosisänderung aufgrund der ersten Ergebnisse.
+
+OPTIONALE KLEINE NEGATIVKONTROLLE (nur wenn Budget erlaubt)
+----------------------------------------------------------
+Nicht nötig für den Hauptnachweis. Wenn sinnvoll und vorab geplant,
+vergleiche A=(0,+1), das in Task29 bei allen Pulsen synchronisierte,
+mit exakt denselben 12 Impulsen/8 Organismen und denselben drei Modi.
+Dies bleibt eine NEGATIVKONTROLLE, nicht ein neuer breiter Ortsscan.
+Da der Nutzer gezielt D untersuchen möchte, hat D strikt Vorrang;
+bei Mehrkosten die A-Kontrolle weglassen.
+
+ABBILDUNGEN: VIER INTERPRETIERBARE HAUPTFIGUREN
+----------------------------------------------
+1. Drei Kopplungsmodi als Schema:
+   statisch / zeitabhängiges Replay / volle rückgekoppelte Dynamik.
+2. R(τ) für D: drei Modi, mehrere repräsentative feste Bedingungen,
+   idealerweise alle Richtungen bei ε=0,40 sowie ein einfaches
+   ε=0,10-Beispiel. Gleiche Achsen und Skalen, über acht Organismen
+   mit Individuen und Mittelwert.
+3. Gepaarte Condition-Matrix (12 Bedingungen × drei Modi) mit
+   R(64), Erfolgsrate nach Task29 und individuellen Differenzen.
+4. Zeitentwicklung der vier direkten Nachbarn und der 16D-Differenz
+   am Zentrum plus Diagramm des sichtbaren F-Fehlers im FULL-Modus.
+
+ERGEBNISBERICHT — VERPFLICHTENDE UNTERSCHEIDUNGEN
+-----------------------------------------------
+A. FULL kontrahiert stärker als FROZEN UND stärker als REPLAY:
+   Evidenz für stabilisierenden Beitrag der Rückkopplung des
+   umgebenden Gewebes in den getesteten endlichen Zeitfenstern.
+B. FULL besser als FROZEN, REPLAY aber ähnlich gut wie FULL:
+   Bewegte Nachbarn stabilisieren, aber keine deutliche zusätzliche
+   Wirkung der gestörungsinduzierten Feedback-Reaktion.
+C. REPLAY besser als FULL:
+   Feedback kann die Erholung hemmen, obwohl die sich ohne
+   Störungsantwort bewegende Nachbarschaft begünstigt.
+D. Kein Unterschied / stärkere Frozen-Erholung:
+   Keine Unterstützung für die spezifische Kollektivitätshypothese;
+   andere dynamische Effekte offen.
+E. Gleiche Schwarz-Weiß-Ausgabe bei abweichender 16D-Trajektorie:
+   phänotypische Robustheit ohne nachgewiesene interne Regeneration.
+
+Die vollständige Dynamik kann sogar am fertigen sichtbaren F intern
+weiterlaufen. Daher keine Identifikation von R<0,01 mit Rückkehr zum
+ursprünglichen h*(48) oder zu einem bewiesenen Fixpunkt.
+
+AUDIT, REPRODUZIERBARKEIT UND STOPP
+----------------------------------
+- Vor dem Versuch plan.json mit expliziten Modi, Kohorte,
+  Bedingungen, Beobachtungsfenster, Normierung, δ und Figuren.
+- Prüfe Task29-Impuls-Byteidentität bzw. dokumentierte Toleranz;
+  keine stillschweigende Neugenerierung.
+- Validierung der FULL-Kontrolle bei τ=0 gegen Task25 und des
+  lokalen ersten Schritts gegen Original-`model.step`.
+- Verifikation REPLAY-Kontrolle == FULL-Kontrolle an D,
+  inklusive vollständiger Zeitreihe, und gemeinsames
+  Anfangs-Update für Replay/Full.
+- Prüfe, dass in FROZEN die Task29-Metriken übernommen werden.
+- 8 volle FULL-Kontrollen und 8×12 volle FULL-Pulse;
+  8×12 REPLAY-Pulse; REPLAY-Kontrolle ist Full-Kontrolle an D.
+  Keine neuen Frozen-Rollouts. Maximal τ=64.
+- Keine automatischen Wiederholungen, Retrainings, zusätzlichen
+  Orte oder erweiterten Zeitfenster nach Ergebnissichtung.
+- Python-Code immer mit zwei Leerzeichen pro Einrückungsstufe.
+- Alle numerischen Arrays und Auswertungen in
+    30_Collective_Stabilization_D
+  ablegen: README.md, ERGEBNISSE.md, plan.json, raw/npz,
+  individual-/aggregate-TSVs, Figuren, Audit, Verifikation.
+- Bereitstellung auf Research-PC / Dropbox in üblicher
+  Projektordnerstruktur; keine bestehenden Task-Dateien ändern.
+- Anschließend vollständig STOPP.
+
+KERNFRAGE
+---------
+Ist das außergewöhnlich geringe lokale Kontraktionsvermögen der
+Stamm-Balken-Kreuzungszelle D ein Artefakt des Einfrierens ihrer
+Nachbarschaft — und falls ja, genügt eine zeitabhängige Nachbarschaft,
+oder braucht es gerade die dynamische Rückkopplung mit dem restlichen
+Gewebe, um die internen 16D-Unterschiede abzubauen?

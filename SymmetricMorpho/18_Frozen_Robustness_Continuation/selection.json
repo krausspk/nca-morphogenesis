@@ -1,0 +1,19 @@
+{
+  "finalized_before_test": true,
+  "total_updates": 400,
+  "selected_update": 400,
+  "selected_source": false,
+  "source": "Task17 best.pt",
+  "best_sha256": "abafe5c199996f5a7d5566732eb3d957cfc3d49827c76a34e13808df8722acb7",
+  "selection_rule": [
+    "continuous5",
+    "continuous10",
+    "formed48_5",
+    "formed48_10",
+    "earlier_update"
+  ],
+  "optional_original_B_test": false,
+  "test_seed": 185740,
+  "test_horizon": 256,
+  "no_test_based_reselection": true
+}

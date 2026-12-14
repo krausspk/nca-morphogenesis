@@ -1,0 +1,30 @@
+{
+  "epistemic_status": "posthoc presentation choice only",
+  "reason": "Uniform temporal spacing omitted the observed early phenotype transitions. Add deterministic mask events, retain original figure dataset and unchanged scientific results.",
+  "original_times": [
+    0,
+    287,
+    574,
+    861,
+    1148,
+    1435,
+    1722
+  ],
+  "new_times": [
+    0,
+    1,
+    2,
+    6,
+    179,
+    861,
+    1722
+  ],
+  "events": {
+    "first_any_mask_change": 1,
+    "persistent_mask_W": 179,
+    "first_max_W_black_count": 2,
+    "persistent_mask_F0": 6
+  },
+  "original_figure_data_sha256": "22b50abbb6004ea9fb0b892ad155fc2c779ff3c1fa10e3513839050121f844f2",
+  "scientific_criteria_changed": false
+}

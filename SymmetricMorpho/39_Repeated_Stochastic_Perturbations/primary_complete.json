@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "runs": 680,
+  "seconds": 3047.1657814979553,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566894288896,
+    "output_bytes": 238677721,
+    "inodes_free": 98303385
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "continue": false,
+  "stop_updates": 400,
+  "selected_update": 200,
+  "reason": "Do not extend: although mean training loss falls, the current400 checkpoint has 0/32 continuous and end-exact at sigma0 (all32 form early then lose one pixel). This violates the continuation requirement of no visible zero-noise regression. Validation sigma5 continuous is 19,12,20,13,4 at updates0,100,200,300,400, not a reliable positive trend. The predefined strict zero-noise gate selects update200 (sigma0 32/32; sigma5 continuous20/32 vs source19/32). Finish with the mandatory single independent paired short test; no further optimization or search.",
+  "cost_benefit": "Avoid another400 updates because of strong late regression; final paired comparison costs only a few seconds and directly evaluates generalization.",
+  "test_seed_fixed_before_observation": 165740,
+  "additional_training_updates": 0
+}

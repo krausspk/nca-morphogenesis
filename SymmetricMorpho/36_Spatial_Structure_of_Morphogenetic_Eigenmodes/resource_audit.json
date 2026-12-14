@@ -1,0 +1,16 @@
+{
+  "actual_directory": "/data/claus/private/SymmetricMorpho/36_Spatial_Structure_of_Morphogenetic_Eigenmodes",
+  "free_bytes": 1567412150272,
+  "total_bytes": 1584180465664,
+  "free_inodes": 98303909,
+  "preflight_guard": {
+    "path": "/data/claus/private/SymmetricMorpho/36_Spatial_Structure_of_Morphogenetic_Eigenmodes",
+    "free_bytes": 1567438159872,
+    "total_bytes": 1584180465664
+  },
+  "storage_budget_MiB": 512,
+  "safety_reserve_GiB": 5,
+  "actual_output_MiB": 24.721470832824707,
+  "large_archives_created": false,
+  "full_dense_spectrum_repeated": false
+}

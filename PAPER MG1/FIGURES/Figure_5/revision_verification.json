@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "panels": 7,
+  "archived_trajectories": 8,
+  "checkpoints": 14,
+  "unchanged_original_PCA": true,
+  "residual_statistics_verified": true,
+  "pairwise_dispersion_identity_verified": true,
+  "vector_pdf": true,
+  "width_mm": 180,
+  "height_mm": 232,
+  "supplement_reference": "Figure5(g)",
+  "new_simulations": false
+}

@@ -1,0 +1,4 @@
+update	mean_total_loss_last50	early_loss_last_batch	late_loss_last_batch	train_seconds	source_candidate	eligible_zero_gate	continuous0	continuous5	continuous10
+0				0	True	True	32	21	2
+50	0.027743459336925298	0.001682049361988902	0.0018799061654135585	3.8653914619935676	False	True	32	25	3
+100	0.014627160279851524	0.0019371421076357365	0.0019254838116467	7.723653024993837	False	True	32	27	8

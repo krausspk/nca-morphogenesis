@@ -1,0 +1,6 @@
+{
+  "completed": true,
+  "stopped": true,
+  "no_additional_simulations": true,
+  "reason": "Exactly four prescribed doses x64 paired starts to128; hard stop after short report."
+}

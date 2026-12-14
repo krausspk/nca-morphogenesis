@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "main_pages": 21,
+  "supplement_pages": 35,
+  "figure": "S24",
+  "existing_text_captions_and_all_prior_figures_preserved": true,
+  "new_main_paragraph_todo": true,
+  "no_new_horizontal_overflow_or_float_warning": true,
+  "undefined_references": false,
+  "fully_vector_figure": true,
+  "figure_width_mm": 180,
+  "PNG_dpi": 360,
+  "visually_checked_pages": {
+    "main": [
+      4
+    ],
+    "supplement": [
+      7,
+      8,
+      35
+    ]
+  },
+  "numerical_audit": {
+    "passed": true,
+    "test_runs_checked": 7,
+    "validation_checkpoints_checked": 287,
+    "full_error_times0_to256": true,
+    "checkpoint_selection_independently_recomputed": true,
+    "parameters_checked": {
+      "16": 5282,
+      "4": 1418,
+      "2": 774,
+      "1": 452
+    },
+    "continuation_start_checkpoint_exact": true,
+    "expected_result_table_matches": true,
+    "discrepancies": [
+      "1D R2 checkpoint supplied as unspecified in brief: verified500"
+    ],
+    "technical_limit": "Current server CUDA driver/library mismatch prevents regenerating original GPU random fields; no model evolution or optimization executed"
+  },
+  "output_sha256": {
+    "main.tex": "9e7d79338dcbdbe311c2d21a301898ea14e3d94fa77598767d37928c2c722166",
+    "suplemental.tex": "3078ec28dc0983f42e28d05d3919bde904e649cf54f9a91f02935f0016d2d1d2",
+    "main.pdf": "9fab8d1535ae64a4384645a236acfdf59e5648e89bba435700d25c3594288842",
+    "suplemental.pdf": "6cdd8812656c70cacfe9ea689b3766fe3b0fde9e05b6b415d9dcd128076ae364",
+    "Fig_S24.pdf": "2a5269d5bba4c7abbaffb46b9bdd5ae1ff051a46e86f26b57ef4942e5e36d2de"
+  }
+}

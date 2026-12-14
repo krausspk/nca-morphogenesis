@@ -1,0 +1,14 @@
+{
+  "host": "research-gpu",
+  "address": "100.96.211.21",
+  "tmux": "nca1d44",
+  "directory": "/data/claus/private/SymmetricMorpho/44_1D_F_Morphogenesis",
+  "log": "training.log",
+  "status": "status.json",
+  "physical_GPU": 1,
+  "runs": 2,
+  "updates_per_run": 10000,
+  "queue_wait_limit_hours": 6,
+  "training_wall_limit_hours": 6,
+  "monitoring": "No Codex observation after startup; persistent launcher waits for2D completion and free GPU1"
+}

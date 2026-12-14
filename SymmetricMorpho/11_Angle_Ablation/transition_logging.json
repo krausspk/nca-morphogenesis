@@ -1,0 +1,41 @@
+{
+  "description": "Carry the actual update-1500 loss and gradient norm into the new 64-start validation row. Models, optimizer states, data RNG and update counters are unchanged.",
+  "runs": {
+    "F_A_r1": {
+      "before": [
+        {
+          "loss": 0.0,
+          "gradient_norm": 0.0
+        }
+      ],
+      "after": {
+        "loss": 0.10175151377916336,
+        "gradient_norm": 0.48109856247901917
+      }
+    },
+    "F_B_r1": {
+      "before": [
+        {
+          "loss": 0.0,
+          "gradient_norm": 0.0
+        }
+      ],
+      "after": {
+        "loss": 9.404734009876847e-05,
+        "gradient_norm": 0.0016141721280291677
+      }
+    },
+    "F_C_r1": {
+      "before": [
+        {
+          "loss": 0.0,
+          "gradient_norm": 0.0
+        }
+      ],
+      "after": {
+        "loss": 0.10450833290815353,
+        "gradient_norm": 0.13142339885234833
+      }
+    }
+  }
+}

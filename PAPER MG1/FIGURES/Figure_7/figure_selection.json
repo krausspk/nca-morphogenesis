@@ -1,0 +1,23 @@
+{
+  "trajectory_rule": "first ID in archived confirmation selection per final category W, stationary_nonwhite, unresolved",
+  "selected_ids": [
+    "r0000",
+    "r0128",
+    "r0141"
+  ],
+  "main_atlas_rule": "C000; three most frequent remaining nonwhite classes; three most frequent remaining masks with1..20 black cells; three greedy farthest canonical-Hamming masks, ties by frequency then class ID; excludes white classC001",
+  "main_atlas_ids": [
+    "C000",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C047",
+    "C095",
+    "C087"
+  ],
+  "activity": "only15 actual archived outgoing-step samples, no connecting or interpolated curves; zero/below-floor markers explicit",
+  "no_MDS_or_PCA": true
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "organisms": 32,
+  "max_new_time": 6,
+  "global_basis_fixed": true,
+  "early_PCA": false,
+  "new_interventions": false,
+  "all_32_unique_first_A2": true,
+  "field_means_sd_increments_verified": true,
+  "predictor_individual_metric_checks": 128,
+  "predictor_fit_only_standardization": true,
+  "stored_predictors_reproduced_without_refit": true,
+  "historical_reference_rows_checked": 160,
+  "no_new_rollout_for_verification": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "basis_sha256": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+  "plan_sha256": "dc2abf9ec4c96966020ecef135d37adc84d77926073f6e3247eb3832e7850ca9"
+}

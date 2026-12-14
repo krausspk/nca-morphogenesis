@@ -1,0 +1,35 @@
+{
+  "model.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/model.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "archived_b.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/archived_b.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "protocol.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/protocol.py",
+    "sha256": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad"
+  },
+  "engine.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/engine.py",
+    "sha256": "2fbdcdfadfe6e81f47c9e8e6241948a0320f0538a2873d4b86d28290d2bfe475"
+  },
+  "manifest.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/manifest.py",
+    "sha256": "0f8db6886cf98e4bf46f3682cb2f2b7ed9c34be6e6933f29598cdc3521631a07"
+  },
+  "targets.py": {
+    "source": "20_Frozen_Robustness_From_Scratch/targets.py",
+    "sha256": "545e8b183e9f1d92483350fd187c83f1a7f5b1c5aaac6114316f281daded306b",
+    "original_source_sha256": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8",
+    "change": "Only GLYPH: J,21 cells; same target construction and loss",
+    "glyph_source": "10_Angular_Regularization/j_targets.py",
+    "glyph_source_sha256": "a9d5151d93e4742df08c668c7b728f96865bb6a0b797919e791ab8dd2cfe9b08"
+  },
+  "reference_F_Task20.json": {
+    "source": "20_Frozen_Robustness_From_Scratch/final_test.json",
+    "sha256": "99befa724607d831ba5c078c2a960ea1d2cf94de3cc8d8a652b69441e937fb6e",
+    "usage": "Archived F metrics on the same paired input fields, not J training weights"
+  }
+}

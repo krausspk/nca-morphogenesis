@@ -1,0 +1,8 @@
+{
+  "python": "3.9.5",
+  "numpy": "1.23.5",
+  "scipy": "1.10.1",
+  "torch": "2.8.0+cpu",
+  "matplotlib": "3.4.3",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

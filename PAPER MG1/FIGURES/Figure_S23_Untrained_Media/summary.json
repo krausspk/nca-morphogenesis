@@ -1,0 +1,149 @@
+{
+  "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "untrained_stationary_counts_by_condition": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "untrained_total_per_condition": 64,
+  "untrained_models_all4_stationary_by_condition": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trained_stationary_counts": [
+    4,
+    4,
+    3,
+    4
+  ],
+  "R1_initial_stationary_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "untrained_any_exact_F_runs_by_condition": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trained_any_exact_F_fields_by_condition": [
+    0,
+    4,
+    0,
+    0
+  ],
+  "R1_initial_any_exact_F_fields_by_condition": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "untrained_end_activity_median_of_model_means": [
+    0.0007070766697716841,
+    0.0006961601753067401,
+    0.0007280118300824453,
+    0.0007322532416285759
+  ],
+  "untrained_end_variance_median_of_model_means": [
+    0.15437720592519316,
+    0.15521065720260263,
+    0.16378189973524204,
+    0.16267484219114303
+  ],
+  "untrained_end_activity_modelmeans_range": [
+    [
+      0.0003268493069556291,
+      0.0003148663486021167,
+      0.0003471992643292208,
+      0.00038135818182621195
+    ],
+    [
+      0.002637533626009985,
+      0.00263464717504286,
+      0.002645078236874644,
+      0.0026700395054240576
+    ]
+  ],
+  "trained_end_activity": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.4900933588939575e-19,
+      3.9958893376405465e-19,
+      2.1150435119155178e-19,
+      1.4568528943072297e-19
+    ],
+    [
+      4.625929269271485e-18,
+      6.542051911182396e-18,
+      0.0,
+      0.033442161540002305
+    ],
+    [
+      0.0,
+      0.0,
+      4.625929269271485e-18,
+      0.0
+    ]
+  ],
+  "trained_end_variance": [
+    [
+      1.3961360406160131e-30,
+      1.4305593634692345e-30,
+      1.4029316309267295e-30,
+      1.438629544916757e-30
+    ],
+    [
+      0.882315338149638,
+      0.882315338149638,
+      0.8823153381496379,
+      0.882315338149638
+    ],
+    [
+      6.587058156603661,
+      6.587058156603661,
+      6.587058156603661,
+      5.678623273424078
+    ],
+    [
+      6.587058156603661,
+      6.587058156603661,
+      6.587058156603661,
+      6.587058156603661
+    ]
+  ],
+  "selection": [
+    {
+      "model": 16,
+      "id": "m16",
+      "kind": "trained",
+      "field": 0,
+      "role": "trained",
+      "B_all4_stationary": true
+    },
+    {
+      "model": 1,
+      "id": "m01",
+      "kind": "untrained",
+      "field": 3,
+      "role": "typical",
+      "B_all4_stationary": false
+    }
+  ],
+  "no_stability_spectrum": true,
+  "no_optimization": true
+}

@@ -1,0 +1,134 @@
+TASK 24 — Zeitliche Morphogenese-Karte des F: Wann wird welche Zelle schwarz?
+============================================================================
+
+ZIEL
+----
+Untersuche OHNE Training und OHNE Eingriffe, ob das robuste F-NCA ein
+reproduzierbares zeitliches Aktivierungsprogramm besitzt: Haben die 20
+Zielpixel charakteristische Zeitpunkte der ersten und dauerhaft stabilen
+Schwarzfärbung? Überprüfe insbesondere die Video-Beobachtung, dass in
+kanonischer 0°-Pose die Zelle unmittelbar OBERHALB des Seeds (lokal u=0,
+v=+1; Gitterzeile -1, Spalte 0) bereits bei t=2 als erste schwarz wird.
+Diese Beobachtung als HYPOTHESE behandeln, nicht als Ergebnis voraussetzen.
+
+Projektordner (neu):
+  /home/claus/projects/SymmetricMorpho/24_F_Activation_Timing
+Task1–23 und vorhandene Checkpoints/Resultate strikt unverändert lassen.
+Reiner Diagnose-Pilot mit begrenztem Rechenaufwand; nach Bericht STOPP.
+
+QUELLE UND GEOMETRIE
+-------------------
+- Verwende ausschließlich Task20 F-R1:
+  20_Frozen_Robustness_From_Scratch/runs/R1/best.pt
+  Gewählter Checkpoint bei Update 2500; erwarteter SHA-256:
+  09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc
+  Hash und Task20/selection.json VOR der Auswertung prüfen; bei Abweichung STOPP.
+- Unveränderte SteerableNCA('B'), 24x24-Torus, 16D-h, F-Zielmaske
+  (20 Pixel), alle lokalen Winkel vollständig eingefroren.
+- Unverändertes Initialisierungsprotokoll: h-Rauschen SD=0.05,
+  zufällige Seedposition, +2 in den ersten vier h-Kanälen der Seedzelle.
+  Haupttest mit globaler Pose phi=0°, räumlichem Winkelrauschen sigma=0°.
+- Geometrie aus dem bestehenden targets.py / protocol.py ableiten.
+  Seedrelative lokale Koordinaten: u nach rechts, v nach oben,
+  (row,col)=(-v,u), modulo 24. Kontrolliere, dass (u=0,v=+1)
+  wirklich zur MITTLEREN Querlinie der Original-F-Maske gehört.
+  Bei widersprüchlichen Konventionen STOPP statt stillschweigend ändern.
+- Auswertung mit bereits geprüftem Modellschritt und Logit-Readout:
+  SCHWARZ genau dann, wenn logit>0 (sigmoid>0.5). Auch t=0 messen.
+  Für die Frage „deutlich schwarz“ zusätzlich Logit und Sigmoid-
+  Konfidenz erfassen; keine willkürlich neue Schwelle als Hauptmetrik.
+
+KLEINE, FESTE KOHORTEN
+---------------------
+- Primär: 128 voneinander unabhängige Organismen bei phi=0°, sigma=0°.
+  Jeweils eigene h-Initialisierung/Seedposition mit festem neuen RNG-Seed.
+- Kleine Robustheitskontrolle: weitere 64 Organismen bei phi=0°, sigma=10°
+  (pro Zelle unabhängig theta_i=(sigma*z_i) mod 2pi, z_i~N(0,1),
+  auch am Seed; die Winkel bleiben danach exakt konstant).
+- Pro Organismus genau EIN Rollout von t=0 bis t=128, ohne Gradienten.
+  Alle Zeitpunkte 0,...,128 erfassen. Keine neuen Trainings- oder
+  Probe-Modelle; keine 256/512/4096-Läufe; keine weiteren sigma/phi-Scans.
+- Speichere kompakt seedrelativ: für sämtliche 24x24 Zellen die binäre
+  Readout-Maske pro Zeitpunkt; für die 20 Zielzellen und Seed + vier direkte
+  Nachbarn außerdem Logits und ggf. Sigmoidwerte bei t=0,...,128.
+  Keine vollständigen 16D-Vollgitter-Zeitreihen erforderlich.
+
+AKTIVIERUNGSZEITEN — EINFACH UND EXAKT DEFINIEREN
+------------------------------------------------
+Für jede der 20 Zielzellen pro Organismus:
+  first_on = erstes t in [0,128] mit logit(t)>0;
+  stable_on = kleinstes t in [0,128], so dass logit(s)>0 für ALLE
+              s=t,...,128. Existiert ein solches t nicht: fehlend.
+WICHTIG: stable_on ist nur „stabil bis zum Beobachtungsende t=128“,
+keine mathematisch unbegrenzte Stabilität. Ist eine Zielzelle schon bei
+ t=0 schwarz, kann first_on=0 sein. Zähle zusätzlich Anzahl der
+Schwarz/Weiß-Wechsel und ggf. vorübergehende Aktivierungen.
+
+Separat für Hintergrundzellen (alle 556 Zellen außerhalb des F):
+  - erste und gesamte Dauer vorübergehender Schwarzfärbung;
+  - pro seedrelativer Position Häufigkeit „irgendwann schwarz“ und
+    Maximalzahl/Anteil gleichzeitig falscher schwarzer Pixel;
+  - keine Behauptung über „Aktivierung“ als gewünschten Zielzustand.
+
+MORPHOGENESE-REIHENFOLGE UND FRÜHE NACHBARN
+------------------------------------------
+- Für alle 20 Zielpixel Median, Mittelwert, SD, 10%-/90%-Quantile,
+  Fehlerrate (nie aktiviert / nicht stabil bis128) von first_on und
+  stable_on, jeweils über ORGANISMEN (nicht Zellen als unabhängige
+  Replikate). Karten im seedrelativen 8x8-F-Maskenausschnitt.
+- Explizit auswerten: Wie oft ist (u=0,v=+1) der erste schwarze
+  F-Pixel? Wie oft ist es sogar der EINZIGE früheste Pixel? Bei
+  Gleichstand alle gleichfrühen Pixel dokumentieren, nicht beliebig
+  einen Gewinner wählen. Wie oft wird diese Zelle EXAKT bei t=2 schwarz?
+  Zusätzlich: Falls zuerst eine Zelle AUSSERHALB des F schwarz wird,
+  ebenfalls berichten. Die Video-Beobachtung also gegen alle 576 Pixel
+  und gegen die 20 F-Zellen getrennt prüfen.
+- Für Seed und vier direkte Nachbarn (oben, unten, links, rechts) die
+  Verteilungen der Logits und Schwarz-Quoten von t=0 bis mindestens t=8
+  vergleichen; die WERTE beobachten, noch keine Beiträge der Update-
+  Komponenten zerlegen und keine kausalen Eingriffe durchführen.
+- Reproduzierbarkeit der Reihenfolge: Für jedes Paar der 20 F-Pixel
+  Häufigkeit P(first_on(A)<first_on(B)), P(gleich) und P(>) über
+  Organismen. Daraus ableiten, ob eine überwiegend feste partielle
+  Ordnung besteht oder viele zeitliche Gleichstände/Vertauschungen.
+  Kein erzwungenes Totalranking, falls Gleichstände vorliegen.
+- Ebenso Zeitpunkt der erstmalig VOLLSTÄNDIG exakten F-Maske und
+  durchgehend exakte Erhaltung danach bis128; einzelne Pixelzeiten
+  nicht mit dem Gesamtzeitpunkt verwechseln.
+
+AUSWERTUNG UND ABBILDUNG
+-----------------------
+- Eine kompakte Figur mit (a) medianer first_on-Karte der 20 F-Zellen,
+  (b) medianer stable_on-Karte, (c) Streuung bzw. 10–90%-Spanne je Pixel,
+  (d) Logit-Verläufen der Seedzelle und vier Nachbarn t=0...8,
+  (e) optional häufiger transient schwarzer Hintergrundpositionen.
+  Primär 0°, Kontrolle 10° in identischer Farbschlüssellogik.
+- Unterschied zwischen first_on und stable_on explizit machen.
+  Logit nahe 0 als mögliche Schwellenempfindlichkeit kennzeichnen.
+- Speichere vollständige Rohzählungen pro Organismus/Position und
+  aggregierte Karten als TSV/NPZ/JSON, sodass Aussagen reproduzierbar
+  sind. Eine zweite Grafik nur falls wirklich nötig.
+- Kurzer deutscher Ergebnisbericht ERGEBNISSE.md mit Antworten:
+  (1) Ist die räumliche Aktivierungsreihenfolge reproduzierbar?
+  (2) Ist die Zelle über dem Seed tatsächlich die erste, bei t=2?
+  (3) Sind first_on und stable_on verschieden? Wo und wie häufig?
+  (4) Gibt es zeitweilig schwarze Hintergrundzellen?
+  (5) Was ändert 10° Winkelunordnung?
+  (6) Welche Beobachtungen motivieren Task25, ohne einen Mechanismus
+      allein aus der zeitlichen Korrelation zu behaupten?
+
+AUDIT / BUDGET / STOPP
+---------------------
+- Vorab Seeds und Kriterien in plan.json dokumentieren, vor Simulation
+  Originalgeometrie, Checkpoint-Hash, h-Start, t=0, Frozen-Winkel,
+  Seedtranslation/Torus und Schwarz-Schwelle kontrollieren.
+- Nach Lauf Modellgewichte bitgleich prüfen; Organismen strikt als
+  statistische Replikate behandeln.
+- Maximal 192 Rollouts bis128, keinerlei NCA-Training, MLP-Probes,
+  Ablationen, Parameter-Sweeps oder mechanistische Interventionen.
+- Bei technischen Fehlern abbrechen und Teilergebnisse dokumentieren,
+  keine große eigenmächtige Reparatur-/Suchserie.
+- Ablage: README.md, plan.json, audit.json, Rohdaten, aggregierte
+  Karten/Tabellen, maximal zwei Abbildungen, ERGEBNISSE.md, ggf.
+  manifest.sha256. Alten Aufgabenordner nicht überschreiben.
+- Abschließend vollständig STOPP, kein Task25 automatisch starten.

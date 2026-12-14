@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "original_initial_semantics_verified": true,
+  "matched_backgrounds": true,
+  "only4_marker_components_differ": true,
+  "original_seeded_initial_bitwise": true,
+  "translation_first_step_bitwise": true,
+  "repeat_first_step_bitwise": true,
+  "source_target20_black556_white": true,
+  "theta_bitwise_frozen": true,
+  "weights_bitwise_unchanged": true,
+  "no_stochastic_masks": true,
+  "all_outside_cone_exact_zero": true,
+  "linear_readout_identity_max_abs": 3.2902481308383358e-06,
+  "device": "cpu",
+  "torch_threads": 2,
+  "torch": "2.5.1+cu118",
+  "numpy": "2.5.4"
+}

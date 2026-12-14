@@ -1,0 +1,135 @@
+TASK 28 — Hidden Individuality: Tragen fertige F-Organismen ein verborgenes „Karma“ ihrer zufälligen Anfangszustände?
+=================================================================================================================
+
+FORSCHUNGSFRAGE
+---------------
+Das Frozen-Polarity-F-NCA startet aus unabhängig verrauschten 16D-Zuständen h_i(0), mit einem zusätzlich markierten Seed. Trotz verschiedener Anfangsbedingungen entsteht die gleiche binäre F-Figur. Wir möchten wissen, ob die fertigen Organismen auch intern fast identisch sind, oder ob ihre h-Vektorfelder einen individuellen Fingerabdruck behalten.
+
+Unterscheide ausdrücklich drei Aussagen:
+(A) Konvergenz: h_n(r,t) ähnelt für dieselbe seedrelative Position r über Organismen hinweg zunehmend einem gemeinsamen Zustandsfeld.
+(B) Versteckte Individualität: Bei identischem sichtbarem F bleiben reproduzierbar Unterschiede in den vollständigen h-Feldern.
+(C) Gedächtnis des Anfangsrauschens: Die individuellen Restabweichungen bei t=48 enthalten über reine Zufälligkeit hinaus Information über die Anfangsabweichungen derselben Organismen.
+(B) impliziert NICHT (C). Und selbst (C) würde für sich genommen noch keine funktionelle Konsequenz beweisen.
+
+Das Wort „Karma“ ist hier eine anschauliche Metapher, kein wissenschaftlicher Mechanismus.
+
+QUELLEN, SCOPE UND NICHT VERHANDELBARE GRENZEN
+---------------------------------------------
+- Projekt: C:\Dropbox\RECENT\RESEARCH\Neural Cellular Automata\SymmetricMorpho
+- Nutze ausschließlich die bereits gespeicherten Daten von Task 25:
+    25_Hidden_Morphogenetic_Fields/raw_full.npz
+  samt dessen README.md, audit.json, organisms.json und, falls nötig, pca_basis.npz.
+- Originalmodell: Task20 Frozen-R1, 16D h, 24x24 Torus, Pose 0°, σ=0°; in Task25 sind 32 unabhängige Organismen, alle Zeiten t=0..48 gespeichert.
+- Kein neuer NCA-Rollout, keine Änderung der Gewichte, keine NCA-Intervention, kein neuronaler Probe-Fit.
+- Prüfe Eingabeformen, Koordinatenkonventionen, Seeds, Hashes und vorhandene Qualitätstests anhand der Quelldateien, statt Annahmen über Array-Achsen zu treffen.
+- Verwende die vorhandenen 32 Organismen vollständig. Die ursprüngliche Task25-Aufteilung (24 Fit, 8 Held-out) bitte bei einer eventuellen explorativen Richtungsanalyse transparent berücksichtigen. Keine nachträgliche Auswahl „schöner“ Organismen.
+- Bei t=48 muss die vollständige 24x24-Binärmaske bei allen Organismen exakt dem F entsprechen; prüfe dies neu und berichte eventuelle Ausnahmen. Analysen des fertigen F nur auf tatsächlich exakten Endmasken; keine stillschweigende Aussonderung.
+- Originaldaten unverändert lassen; neuer Auswerteordner:
+    28_Hidden_Individuality
+- Neue Python-Skripte mit zwei Leerzeichen Einrückung.
+
+KONVENTION
+----------
+Seed-relative Ausrichtung ist entscheidend: u nach rechts, v nach oben, (row,col)=(-v,u) modulo 24. Task25/raw_full.npz liegt gemäß Task25-README bereits in seedrelativen kanonischen Koordinaten; NICHT noch einmal verschieben, wenn das bestätigt ist. Eine Zelle bei gleichem (u,v) soll in allen Runs dieselbe relative Position haben. Der Seed (0,0) gehört NICHT zum F. F umfasst 20 Zellen; das lokale Analysefenster [-6,+6]^2 umfasst 169 Zellen, darunter 149 Hintergrundpositionen.
+
+Bewerte mindestens:
+  i. 20 Zielpixel des F,
+  ii. Seed-Zelle separat,
+  iii. lokale Hintergrundzellen getrennt von F,
+  iv. vollständiges Grid als ergänzende Kontrolle.
+Beachte, dass die riesige ferne Hintergrundfläche die Gesamtvarianzstatistik dominieren kann. Vergleiche deshalb Regionen mit gleichen, expliziten Gewichtungen und Nennern.
+
+TEIL 1 — ORGANISMENSTREUUNG PRO POSITION UND ZEIT
+-------------------------------------------------
+Für t in {0,1,2,6,16,32,48} und jede seedrelative Zelle r:
+    m(r,t) = mean_n h_n(r,t)
+    V(r,t) = mean_n ||h_n(r,t)-m(r,t)||_2^2
+    RMS(r,t) = sqrt(V(r,t)).
+
+Ergänze die mittlere euklidische Distanz zwischen zwei verschiedenen Organismen an derselben Position, vorzugsweise über sämtliche 32 choose 2 = 496 ungeordnete Paare. Klar unterscheiden zwischen Mittelwert der Distanz und sqrt(mittlerer quadrierter Distanz).
+
+Erstelle räumliche Karten der RMS-Streuung zu den ausgewählten Zeiten und Zeitkurven für F, Seed und Hintergrund (wenn möglich für alle t=0..48). Einheitliche Farbskalen über Zeiten, oder zusätzlich ausdrücklich bezeichnete relative Skalen. Karten mit F-Kontur; keine Glättung, welche echte lokale Unterschiede verdeckt.
+
+Erstelle außerdem eine anschauliche Ähnlichkeitszahl, z.B. RMS zwischen Runs dividiert durch die RMS-Differenz räumlich unterschiedlicher mittlerer Zellzustände im F (mit stabil definierter Normierung). Absolute Werte immer mitberichten: kleine prozentuale Varianzanteile aus Task25 allein beweisen keine vernachlässigbaren h-Unterschiede.
+
+WICHTIG: Der Task25-Wert „Organismusanteil“ wurde über Räume und t=0..48 gepoolt. Hier soll die tatsächliche zwischen-Organismen-Streuung bei einzelnen festen Zellpositionen und Zeiten gemessen werden; beides nicht verwechseln.
+
+TEIL 2 — WELCHE 16D-RICHTUNGEN TRAGEN INDIVIDUELLE UNTERSCHIEDE?
+----------------------------------------------------------------
+Betrachte bei t=48 die Residuen
+    e_n(r) = h_n(r,48) - m(r,48).
+
+Berechne eine PCA der über Organismen zentrierten Residuen, mit Organismen- und Zellpositionen als Beobachtungen (Regionen separat: F und lokaler Hintergrund). Mittelwerte pro POSITION entfernen, damit die PCA wirklich Individualität statt mittlerer F-Geometrie beschreibt. Gleiche Zellgewichtung; Kovarianz, Eigenwerte, erklärte Residualvarianz und Participation Ratio angeben. Falls residuale Eigenwerte sehr klein sind, die absoluten Varianzskalen und numerische Genauigkeit prüfen.
+
+Projektionen der Restabweichungen auf die ersten 1–3 Residual-PCs als Karten für einzelne vorab deterministisch ausgewählte Organismen (beispielsweise IDs 0,1,2,3) sowie organismenübergreifende SD-Karten zeigen. Zusätzlich vergleichen, wie viel der Residualvarianz in der Readout-Richtung
+    e_parallel = w/||w||
+und in ihrem 15D orthogonalen Komplement liegt.
+
+Achtung: Gleiche binäre Masken bedeuten nicht gleiche Logits. Berichte daher neben h-Residualnormen auch die Streuung der Original-Logits bzw. Readout-Projektionen bei t=48. Eine niedrige Readout-Varianz ist relativ zur versteckten Varianz zu quantifizieren, nicht nur als „neutral“ zu bezeichnen.
+
+Die Residual-PCA des F und des Hintergrunds sind explorativ, NICHT automatisch eigenständige dynamische Moden. Zum Vergleich außerdem die Projektion der Residuen auf die unveränderte globale PCA-Basis aus Task25 zeigen. Keine erneute PCA über volle Zustände als Ersatz für die positionszentrierte Residual-PCA.
+
+TEIL 3 — GIBT ES WIRKLICH EIN GEDÄCHTNIS DES ANFANGSRAUSCHENS?
+------------------------------------------------------------
+Diesen Teil besonders sorgfältig durchführen: Statisch unterschiedliche Endzustände sind noch kein Beleg dafür, dass individuelle Startinformationen erhalten bleiben.
+
+A. Gleiche-Position-Persistenz:
+  - Für jede feste Position r die Organismenresiduen zu t=0 und t=48 (jeweils positionsweise über Organismen zentriert) vergleichen.
+  - Als einfache signierte Ähnlichkeit etwa normierte Skalarprodukte / Pearson-Korrelation im 16D-Raum betrachten, sinnvoll zu einer organismenweise gemittelten Statistik aggregieren.
+  - Nicht von automatisch hohen Ähnlichkeiten aufgrund von Seedmarker, gemeinsamer räumlicher Struktur oder gemeinsamer deterministischer Mittelwertdynamik täuschen lassen. Per-Position-Zentrierung vor Vergleich obligatorisch.
+  - Zusätzliche Zeitpunkte t={1,2,6,16,32,48}, damit Zerfall oder Wiederanstieg sichtbar wird.
+
+B. Geometrie der individuellen Differenzfelder:
+  - Für jedes Organismenpaar n,m bei gleicher Position r: Δh_nm(r,t)=h_n-h_m.
+  - Prüfe, ob die Richtung der 16D-Differenz bei t=48 noch systematisch mit der ursprünglichen Differenz bei t=0 zusammenhängt. Berichte signierte Projektionen oder normalisierte Korrelationswerte, nicht nur Normen.
+  - Paarwerte sind NICHT 496 unabhängige biologische Replikate; Unsicherheiten auf Organismenebene berechnen, nicht durch Pseudoreplikation.
+
+C. Nullkontrolle durch Organismus-Permutation:
+  - Vergleiche die echte Zuordnung [Anfang n ↔ Ende n] mit mindestens 200 deterministisch reproduzierbaren zufälligen Permutationen der Endorganismus-IDs, OHNE neue Simulation.
+  - Permutiere ganze Organismenfelder als Block; niemals einzelne Zellen unabhängig permutieren.
+  - Vorab eine primäre, transparente und robuste Gedächtnisstatistik festlegen, z.B. über Organismen gemittelte, positionszentrierte Skalarprodukt-Kovarianz, geeignet normalisiert. Prüfe vorab die Eignung bei schwachen Signalen und nullnaher Varianz. Zeige den echten Wert, Nullverteilung, Perzentil/p-Wert mit endlicher Permutationsauflösung und Effektgröße.
+  - Separat F / Seed / lokaler Hintergrund prüfen; vermeide post-hoc die größte Signifikanz herauszugreifen. F als primärer Endpunkt, die anderen explorativ.
+  - Falls die Zuordnung nicht besser als Zufall ist, ehrlich „kein Nachweis eines Anfangsgedächtnisses mit diesem Test“ formulieren; nicht behaupten, das System habe alle Informationen ausgelöscht.
+
+D. Optional, nur falls sehr günstig: Reproduzierbarkeit der Individualitätsstatistik bei t=32 vs. t=48 und ein einfaches Bootstrap-Konfidenzintervall durch Resampling von Organismen (nicht Zellen); ausschließlich aus gespeicherten Daten.
+
+Methodische Grenze: Eine lineare (oder kosmetisch normalisierte) Korrelation kann nicht ausschließen, dass Anfangsinformation nichtlinear, über Nachbarzellen verteilt oder nur in sehr schwachen Unterräumen kodiert ist. Wir suchen zunächst einen konservativen positiven oder negativen Befund, KEINEN globalen Informationsverlustbeweis. Keine trainierten komplexen Decoder oder umfangreiche Hyperparametersuche.
+
+TEIL 4 — PHÄNOTYPISCH IDENTISCH, INTERN VERSCHIEDEN
+---------------------------------------------------
+Wähle vorab ein kleines, transparentes Beispielpaar von Organismen (z.B. IDs 0 und 1), NICHT nach besonders großem Effekt ausgesucht. Stelle dar:
+ - bei t=48 identisches sichtbares F,
+ - beide Original-Logitkarten (oder Differenz),
+ - ||h_0(r,48)-h_1(r,48)||_2 als räumliche Karte,
+ - gegebenenfalls Residual-PC1-Karte beider Organismen.
+
+Vergleiche dieselben zwei Organismen zu t=0,2,6,16,32,48, sodass man sieht, wo Unterschiede abgebaut werden und wo sie erhalten bleiben. Eine geringe Differenz kann auch durch Sättigung/kontraktive Dynamik entstehen; nicht ohne Nachweis von „Gedächtnis“ sprechen.
+
+Optional: Falls in Task25 alle32 Organismen zu t=48 nur exakt gleiche binäre Masken, aber merklich unterschiedliche Logits haben, das ausdrücklich hervorheben: Der Phänotyp ist ein sehr grober, stark viele-zu-eins komprimierender Readout.
+
+BERICHT UND ABBILDUNGEN
+-----------------------
+Schreibe in 28_Hidden_Individuality:
+  - ERGEBNISSE.md: wichtigste Zahlen mit klarer wissenschaftlicher Interpretation;
+  - README.md: Herkunft, Achsen/Geometrie, Zeitfenster, Tests, Grenzen, Reproduktion;
+  - results.json / summary.tsv / region_time.tsv / memory_tests.tsv (oder äquivalente gut dokumentierte Dateien);
+  - Residual-PCA-Basen, Einzelorganismenwerte und die für den Bericht benötigten Roh-Aggregate in NPZ/TSV;
+  - Audit/Hash-Prüfung und eine Verifikationsroutine, die nur gespeicherte Quellen nutzt;
+  - bis zu 4 Hauptabbildungen:
+      1) zeitlicher Rückgang oder Persistenz der Organismenstreuung (Karten/Zeilen);
+      2) residuale 16D-Unterräume bei fertigem F und Projektion zur Readout-Richtung;
+      3) Anfang-Ende-Gedächtnistest inklusive Permutationsnullmodell;
+      4) zwei äußerlich identische F-Runs mit unterschiedlichen verborgenen Zustandsfeldern.
+
+Berichte für Varianzmaße absolute Werte, nicht nur Prozente. Bei ausgewählten Karten kennzeichne klar, ob F, lokaler Hintergrund oder ganzes Gitter gemeint ist. Numerische Null bzw. nicht-null sind nicht automatisch biologisch/funktionell bedeutsam. Keine Auswahl von Beispielen anhand der Resultate.
+
+SCHLUSSFRAGEN IM BERICHT
+-----------------------
+Bitte getrennt beantworten:
+1. Wie ähnlich sind die vollständigen 16D-Zustände am selben relativen F-Pixel bei t=48 über verschiedene Starts?
+2. Wie und wo sinkt die zwischen-Organismen-Streuung von t=0 bis 48?
+3. In welchen h-Richtungen liegen verbleibende Individualitätsunterschiede, und wie stark sind sie im aktuellen Readout sichtbar?
+4. Ist die Anfang-Ende-Zuordnung nach einem korrekten Permutationsvergleich noch erkennbar?
+5. Welche Hypothesen bleiben offen, insbesondere funktionelle Relevanz und Langzeitpersistenz nach t=48?
+
+STOPP nach der Auswertung. KEINE neuen Rollouts, KEINE zweite Störung, KEIN eigenmächtiger Task29. Ergebnisse bitte zur Besprechung bereitstellen.

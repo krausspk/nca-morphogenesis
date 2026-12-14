@@ -1,0 +1,26 @@
+[
+  {
+    "pulse": 90,
+    "relative_site": 505,
+    "source": 1,
+    "first_error": 45,
+    "first_recovery": -1,
+    "discrete_sweep_match": true
+  },
+  {
+    "pulse": 180,
+    "relative_site": 507,
+    "source": 0,
+    "first_error": 8,
+    "first_recovery": 20,
+    "discrete_sweep_match": true
+  },
+  {
+    "pulse": 180,
+    "relative_site": 67,
+    "source": 0,
+    "first_error": 14,
+    "first_recovery": -1,
+    "discrete_sweep_match": true
+  }
+]

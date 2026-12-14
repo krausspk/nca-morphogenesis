@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_hashes": {
+    "raw_full.npz": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+    "README.md": "ed80b12eba8a0b38b3950fe1bacf48949aa3638eb78e47be631f198d93ab9764",
+    "audit.json": "5da6c0d30ed3e8481dab9ae80365c4915507c1de8ada36b57d59061eef224990",
+    "organisms.json": "f223584a53c24101668a408e2efe2c905658c8a8415f41716ed780b31bc28c4d",
+    "pca_basis.npz": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+    "simulation.json": "b81fa40ce8be7e2f7cbd15d0c89285a26810a85730b242dc66c4920f5b05da10"
+  },
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "source_shape": [
+    32,
+    49,
+    24,
+    24,
+    16
+  ],
+  "already_canonical_no_extra_translation": true,
+  "seed_not_F": true,
+  "F_cells": 20,
+  "exact48_count": 32,
+  "exceptions": [],
+  "unique_initial_states": 32,
+  "seed_marked_channel_mean": 1.9941357923671603,
+  "demarked_noise_sd": 0.05003843738507853,
+  "max_linear_readout_error": 3.928440982292614e-06,
+  "source_theta_frozen": true,
+  "source_weights_unchanged": true,
+  "plan_sha256": "abd0dc4670e50cf62c6ecad445e6e6c3ec11ec3b968836fbd6b39320af465157",
+  "no_rollout": true
+}

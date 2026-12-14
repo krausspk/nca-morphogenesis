@@ -1,0 +1,8 @@
+{
+  "stop": true,
+  "criterion": "continuous_to128 >=60/64 with first formation <=48",
+  "observed": 64,
+  "training_started": false,
+  "long_tests_started": false,
+  "next": "Finish short report. No training, no4096, no further analysis."
+}

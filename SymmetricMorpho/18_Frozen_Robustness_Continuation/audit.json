@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "source_sha256": "40a9062d3285f9185dd3f5dd14fb090dd493eba7a13d90efb67a94ff40564554",
+  "variant": "B",
+  "noisy_angles_bitwise_frozen128": true,
+  "target_corner_rotations": true,
+  "C4_step": true,
+  "zero_noise_archived_rollout_bitwise": true,
+  "late_gradient": {
+    "time": 128,
+    "requires_grad": true,
+    "initial_h_connected": true,
+    "initial_h_gradient_norm": 1.1653334695438389e-05,
+    "h_update_gradient_norm": 0.005311982240527868,
+    "angle_output_row_gradient_zero": true
+  },
+  "capture_weights_optimizer_reset": true,
+  "dry_updates": 3,
+  "dry_updates_discarded": true,
+  "dry_seconds": 0.23144341900479048,
+  "seconds_per_update": 0.07714780633493017,
+  "peak_allocated_mib": 397.50341796875,
+  "batch": 8,
+  "early_times": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late_times": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "full_BPTT": true,
+  "proceed": true,
+  "elapsed_seconds": 2.406448413967155
+}

@@ -1,0 +1,20 @@
+{
+  "files": {
+    "best.json": "ac4c1e1a837656a4254d4f27c96eff81eb2b0b256dee8c562daa7833d4964a5c",
+    "test_128.json": "847da8b34ed6333d486138325705141b2bc41ecbeea53b9f6185b273378f455b",
+    "traces_0_48.npz": "87e69c2e261f33fa896f581d9d3a70be551b48404680e07afce7978629729334",
+    "config.json": "277678c4e0d50e7094d46206794c88efc4a605e6c9c4b72894d1130d016d99e7",
+    "traces_256_512.npz": "1a7e48f3f25d2e4ea48c84032f74d2b40e54dc418b48b957ccb6b323863a4986",
+    "example_0_48.npz": "87c88bad5c4e093cc0692f043f8cf60da4883a3dca52c667c7ddd14974bb42f2",
+    "history.json": "30ae62cbd7164cf913394f0c1cda58280aa8b7814560591d3b5c64c85bda8e0b",
+    "example_256_512.npz": "4d86a14ceffd039de1eed51b4a7d90c64c52d4d2e496fb838da4a053404199ff",
+    "dynamics_256_512.json": "09b672d097e9e175a45feb4aa7c0c299d0a9447db0ceecb27e05555aae098992",
+    "dynamics_0_48.json": "993eb1bba079a173d133a6a1f93110d2874b97585c8db1cca23a2b49228e1b23",
+    "best.pt": "b3a513382a36000a6e2916858cb628e8926c5305500df3acde88d0a3c8522eac",
+    "initial.json": "f6b1cec52b2b848702026e22998470776ce049086cc166ba8f3d5d43a887829d",
+    "dynamics_256_512.npz": "6192bf3b6663a50b8305511ec7af17af3cc0d39eb72fbf3d760dbecd51756c90",
+    "test_128.npz": "6f4ab53cfd00bee99d40757ee87bef6fdbd97f3e2fdde861a2027b1950b49ef8",
+    "dynamics_0_48.npz": "dd45d29271735f71a4a550dd482d7969928326a29bd13b0c6af52886c3a53391"
+  },
+  "reason": "Preserve phase 1/2 before the only optional extension."
+}

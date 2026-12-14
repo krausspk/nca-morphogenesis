@@ -1,0 +1,88 @@
+{
+  "samples": 256,
+  "seed": 22741,
+  "mode": "individual",
+  "global_turns": 0,
+  "stochastic": false,
+  "seeded": true,
+  "steps": 256,
+  "ever_exact": 0,
+  "median_first_exact": null,
+  "mean_soft_iou_32_48": 0.2493029236793518,
+  "exact_rotations_48": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "unique_seed_positions": 209,
+  "exact_seed_positions_48": 0,
+  "times": {
+    "32": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 26.0,
+      "soft_iou": 0.2518450915813446
+    },
+    "48": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 25.0,
+      "soft_iou": 0.24319714307785034
+    },
+    "64": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 25.0,
+      "soft_iou": 0.2322978675365448
+    },
+    "96": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 27.0,
+      "soft_iou": 0.21578583121299744
+    },
+    "128": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 31.0,
+      "soft_iou": 0.19804708659648895
+    },
+    "256": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 64.0,
+      "soft_iou": 0.10250164568424225
+    }
+  },
+  "angle_statistics": {
+    "0": {
+      "coherence": 0.00090081209782511,
+      "resultant": 0.03631747514009476
+    },
+    "16": {
+      "coherence": 0.011753973551094532,
+      "resultant": 0.03581655025482178
+    },
+    "32": {
+      "coherence": 0.03880870342254639,
+      "resultant": 0.03648167848587036
+    },
+    "48": {
+      "coherence": 0.03477329760789871,
+      "resultant": 0.03600750491023064
+    },
+    "96": {
+      "coherence": 0.05003626272082329,
+      "resultant": 0.036124374717473984
+    },
+    "128": {
+      "coherence": 0.06087283045053482,
+      "resultant": 0.036517951637506485
+    },
+    "256": {
+      "coherence": 0.08856166899204254,
+      "resultant": 0.03641131520271301
+    }
+  }
+}

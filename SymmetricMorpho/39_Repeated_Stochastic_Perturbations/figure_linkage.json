@@ -1,0 +1,106 @@
+{
+  "examples": [
+    {
+      "id": "r0625",
+      "role": "robust",
+      "projection_sha256": "eb75ca0992840f2efa65eb38761c86b7103177e541d71fd2c2be07713f2fd926",
+      "fields_sha256": "eaf893b617c284d2872d09da7541235145ebb4f43357c37f2a7eeb662a99a9f8",
+      "snapshots": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "pulse_plus"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          32,
+          "ordinary"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ]
+    },
+    {
+      "id": "r0368",
+      "role": "regenerative",
+      "projection_sha256": "ab7eadcb2c09ac90b49c1ceed6d0b9f331380fa84f15602c9115e9f6c25c8234",
+      "fields_sha256": "30affe2d6322ce1ecd52f133b71625947ae037bb434b1df7b3c07f50ad0f4ca1",
+      "snapshots": [
+        [
+          1952,
+          "ordinary"
+        ],
+        [
+          1952,
+          "pulse_plus"
+        ],
+        [
+          1953,
+          "ordinary"
+        ],
+        [
+          1959,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ]
+    },
+    {
+      "id": "r0563",
+      "role": "nonreturn",
+      "projection_sha256": "5c326685770a7d91210eb24794b0928cc27cae5edaee9c09edd66086bf428e62",
+      "fields_sha256": "a59277751703370c631e05d83f4986deda4bf42aa80e94e650cacdc141cf6329",
+      "snapshots": [
+        [
+          2766,
+          "ordinary"
+        ],
+        [
+          2766,
+          "pulse_plus"
+        ],
+        [
+          2767,
+          "ordinary"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          14096,
+          "ordinary"
+        ]
+      ]
+    }
+  ],
+  "conditions_sha256": "4cb1e7cf0c9d32ee0a380b316b5646ecf27476b4ffaf507921f7040cf07a01e3",
+  "pca_sha256": "ddcab6517563e4909fd217b9898f29e8646320dd29d6d9bf8626b11aa9aa8e05",
+  "code_sha256": "85dad87d4d7c9330821ad99e0fb2e3351a06ec65b0edd89b674b3bb6d1507e6b",
+  "global_explained": [
+    0.8983820129575105,
+    0.03259911482524689
+  ],
+  "local_explained": [
+    0.0906901926646982,
+    0.08950549168948375
+  ],
+  "snapshot_coordinates": "fixed periodic display cut at original row12,column12 in every image; tick labels retain absolute indices; no data-dependent alignment, original fields and metrics unchanged",
+  "global_PCA_zoom": "main axes show measured trajectory extents; insets include truthful W/F0 coordinates; one basis throughout",
+  "floor_RMS": 1e-13
+}

@@ -1,0 +1,8 @@
+0, NVIDIA GeForce GTX TITAN X, 858 MiB, 12288 MiB, 0 %
+1, NVIDIA GeForce GTX TITAN X, 20 MiB, 12288 MiB, 0 %
+               gesamt       benutzt     frei      gemns.  Puffer/Cache verfügbar
+Speicher:       31Gi       7,9Gi       7,8Gi        77Mi        15Gi        23Gi
+Auslager:      8,0Gi       7,1Gi       896Mi
+Dateisystem    Größe Benutzt Verf. Verw% Eingehängt auf
+/dev/sdc1       1,5T    1,4G  1,5T    1% /data/claus/private
+284M	/data/claus/private/SymmetricMorpho/40_Dynamical_and_Functional_Relevance_of_Localized_Eigenmodes

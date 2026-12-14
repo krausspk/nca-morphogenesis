@@ -1,0 +1,15 @@
+{
+  "completed": 680,
+  "total": 680,
+  "outcomes": {
+    "F0": 578,
+    "other_stationary_candidate": 102
+  },
+  "elapsed_seconds": 3047.15331363678,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566894546944,
+    "output_bytes": 238422750,
+    "inodes_free": 98303386
+  }
+}

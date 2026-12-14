@@ -1,0 +1,18 @@
+[
+  {
+    "left": "c039",
+    "right": "c040",
+    "outcomes": [
+      "W",
+      "other_stationary_candidate"
+    ]
+  },
+  {
+    "left": "c064",
+    "right": "c065",
+    "outcomes": [
+      "other_stationary_candidate",
+      "F0"
+    ]
+  }
+]

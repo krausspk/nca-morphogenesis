@@ -1,0 +1,7 @@
+{
+  "weight_seed": 206700,
+  "weights_sha256": "35586833237b5e58fe42557ef92fe71761edf271bdea49c9f602283e0fef4785",
+  "file_sha256": "8259fd177712f0c4a28250eeb9c60b6561818f21d906e9824d78576384a31fae",
+  "older_training_weights_loaded": false,
+  "all_layers_fresh": true
+}

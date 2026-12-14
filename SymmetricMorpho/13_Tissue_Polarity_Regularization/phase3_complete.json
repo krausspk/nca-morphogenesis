@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "K",
+    "M",
+    "A",
+    "MA"
+  ],
+  "total_updates": 3200,
+  "updates_per_arm": 800
+}

@@ -1,0 +1,21 @@
+{
+  "output": "runs\\formation_cpu",
+  "device": "cpu",
+  "capture": false,
+  "control_updates": 6000,
+  "validate_every": 200,
+  "validation": 64,
+  "batch": 8,
+  "torch": "2.8.0+cpu",
+  "train_seed": 85720,
+  "validation_seed": 85730,
+  "learning_rate": 0.001,
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "ink_weight": 4.0
+}

@@ -1,0 +1,9 @@
+{
+  "continue": true,
+  "end": 800,
+  "additional_updates_per_arm": 400,
+  "additional_total_updates": 1600,
+  "phase2_stability": {"K":63,"M":64,"A":64,"MA":64},
+  "paired_late_far_angle_rms": {"K":0.194182,"M":0.073150,"A":0.193086,"MA":0.167475},
+  "reason": "M retains all 64 prescribed F formations through 128 and reduces the late far-angle RMS by about 62%. Its background still makes several full turns in the 256-step diagnostic window. The motion loss continues to decrease from 0.802 at update 100 to 0.752 at 400. One equal-budget extension of all four arms is scientifically useful to determine whether damping can become near-arrest without losing function. The extra budget is approximately another minute of GPU updates at the measured speed. Freeze all 400-update results before proceeding; keep the same optimizer moments, data streams, doses, learning rate and early-validation selection rule. Do not exceed 800 updates."
+}

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "supplement_pages": 33,
+  "figure_number": "S23",
+  "full_cohort_checked": true,
+  "local_raw_hashes_verified": 18,
+  "existing_supplement_bytes_and_captions_preserved": true,
+  "main_unchanged": true,
+  "main_hashes": {
+    "main.tex": "6a5b291edd778306c3e3c51f566d4d66491670e096b7c82f0fe09bb823dca20e",
+    "main.pdf": "41f062e167a7fd4bc01d208baa55329d6e8a862c658148917417e2364ab183ab"
+  },
+  "no_new_horizontal_overflow_or_float_warning": true,
+  "figure_width_mm": 180,
+  "PNG_dpi": 360,
+  "norm_maps_dpi": 720,
+  "visually_checked_pages": [
+    6,
+    7,
+    33
+  ],
+  "output_sha256": {
+    "suplemental.tex": "d467d39e6997ecb3e890309f7ba2186db8dc84eaaaf712214e4c8f8935d181b4",
+    "suplemental.pdf": "74ca0f5f4d85df2b70dc0c96428792ef47ff8b270c14130734f22b29e1a53731",
+    "Fig_S23.pdf": "5274daef0ab8156a300714f04ffd1ee95e1d894a4bf8c9bfc03b1ecd2bf63640"
+  },
+  "new_training_steps": 0,
+  "task_compute_complete": {
+    "completed": true,
+    "models": 18,
+    "total_runs": 288,
+    "primary_untrained": 256,
+    "trained": 16,
+    "R1_initial_extra": 16,
+    "horizon": 4096,
+    "seconds": 287.4164396249689,
+    "original_weights_unchanged": true,
+    "optimization_steps": 0,
+    "free_bytes": 1473138724864,
+    "peak_cuda_allocated_bytes": 562541568
+  }
+}

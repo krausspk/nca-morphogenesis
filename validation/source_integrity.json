@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files": 3650,
+  "bytes": 4366480062,
+  "all_original_payload_hashes_match": true,
+  "symlinks": [],
+  "python_syntax_issues": [],
+  "credential_pattern_matches": [],
+  "scope": "All original payload files hash-verified on initial copy; obsolete editorial backup directories then omitted from final distribution",
+  "omitted_editorial_backup_files": []
+}

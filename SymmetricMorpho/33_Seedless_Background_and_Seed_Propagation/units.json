@@ -1,0 +1,10 @@
+{
+  "cell_hidden_effect": "16D Euclidean L2 of paired hidden vector",
+  "whole_hidden_effect": "L2 over576x16 components; RMS=wholeL2/96",
+  "spatial_variance": "mean squared deviation from per-channel spatialmean, over576x16",
+  "one_update": "at t>=1 means h(t)-h(t-1); t0 is undefined placeholder0",
+  "logit": "w dot h+b; delta_logit=w dot delta_h in float64",
+  "arrival": "integer update index, -1 not reached by10000",
+  "orthogonal_fraction": "orthogonal squaredL2 /total squaredL2",
+  "correlations": "dimensionless, undefined ifspatialvariance<1e-12; not a correlationlength"
+}

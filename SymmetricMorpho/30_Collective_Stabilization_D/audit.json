@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "source_all8_full_masks_exact": true,
+  "D_index": [
+    23,
+    20
+  ],
+  "canonical_no_extra_shift": true,
+  "actual_impulses_byte_identical": true,
+  "full_outside_D_initial_byte_identical": true,
+  "original_t48_not_reclamped": true,
+  "replay_control_all65_max_abs": 0.0,
+  "replay_full_first_step_all13_max_abs": 0.0,
+  "frozen_full_first_step_all13_max_abs": 0.0,
+  "initial_logit_vs_Task29_max_abs": 0.0,
+  "immediate_O_abs_max": 9.5367431640625e-07,
+  "immediate_P_expected_error_max": 1.1605865506969515e-06,
+  "theta_bitwise_unchanged": true,
+  "weights_bitwise_unchanged": true,
+  "no_parameter_gradients": true,
+  "no_stochastic_update_masks": true,
+  "no_new_frozen": true,
+  "no_PCA_refit": true,
+  "source_theta0_established_by_Task25_B_audit": true,
+  "source_theta_array_absent": true
+}

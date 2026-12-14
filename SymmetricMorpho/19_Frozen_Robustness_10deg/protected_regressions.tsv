@@ -1,0 +1,4 @@
+sigma	horizon	organism	phi	source_first	new_first	new_first_failure
+5	128	29	0	29	29	119
+5	256	29	0	29	29	119
+5	256	49	0	29	30	198

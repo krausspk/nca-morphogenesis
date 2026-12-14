@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "models": 18,
+  "total_trajectories": 288,
+  "independent_untrained_models": 16,
+  "unique_weight_hashes": 18,
+  "original_constructor_reproduced": true,
+  "common_fields_reproduced": true,
+  "exact_AB_pairing": true,
+  "all_initial_fields_identical_across_models": true,
+  "all_snapshots_metrics_and_masks_checked": true,
+  "all_final32_activity_steps_checked": true,
+  "all_endpoint_pair_distances_checked": true,
+  "early_causal_support_verified": true,
+  "final_step_independent_numpy_checked": true,
+  "untrained_runs": 256,
+  "trained_runs": 16,
+  "R1_initial_extra": 16,
+  "trained_original_source_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "per_model": [
+    {
+      "id": "m00",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "79be89a9dc28645ecee5acdfa79f5ec4d4846810a290db169f5245c43577cf6d"
+    },
+    {
+      "id": "m01",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "7358d452896d316c299d6613a318ecf1f2ce467c6447c8127381237df6a35fe0"
+    },
+    {
+      "id": "m02",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "5e15703e09f1f20c5994868c6fc9d4d01f5e317920da944615c16db08bf6b28b"
+    },
+    {
+      "id": "m03",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "98790d981a78cf56198a78833d9dd8970e3fce60beb033424ada127ff09198f2"
+    },
+    {
+      "id": "m04",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "9c6b80151d8a0b7e6e382d613be2a759cc6b9a4d22f96e1419bf3b84f1bfa115"
+    },
+    {
+      "id": "m05",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "f5c18ea2ba53b6f67091e69c3e17bb6fa4aee0e93ce8ce139f53bd5fdfabed28"
+    },
+    {
+      "id": "m06",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "46719e85ff71b66e3ff300ea83907b15dce9ff2fd8257b38cb0e46b0bad5e764"
+    },
+    {
+      "id": "m07",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "7dfb93afbd4fdf8e91957d2016896a2aadd5cb03a259cf201a58fec74fbd7170"
+    },
+    {
+      "id": "m08",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "aebaa2429f92811f51ae944d80ceefe83451084b6f00be70d2a39712fed3ff51"
+    },
+    {
+      "id": "m09",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "d6d34f2316317570490f39ec770f3cfaca6e0565d3fdae398d18277b981be85c"
+    },
+    {
+      "id": "m10",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "f5223442307c2c487d1534c6c54c756eb8923ab6130e631e625f645a5962fcc3"
+    },
+    {
+      "id": "m11",
+      "independent_numpy_final_step_max_error": 1.1102230246251565e-16,
+      "raw_sha256": "b72b973d7f4c981a84d209005161f3464ad8d5ffa9a27bd6f6adf8e6cc94573d"
+    },
+    {
+      "id": "m12",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "7ed8d4d975b40c9d57e4055f02c2ec3f5f462871eabdf75359bc91b069f395a3"
+    },
+    {
+      "id": "m13",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "508f69b6abd0f57afc95212753059a1b066527706e00182356e4e73f4385808b"
+    },
+    {
+      "id": "m14",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "a6ae5c5f4521dd33bb2039592633fc64aac8666bae51152f364501f9b7fafc24"
+    },
+    {
+      "id": "m15",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "de27fb157be055fbf1218fc10c4eb66588eaa60c5f99c974bde3562a87a21ead"
+    },
+    {
+      "id": "m16",
+      "independent_numpy_final_step_max_error": 8.881784197001252e-16,
+      "raw_sha256": "84129fb9dc3f94e798411d6ed333ec7606090597381fa073ea0f971848f2e212"
+    },
+    {
+      "id": "m17",
+      "independent_numpy_final_step_max_error": 2.220446049250313e-16,
+      "raw_sha256": "3d9c0a6ac35012f3ea0f5bf88dae6f042e18595c2436171668f5fc36c5952e96"
+    }
+  ]
+}

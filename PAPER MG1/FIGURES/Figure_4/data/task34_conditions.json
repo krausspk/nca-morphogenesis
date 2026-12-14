@@ -1,0 +1,6 @@
+{
+  "root_controls_completed": true,
+  "dose_triggered": true,
+  "standard_dose2_reused": "age10000_add_f32 IDs0..7",
+  "noise_triggered": true
+}

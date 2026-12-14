@@ -1,0 +1,130 @@
+TASK 22 — Reverse Engineering: Sind seedrelative Positionen aus h∈R^16 dekodierbar?
+====================================================================================
+
+ZIEL
+----
+KURZER, rein diagnostischer Pilot ohne jegliches NCA-Training. Teste am bereits
+trainierten robusten F-NCA (Task20, R1), ob die 16-dimensionalen Zellzustände h
+Information über die POSITION DER ZELLE RELATIV ZUM SEED enthalten. Vergleiche
+(1) eine lineare Ridge-Probe und (2) eine kleine nichtlineare MLP-Probe. Die
+frühere Erfahrung, dass nur nichtlineare Probes gute Positionen liefern,
+explizit als Hypothese festhalten, nicht als vorausgesetztes Ergebnis.
+
+Neuer Ordner:
+  /home/claus/projects/SymmetricMorpho/22_Relative_Position_Probes
+Task1–21 und ihre Checkpoints strikt unverändert lassen. Keine neuen NCA-
+Gewichte, keine Fine-Tuning-Läufe, keine Interventionen, keine langen Rollouts.
+
+QUELLE / AUDIT
+--------------
+- Verwende ausschließlich das originale F-Modell aus
+  20_Frozen_Robustness_From_Scratch/runs/R1/best.pt
+  (in Task20 nach 2500 Updates gewählt; Hash aus Task20/selection.json
+  bzw. dem dortigen Manifest prüfen). NICHT R2 und NICHT Task21-J.
+- SteerableNCA('B'), 24×24-Torus, 16 h-Kanäle, komplett statisches θ.
+- Nutze für h-Initialisierung, Seedlage, gemeinsame Pose φ, Störungsfeld,
+  Modellschritt und Rotationen die geprüften Task20-Protokolle und -Module.
+- θ_i=(φ+σ z_i) mod 2π, z_i iid N(0,1), einschließlich Seed; θ bleibt für
+  alle Zeiten bitgenau unverändert. Unabhängige Starts je Organismus.
+- Vor Berechnung prüfe: Model-Hash/Variant B, Zielmaske F, geometrische
+  Rotation/Seed-Umrechnung und h-Form [B,24,24,16].
+
+DATENSATZ — BEWUSST KLEIN
+-------------------------
+- Nur σθ=0° und 10° (σ als Standardabweichung); jeweils 48 Organismen:
+  24 Training / 8 Validierung / 16 Test, je Split gleichmäßig über
+  φ∈{0°,90°,180°,270°}. Neue feste Zufallsseeds, getrennt von Tasks20/21.
+- Simuliere ohne Gradienten bis maximal t=128; speichere h nur zu
+  t={16,32,48,128}. h stammt ausschließlich aus diesen Vorwärtsläufen.
+- Zentriere die Positionen relativ zum tatsächlichen Seed und drehe sie
+  unter der EXISTIERENDEN C4-/Torus-Konvention in den lokalen φ-Rahmen.
+  Einzige Zielvariablen: zwei signed, minimal-image/toroidal relative
+  Koordinaten (u,v), in Gitterzellen; vorzeichengetreu an den vier Posen
+  gegen das geprüfte protocol.py verifizieren. Der Seed ist (0,0).
+- Hauptanalyse: nur lokaler Ausschnitt u,v∈[-6,+6] (13×13=169 Zellen
+  pro Organismus und Zeitpunkt). Das deckt F und Umgebung ab und vermeidet,
+  dass der fast uniforme ferne Hintergrund die Analyse dominiert. Die
+  Koordinaten umfassen auch Zellen außerhalb der F-Maske. Kein Label aus
+  der vorhergesagten F-Form oder tatsächlichen Zellaktivität ableiten.
+- Optional als sehr billige Zusatzdiagnose: ganze 24×24-Torusfläche
+  separat auswerten, aber NICHT mit dem lokalen Ergebnis vermischen und
+  den zirkulären Koordinaten-Wrap ausdrücklich beachten.
+- Train/Validation/Test strikt nach ORGANISMUS aufteilen: Niemals Zellen,
+  Zeitschritte oder verschiedene σ-Varianten eines Organismus über Splits
+  verstreuen. Keine Nutzung des Testsets zur Hyperparameterwahl.
+
+PROBES
+------
+- Inputs ausschließlich die 16 h-Kanäle EINER ZELLE, keine θ-Werte,
+  Koordinaten, Nachbarzustände, Seedmasken, globale Pose, Zeitindizes,
+  logits, target masks oder vorhergesagten Pixel; keinerlei Information
+  aus anderen Zellen als Input. h-Standardisierung nur aus Trainingsdaten.
+- Ausgang: (u,v) als kontinuierliche, in Gitterzellen gemessene Zahlen.
+  Im lokalen Fenster [-6,6] besteht kein Mehrdeutigkeitsproblem durch
+  die Torusnaht. Modellbedingungen/Zeiten getrennt evaluieren.
+- Lineare Baseline: Ridge mit Interzept; α aus kleiner vordefinierter
+  Liste {0.01,1,100} ausschließlich auf Validation wählen. Ridge nicht
+  auf dem Test nachjustieren.
+- Nichtlineare Probe: kleines MLP 16→32→32→2, ReLU, MSE, Adam,
+  höchstens 100 Epochen mit Early Stopping (Patience 10) auf Validation.
+  Festen Probe-Seed und festes Trainingsbudget dokumentieren; keine
+  Architektur-, Aktivierungs- oder LR-Suche. Alle Probe-Modelle werden
+  eigenständig trainiert; NCA ist strikt eingefroren.
+- Um Rechenaufwand zu begrenzen: je σ EIN linearer und EIN MLP-Decoder,
+  trainiert auf den zusammengefassten lokalen h-Beobachtungen bei
+  t=32,48,128; anschließend bei allen vier Zeiten, einschließlich
+  t=16 (vorangehend / Generalisierung in der Zeit), getrennt testen.
+  Optional maximal EIN zusätzlicher Decoder bei t=16, falls für die
+  Frage nach früher Kartenentstehung nötig; sonst weglassen.
+- Vergleichsfalle: Eine allgemeine F-Form/Foreground-Klassifikation kann
+  mit Positionsdekodierung verwechselt werden. Deshalb zusätzlich einen
+  einfachen NEGATIVKONTROLLTEST durchführen: Trainingslabels u,v zwischen
+  Organismen bzw. Zellen zufällig permutieren und mit demselben linearen
+  Protokoll prüfen, dass die Testleistung auf das triviale Niveau fällt.
+
+KENNZAHLEN UND DARSTELLUNG
+--------------------------
+- Pro σ, Zeitpunkt und Probe auf den unabhängigen TESTORGANISMEN:
+  MAE_u, MAE_v, euklidischer mittlerer Positionsfehler in Zellabständen,
+  R² für u und v; zusätzlich immer die konstante Trainingsmittelwert-
+  Vorhersage als Nullbaseline. Aggregate zuerst pro Organismus, danach
+  über Organismen (keine Pseudoreplikation aus Tausenden Zellen).
+- Für Orientierungskontrolle die Ergebnisse auch grob je φ angeben,
+  sofern die kleinen Gruppen sinnvoll interpretierbar sind.
+- Eine übersichtliche Figur mit True-vs-Predicted-Positionen bzw.
+  Positionskarten im 13×13-Fenster, für σ=0°,10°, bei t=32 und128,
+  jeweils linear vs. MLP. Darstellung auf wenigen VORAB gewählten
+  Testorganismen; keine besonders guten Fälle nachträglich auswählen.
+- Zusätzlich: abweichende Testfehler für Zellen innerhalb des F und
+  außerhalb des F im selben lokalen Fenster berichten (nicht für das
+  Probe-Training selektieren). WICHTIG: Ob eine Ortsinformation nichtlinear
+  AUSLESBAR ist, zeigt noch nicht, dass sie das NCA kausal BENUTZT.
+- Notiere den Anteil Testorganismen mit exakt gebildetem F bei t=48
+  und bei t=128 separat, damit schlechte Positionsprobes nicht irrtümlich
+  mit gescheiterter Formbildung gleichgesetzt werden.
+
+AUFWAND / STOPP
+---------------
+- Genau EIN bereits trainiertes NCA, maximal 96 Vorwärts-Rollouts bis128.
+- Höchstens zwei Ridge-Probes, zwei kleine MLP-Probes und ein linearer
+  Shuffle-Kontrollversuch je σ. Kein großes Raster, kein Hyperparameter-
+  Scan, keine 256/512/4096-Schritt-Simulation, keine PCA/Intervention.
+- MLP mit vorab begrenzten Epochen, Early Stopping, einfacher Train/Val-
+  Kontrolle. Falls Kosten unerwartet hoch: zuerst σ=0° komplett ausführen,
+  dann σ=10°; Abbruch und Teilergebnisse dokumentieren, statt Budget
+  stillschweigend zu erweitern.
+
+ERGEBNISDATEIEN
+--------------
+README.md (genaues Protokoll/Seeds/Quellhash), audit.json,
+metrics.tsv (alle Kombinationen inkl. Baselines und organismusweiser
+Streuung), results.json, eine kompakte Figure, ERGEBNISSE.md.
+In ERGEBNISSE.md bitte knapp und wissenschaftlich die Fragen beantworten:
+  1. Sind (u,v) bereits LINEAR aus den lokalen 16D-Zuständen auslesbar?
+  2. Wie groß ist der Mehrwert der NICHTLINEAREN Probe?
+  3. Wann taucht die Information erstmals in den getesteten Zeitpunkten auf?
+  4. Wie ändert σ=10° die Dekodierbarkeit?
+  5. Unterscheidet sie sich innerhalb und außerhalb des F?
+  6. Was bleibt offen hinsichtlich kausaler Verwendung einer internen Karte?
+
+Nach Abschluss des kurzen Piloten STOPP. Keine automatische Folgeaufgabe.

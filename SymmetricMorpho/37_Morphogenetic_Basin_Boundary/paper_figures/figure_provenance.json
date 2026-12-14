@@ -1,0 +1,22 @@
+{
+  "figure_data_sha256": "bc0db19e46785cea529d6e867a74158b3baac2721b826929322df481292b8be7",
+  "figure_code_sha256": "721749e790d1c4fdac63e85e1fc04674a3ce63091fb3cdcaa31beb1b225fc555",
+  "width_mm": 180,
+  "dpi": 360,
+  "layouts": [
+    "A storyboard first",
+    "B quantitative first"
+  ],
+  "all_arrays": "same figure_data.npz forboth layouts",
+  "measurement_floor": 1e-13,
+  "orientation": "row,col; centered roll12,12, u right,v up",
+  "snapshot_times": [
+    0,
+    1,
+    2,
+    6,
+    179,
+    861,
+    1722
+  ]
+}

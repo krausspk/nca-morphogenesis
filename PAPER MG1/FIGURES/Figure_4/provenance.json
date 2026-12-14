@@ -1,0 +1,415 @@
+{
+  "sources": {
+    "33_Seedless_Background_and_Seed_Propagation/README.md": "eb2430bc2d91d9bfde84c9e1ef1f2cc19c2ad2923881dce992f0b168633d7954",
+    "33_Seedless_Background_and_Seed_Propagation/plan.json": "00f4f231bd16fd7c9eb0a7581fed57da895b09678f6c7faf6077728152057b04",
+    "33_Seedless_Background_and_Seed_Propagation/summary.json": "a2d97be216f5a51ec2c0633a5c2ff1f17804a677ef0ce4b142a0ffe87eaa70d8",
+    "33_Seedless_Background_and_Seed_Propagation/verification.json": "90b9f680c638f6eb5300939910501689fd8183d536358aa0fbb465096f0f9584",
+    "33_Seedless_Background_and_Seed_Propagation/background_cohort_time.tsv": "8319b85c1e7131a82953d887150534f24ffac93cfd0bab961c8b23cabcc868d8",
+    "34_Localized_Excitations_and_Background_Competence/README.md": "df4bf905d8f926a1923c86b7f8f9e6daac795d59c62e64946cd96562e99bbb66",
+    "34_Localized_Excitations_and_Background_Competence/plan.json": "7b091218aaf67580cba107115eecf2bb9b3ff4c1d643708013c0865e9136b0fb",
+    "34_Localized_Excitations_and_Background_Competence/root.json": "6f8b0f4bee87edddaae9ce67d42c6d7ccc1c397d6c3b7fde4893eb19b6f9709f",
+    "34_Localized_Excitations_and_Background_Competence/conditions.json": "83c9b73075f3bf5f0ae4c454621fcf7c6a028f5aaafcd3ab6b4c3789eba98eb8",
+    "34_Localized_Excitations_and_Background_Competence/cohort_records.json": "da2d489f2d4f50193ec69140b9760674fc60781a51e55554f74f1e88d9ca1134",
+    "34_Localized_Excitations_and_Background_Competence/per_run_outcomes.tsv": "c9a5c0fa967f4033d4e8753c19ec90d7886c8c9a78e0630e2c7267f8194476f8",
+    "34_Localized_Excitations_and_Background_Competence/verification.json": "2840b717ffd9033307a904f1f80acec3f4e96741d4cc459eda6862eb037ea02e",
+    "20_Frozen_Robustness_From_Scratch/runs/R1/best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age0_add_f32.npz": "4bb19e4573e4fb0425d7570e69fd7146a5a8364af36fa6f56754c1dc9986e2e6",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age1_add_f32.npz": "7df73af5a20d2cf160f35a2d2f2160111e80426b7b84261d9efa87ae134ff8c3",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age4_add_f32.npz": "d894daf10f1d72b3b73f01f44e294084c260b5b4995ac8064729e389725e06da",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age16_add_f32.npz": "dc9afb62a6aa5c74b13bb3286bf6d7f51dfb79f8b9de2a39bd4d56e5be27c06c",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age32_add_f32.npz": "aa93f41b591ee16bd977e0773efd668d98a007ad305f69d53467d4f5be16858d",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age64_add_f32.npz": "663c663d07e19341584085a23e99d2617881f4de655daf44b4eb16cafaf33e04",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age128_add_f32.npz": "bea65fe8dc7668ffa94d6403c9eff0b627f1db112e6901ed32b5d009625f3470",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age256_add_f32.npz": "2fbc0752a1a5f5c7771f226f0b751258a5f757ecddeec6e0b2a4f364398ea640",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age512_add_f32.npz": "c799015de08b8921ca8bc97ae35447a5a3cf8d98df63d98f3c8e8833c9d97fea",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age10000_add_f32.npz": "35c6fdb88502236023de660959b0ae0aea6c363aeecfe80761047780854b34f0",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age512_replace_f32.npz": "c211f09b31e1cb4b325c9f1194083576a5c92d0349901ba9460234966e8f5e2a",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age10000_replace_f32.npz": "2ba459d4b247b98252cafd8ddc598658671cb8ca39ec36b64794097624336474",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age512_add_f64.npz": "39d8451790ed5818f8bcc9b3840832e0444ce1d964737c21624677b248b2be48",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age512_replace_f64.npz": "0ecb169f05c16cac10e01b4d1694736395d8b5241fb270418dc08b7979a43bcf",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age10000_add_f64.npz": "1734d4684ca0683fc97a316704d829db93d2aa6f460467f2326a914a64c82479",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/age10000_replace_f64.npz": "8ac6e3d65292172a0c41e75aa5e9fbc8bb773bb553cb3d813f9bc08596286d42",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/dose0.5_age10000_f32.npz": "e09644cc42c0844ca7bc5fc04c8e015182d99dd54012e3deede8cb6266b01944",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/dose1_age10000_f32.npz": "0b63eb5c314ec7480e2c0a1a8cd0234e8097cc37754b95084599b058b84a1933",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/dose3_age10000_f32.npz": "bc38fc0661117baf7e59d4643d0dfa32f69d3dd2246b84315331deedf5359dfe",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/dose4_age10000_f32.npz": "d24d11085e4875c2b27d8e60053b73d73b64e2d87eae298a0f0146bf2406c882",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/noise0.01_age10000_f32.npz": "4c8a0a5295052e226ba35da7e1fba9d3c2bdbf6d46c9dd7549225c179d302ad3",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/noise0.05_age10000_f32.npz": "19de5e20767a1724aa83cc94897a2183f780ce3046e44c2d85f2d69ac6f812d9",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/uniform_root_add_f64.npz": "04f1f1154f2bc64c07de4033d85f7678dfbf0b6bee3c463ad4f3d8ead4996d6a",
+    "34_Localized_Excitations_and_Background_Competence/cohorts/uniform_root_replace_f64.npz": "8f37040d23cddf045d372e8f0154679068b8a3ef60c4b1026d074571dadc7e2f",
+    "33_Seedless_Background_and_Seed_Propagation/dense/organism_00.npz": "5cf76e4624aaccf69941be0fcd158fcbec7ee0b7038b01aba31896bfae939470",
+    "33_Seedless_Background_and_Seed_Propagation/summaries.npz": "c2947a56fcb58fe9d9f2fd7c903645a24447e900087db6da070fde2ac12ade2e",
+    "34_Localized_Excitations_and_Background_Competence/reference.npz": "ae32dc41195c27238a001dd24ce446f0a415c9690b6037ef2f6ccb5d541fac0c",
+    "33_Seedless_Background_and_Seed_Propagation/precision64_dense.npz": "318d707d96a51edcdd9d538c83a908e21c9364a1f20d6fd7175ed03aa2d7e85f"
+  },
+  "cohorts": {
+    "age0_add_f32": {
+      "n": 64,
+      "success_by1024": 64,
+      "Wilson95": [
+        0.9433759402071946,
+        1
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age1_add_f32": {
+      "n": 64,
+      "success_by1024": 64,
+      "Wilson95": [
+        0.9433759402071946,
+        1
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age4_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age16_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age32_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age64_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age128_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age256_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 64
+      }
+    },
+    "age512_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 56,
+        "10000": 8
+      }
+    },
+    "age10000_add_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 56,
+        "10000": 8
+      }
+    },
+    "age512_replace_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "replace",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 56,
+        "10000": 8
+      }
+    },
+    "age10000_replace_f32": {
+      "n": 64,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.05662405979280534
+      ],
+      "protocol": "replace",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 56,
+        "10000": 8
+      }
+    },
+    "age512_add_f64": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "10000": 8
+      }
+    },
+    "age512_replace_f64": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "replace",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "10000": 8
+      }
+    },
+    "age10000_add_f64": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "10000": 8
+      }
+    },
+    "age10000_replace_f64": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "replace",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "10000": 8
+      }
+    },
+    "dose0.5_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 0.5,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "dose1_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 1,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "dose3_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 3,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "dose4_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 4,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "noise0.01_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "noise0.05_age10000_f32": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": [
+        0,
+        0.32440756488388023
+      ],
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float32",
+      "cohort": "paired Task33 backgrounds",
+      "horizon_counts": {
+        "1024": 8
+      }
+    },
+    "uniform_root_add_f64": {
+      "n": 1,
+      "success_by1024": 0,
+      "Wilson95": null,
+      "protocol": "add",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "deterministic uniform controls",
+      "horizon_counts": {
+        "1024": 1
+      }
+    },
+    "uniform_root_replace_f64": {
+      "n": 8,
+      "success_by1024": 0,
+      "Wilson95": null,
+      "protocol": "replace",
+      "amplitude": 2.0,
+      "precision": "torch.float64",
+      "cohort": "deterministic uniform controls",
+      "horizon_counts": {
+        "1024": 8
+      }
+    }
+  },
+  "figure_data_sha256": "ed01560d3164176a06165d168ef5f3f37a2de083d617829ed1af9e55ac3492ef",
+  "selection": "Prespecified original ID0 for snapshots; existing first4/first8 precision-control IDs; no outcome selection",
+  "main_D": "float64: early T0 n4 t0..128 from Task33, late T10000 n8 tau0..1024 from Task34; late full tail in S10",
+  "maturation": "norm of spatial16D mean per organism, then ensemble mean; all523 archived samples: every update0..512, sparse checkpoints thereafter",
+  "new_simulations": false,
+  "packed_bitorder": "big",
+  "T_definition": "tissue age before pulse",
+  "tau_definition": "time after pulse; zero immediately after intervention",
+  "success": "first exact576-cell F by tau1024; confirmation16 consecutive exact masks retained separately",
+  "padding": "after individual horizon unobserved: errors-1, energyNaN; never treat padded masks as white"
+}

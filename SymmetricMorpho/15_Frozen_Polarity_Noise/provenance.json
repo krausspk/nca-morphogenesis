@@ -1,0 +1,97 @@
+{
+  "files": {
+    "model.py": {
+      "source": "14_Frozen_Polarity/model.py",
+      "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+    },
+    "targets.py": {
+      "source": "14_Frozen_Polarity/targets.py",
+      "sha256": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+    },
+    "source_B.pt": {
+      "source": "14_Frozen_Polarity/source_B.pt",
+      "sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf"
+    }
+  },
+  "task14_reference": {
+    "test_seed": 145740,
+    "pose_seed": 2145740,
+    "overall": {
+      "samples": 64,
+      "formed48": 64,
+      "continuous_to128": 64,
+      "exact128": 64,
+      "first_formation_median": 28.0,
+      "failed_after_formation": 0,
+      "recovered": 0,
+      "mean_errors128": 0.0,
+      "max_errors128": 0,
+      "mean_soft_iou128": 0.999842781573534,
+      "min_soft_iou128": 0.9998424053192139,
+      "wrong_pose_exact_at128": 0,
+      "wrong_pose_exact_ever": 0
+    },
+    "per_phi": {
+      "0": {
+        "samples": 16,
+        "formed48": 16,
+        "continuous_to128": 16,
+        "exact128": 16,
+        "first_formation_median": 28.0,
+        "failed_after_formation": 0,
+        "recovered": 0,
+        "mean_errors128": 0.0,
+        "max_errors128": 0,
+        "mean_soft_iou128": 0.9998427852988243,
+        "min_soft_iou128": 0.9998424649238586,
+        "wrong_pose_exact_at128": 0,
+        "wrong_pose_exact_ever": 0
+      },
+      "90": {
+        "samples": 16,
+        "formed48": 16,
+        "continuous_to128": 16,
+        "exact128": 16,
+        "first_formation_median": 28.0,
+        "failed_after_formation": 0,
+        "recovered": 0,
+        "mean_errors128": 0.0,
+        "max_errors128": 0,
+        "mean_soft_iou128": 0.9998427107930183,
+        "min_soft_iou128": 0.9998425841331482,
+        "wrong_pose_exact_at128": 0,
+        "wrong_pose_exact_ever": 0
+      },
+      "180": {
+        "samples": 16,
+        "formed48": 16,
+        "continuous_to128": 16,
+        "exact128": 16,
+        "first_formation_median": 28.0,
+        "failed_after_formation": 0,
+        "recovered": 0,
+        "mean_errors128": 0.0,
+        "max_errors128": 0,
+        "mean_soft_iou128": 0.9998427256941795,
+        "min_soft_iou128": 0.9998424649238586,
+        "wrong_pose_exact_at128": 0,
+        "wrong_pose_exact_ever": 0
+      },
+      "270": {
+        "samples": 16,
+        "formed48": 16,
+        "continuous_to128": 16,
+        "exact128": 16,
+        "first_formation_median": 28.0,
+        "failed_after_formation": 0,
+        "recovered": 0,
+        "mean_errors128": 0.0,
+        "max_errors128": 0,
+        "mean_soft_iou128": 0.9998429045081139,
+        "min_soft_iou128": 0.9998424053192139,
+        "wrong_pose_exact_at128": 0,
+        "wrong_pose_exact_ever": 0
+      }
+    }
+  }
+}

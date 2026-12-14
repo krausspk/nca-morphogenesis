@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "update": 2500,
+  "torch": "2.5.1+cu118",
+  "gpu": "_CudaDeviceProperties(name='NVIDIA GeForce GTX TITAN X', major=5, minor=2, total_memory=12198MB, multi_processor_count=24, uuid=36058b18-22bc-3286-d28a-c517d3d9b4d4, L2_cache_size=3MB)",
+  "deterministic_algorithms": true,
+  "TF32": false,
+  "initial_repeated_step_bitwise_equal": true,
+  "canonical_vs_absolute_step_bitwise_equal": true,
+  "original_initial_function_used": true,
+  "initial_noise": 0.05,
+  "seed_amplitude": 2,
+  "seed_channels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "theta0": true,
+  "target_ink": 20,
+  "target_all576": true
+}

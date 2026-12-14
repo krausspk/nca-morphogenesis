@@ -1,0 +1,98 @@
+{
+  "r0625": [
+    {
+      "time": 0,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 0,
+      "kind": "pulse_plus",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 1,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 4096,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 8192,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    }
+  ],
+  "r0368": [
+    {
+      "time": 1952,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 1952,
+      "kind": "pulse_plus",
+      "Hamming": 1,
+      "source": "archived full field"
+    },
+    {
+      "time": 1953,
+      "kind": "ordinary",
+      "Hamming": 1,
+      "source": "archived full field"
+    },
+    {
+      "time": 1959,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    },
+    {
+      "time": 8192,
+      "kind": "ordinary",
+      "Hamming": 0,
+      "source": "archived full field"
+    }
+  ],
+  "r0563": [
+    {
+      "time": 2766,
+      "kind": "ordinary",
+      "Hamming": 15,
+      "source": "archived full field"
+    },
+    {
+      "time": 2766,
+      "kind": "pulse_plus",
+      "Hamming": 16,
+      "source": "archived full field"
+    },
+    {
+      "time": 2767,
+      "kind": "ordinary",
+      "Hamming": 16,
+      "source": "archived full field"
+    },
+    {
+      "time": 4096,
+      "kind": "ordinary",
+      "Hamming": 15,
+      "source": "archived full field"
+    },
+    {
+      "time": 8192,
+      "kind": "ordinary",
+      "Hamming": 15,
+      "source": "archived full binary mask"
+    }
+  ]
+}

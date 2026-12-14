@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "source_hashes_unchanged": true,
+  "previous_manifest_hashes_unchanged": true,
+  "projectors": {
+    "P11": {
+      "rank": 11,
+      "idempotency_relative": 1.0940404308279535e-15,
+      "commutation_relative": 7.718522127338451e-15
+    },
+    "P45": {
+      "rank": 45,
+      "idempotency_relative": 1.0975542548721427e-15,
+      "commutation_relative": 7.709610685599483e-15
+    }
+  },
+  "natural_checkpoints_bitwise": true,
+  "oblique_cross_term_identity_verified": true,
+  "unit_directions_and_cell_RMS_verified": true,
+  "screen_trials": 9216,
+  "screen_masks": 9446400,
+  "causal": {
+    "cases": 4,
+    "arms": 40,
+    "sham_exact": true,
+    "norm_support_complement_controls_verified": true
+  },
+  "seconds": 17.624391078948975,
+  "environment": {
+    "numpy": "1.23.5",
+    "torch": "2.8.0+cpu",
+    "host": "LAPTOP-E6H37P1F"
+  },
+  "scope": "all recorded masks and scalar endpoints; low-rank identities independently recomputed; no extra scientific cohort",
+  "extensions": {
+    "trials": 6,
+    "window": [
+      1024,
+      4096
+    ],
+    "all_masks_verified": true,
+    "all_micro_returns_verified": true
+  },
+  "small_signal_max_relative_logit_error": 4.381160564017269e-05,
+  "counts_independently_checked": true,
+  "excitation_map_lowrank_identity_verified": true
+}

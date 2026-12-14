@@ -1,0 +1,9 @@
+{
+  "CUDA_RNG_regeneration_not_performed": true,
+  "observed_error": "NVML driver/library version mismatch, library580.196; CUDA initialization forward compatibility error",
+  "resolution": "No system changes. CPU archive audit only. Complete test input fields were not saved; limitation disclosed in README and verification.",
+  "new_simulations": 0,
+  "new_training": 0,
+  "optional_masks": "Omitted: masks were not archived; simulation prohibited",
+  "numerical_discrepancies": "None; previously unspecified1D R2 selected step verified500"
+}

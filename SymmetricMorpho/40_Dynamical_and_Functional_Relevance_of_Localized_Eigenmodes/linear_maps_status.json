@@ -1,0 +1,17 @@
+{
+  "stage": "linear_maps",
+  "status": "complete",
+  "time_unix": 1796057593.3800843,
+  "seconds": 4.961204528808594,
+  "readout_horizons": [
+    0,
+    1,
+    8,
+    32
+  ],
+  "full_cells": 576,
+  "oblique_reliability": {
+    "P11": true,
+    "P45": true
+  }
+}

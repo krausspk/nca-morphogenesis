@@ -1,0 +1,203 @@
+{
+  "task": 38,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "sources": {
+    "20_Frozen_Robustness_From_Scratch/runs/R1/best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/roots.npz": "8b1605c1393434ef2bd21db256e865e83be62f895f36c9b056f7d81a4efd4ed9",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/target.npz": "8be4407caf38a8eb60381a81b4cd328663600a465e56ab336a14ef69bed3a7bb",
+    "37_Morphogenetic_Basin_Boundary/all_runs.json": "8f878a467c5c9475d9a042e595f1b8875ce327f0936908c62a91d2a1003a9517",
+    "37_Morphogenetic_Basin_Boundary/coarse.json": "f44e837edca3e767e17721329c68d966cd80a08e09be0e6aead98567af32efe6",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c040.npz": "c7ed251ed7514a547b5fe1e13efffab9cd766725b1dae6a250427c6b09f47666",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c041.npz": "a19d5126c05ee9c3faefc3a1114a66ae45e4b39f1c28264a5979c567159a47ca",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c042.npz": "3268e0888b72ef65ea4af41794af6532462cbeea9b49e69591b3303703830305",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c043.npz": "03ce56931b83d72ae8c87273c87870d1c684e45caaac9a96f4d2b46b02cc3af9",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c044.npz": "68af566ad07ef75b365deaba52076c038ef7b316720efbbb6d8140b89056d525",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c045.npz": "095d238bd1f40d2ee92f8bf3e1904a666454e1a6822b3aad6445c0b136c848a2",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c046.npz": "625549a2ca2009ac06353bb2100b88a5eee8f4c857184a285556abd546593997",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c047.npz": "584ed6d4a1674a482d6a392cee4044c20987945c697f71f8d310ef38ffa98230",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c048.npz": "a97e5191ef983b66be4b936129536db150ba274475d2b078892fb1ada601a709",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c049.npz": "871d627b9f6cabcb18d3fe0ecc9a5c9331a6db7c000deb236835e0c1841dc6f4",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c050.npz": "8af7f3f4ff26334d31374d3c4409edc6c2731e24522cfc84177e21daa1f7baff",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c051.npz": "36bd102b826a5504e5d728ef769ec3f46fd08a6d4f14fc6a3900bce550c31aa2",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c052.npz": "c9b46c44e29327306dfcdf1351737951bf6bfae36229bd4935ad0292aa5effa6",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c053.npz": "eabace0cf917f7649e481ae2fc189a80912479929ad9d231be1a83486ff1d8c2",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c054.npz": "551d1214bf4282cd74762a52da53c2be36468ee63b1b20e027589c23da0f8f9d",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c055.npz": "de7967ebbadcdfd7361fc495a24e9c2b1028e242c5d03c242ccabf8457c92bdb",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c056.npz": "f745789276658311d6acaff1ceb13811b0383914d62ec9543f4dfae4834d1cce",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c057.npz": "2025c6de43f26c77e7122405f210f3a04d10857daf4dbaa225cd0003f8a175ce",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c058.npz": "c77947605d92ca822dd0a8e35ac2f3d510d621617d2e1adb2dc4d4480711cb45",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c059.npz": "d2a452a6ae8bdc1058c435c18569fdbc6bf86bc7eaac6ee4cef57d1573d73dd8",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c060.npz": "13159a17281efe21b460cf5a3a252f688c3aad3d7415e9042e9f8411a054b6fc",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c061.npz": "c09455c9a80f8e5330b830a47772d1a0b86f62ba992cbaee3ab2ea8cd33caff9",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c062.npz": "85a76a822f5bcd52adbee0cdaff3378ab6fee9b93c9b68c47828a89d988b715f",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c063.npz": "364dc3722b36977b4a3e418fab78efe74a850c0917ac7ff6be8788f87ca77c7a",
+    "37_Morphogenetic_Basin_Boundary/trajectories/c064.npz": "a025f75bbe46f8bd393cc2bcf221c13b71a4ae1fc2a84a67c738b412e108b886"
+  },
+  "previous_manifests": {
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes": "e1c6e35ddbc2cebf676037ce4e57155512a65130c5a533ae545ced397881825d",
+    "34_Localized_Excitations_and_Background_Competence": "d00c866332fe9c48cdfcc23016e26e21796b6aa519b8f20aba6e7657be09f15c",
+    "27_Early_PCA_Morphogenesis": "1f2e4c3394c72346932e8bafad2110afc931ccd065213e285150c74fcd1525c7",
+    "33_Seedless_Background_and_Seed_Propagation": "4b277263121af159336f8d21ecc633683de33b592e8f35969e33f4aaa5177c6a",
+    "28_Hidden_Individuality": "8747bba21d4a4d913b820c83edd8e647fe93d39a20e9396b9179f5f3ab45428e",
+    "30_Collective_Stabilization_D": "d103ca92978b24d6d6af59d27b09765ebba1ff4e9ce93e4c46cb29c2e6580bb5",
+    "37_Morphogenetic_Basin_Boundary": "ebf5df8abfb84021af890f975ee3de5fa75b04e5296a9d7a75806dc3c21c3dbf",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging": "100d17cdaa83d8f3d985af36a121310713b6347f611225adc2386d3d814f1512",
+    "26_PCA_Causal_Interventions": "001e5d76951635fd8808bec8a9f3216749cf2f464544ee83cfc7b14e18b712f1",
+    "25_Hidden_Morphogenetic_Fields": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5",
+    "20_Frozen_Robustness_From_Scratch": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7",
+    "24_F_Activation_Timing": "454493c57f635e9d0def48c45cb376b98016587c22cccaf3ef523dc8a2973385",
+    "22_Relative_Position_Probes": "c5c9511a9eca8315d9ab655f888d07ba24c258125e3f8035f8741776a49b8212",
+    "29_Local_Cell_Attractors": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182",
+    "32_Late_Fixed_Points_and_Collective_Stabilization": "40dc144db0f652d56d565d473613db9bcf358b57599762ddd203f75483c825cd",
+    "35_Fixed_Point_Verification_and_Spectral_Stability": "745754a6d60129f93225c39688b92c2cdae2cccba7c92bf7f8c34ef6f41fbd33",
+    "23_Position_Probe_Followup": "c4b2f2cf9892bb2eb3878292fcbd3e6c61edd77370cc005b7cd79fa2961c207b",
+    "21_Frozen_Robustness_J": "e45ffa3d6089be392bd2ab02768247186160e3ae8de79188adccd08044fe4385"
+  },
+  "roots_keys": {
+    "W": [
+      24,
+      24,
+      16
+    ],
+    "F": [
+      8,
+      24,
+      24,
+      16
+    ],
+    "F_starts": [
+      8,
+      24,
+      24,
+      16
+    ],
+    "uniform_start": [
+      16
+    ],
+    "uniform_root": [
+      16
+    ],
+    "representative_ids": [
+      1
+    ],
+    "cluster_representative": [
+      8
+    ],
+    "pair_L2": [
+      8,
+      8
+    ],
+    "pair_RMS": [
+      8,
+      8
+    ],
+    "pair_infinity": [
+      8,
+      8
+    ],
+    "pair_max_cell_L2": [
+      8,
+      8
+    ]
+  },
+  "Task37_reference_ids": [
+    "c040",
+    "c041",
+    "c042",
+    "c043",
+    "c044",
+    "c045",
+    "c046",
+    "c047",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c052",
+    "c053",
+    "c054",
+    "c055",
+    "c056",
+    "c057",
+    "c058",
+    "c059",
+    "c060",
+    "c061",
+    "c062",
+    "c063",
+    "c064"
+  ],
+  "device": "cuda:0",
+  "threads": 2,
+  "dtype_screen": "float32",
+  "dtype_confirm": "float64",
+  "stored_starts": "Generated with NumPyfloat64 then rounded once tofloat32; these exact stored values are used by screen and promoted exactly forfloat64 fromt0; no new draw",
+  "pairing": "Within each family common standardized field across sigma; primary64 independent replicate seeds; secondary families independent seeds; clipped first16 primary reps paired; W_gaussian separate cohort",
+  "generator": "No coordinate-dependent operations, marker, organizer, seed insertion, rejection or temporal noise. Spatial circular Gaussian convolution normalized bysqrt(sum(kernel²)); channel0..3 equicorrelation.5 via commonGaussian percell. Theta fixed0.",
+  "records_sha256": "43f584ecf7a8c84ac477fcd5b40b285688538d54b63976deeb771bdc96dcb188",
+  "runs": 1120,
+  "mandatory_runs": 1024,
+  "optional_runs": 96,
+  "order": "as runs_plan.json; optionalW_gaussian last",
+  "batch_size": 64,
+  "minimum_screen": 1024,
+  "maximum_screen": 4096,
+  "screen_stationary": [
+    1e-06,
+    0.0001
+  ],
+  "screen_known_provisional": [
+    1e-05,
+    0.001
+  ],
+  "confirm_stationary": [
+    1e-10,
+    1e-08
+  ],
+  "confirm_known": [
+    1e-10,
+    1e-08
+  ],
+  "consecutive": 32,
+  "confirmation_horizon": 10000,
+  "confirmation_cap": 48,
+  "confirmation_selection": "Reserve8 baseline IDs r0000..r0007; reserve first4 unresolved IDs; then one representative per nonwhite canonicalmaskclass ranked by decreasing frequency then firstID (exactF class first); fill up to3 per nonwhiteclass fordiverse comparisons and all remaining exactF IDs, respecting48 cap; report unconfirmed; no extra perturbations",
+  "precision_audit": "Atleast8 baseline and8 diverse nonwhite ifavailable; independent originalCPUfloat64 fromt0 vs GPUfloat32 screen constitutes precisionreplay. Independently derived NumPy one-step checks at saved starts/checkpoints/endpoints, not additional longreplays. Total extended trajectories atmost48.",
+  "microscopic_group_RMS_screen": 0.0001,
+  "microscopic_group_RMS_confirm": 1e-08,
+  "translation": "canonical lexicographically minimal72 packedbytes over576 toroidal shifts; minimumrawtoroidalRMS viaFFT crosscorrelation followed by explicit directdifference; no rotational equivalence",
+  "F_like": "all576 templateoverlaps; precision=intersection/blackcount, recall=intersection/20; exactmaskrequires576pixel equality; exactunion uses only fully contained templates, allunion equalsmask; placements mayoverlap, not independentobjects; fragmentthreshold precision>=.5 AND recall>=.5",
+  "snapshot_times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    10000
+  ],
+  "history": "scalar/masks at listed applicable times plus everyfinal32 (bothscreen andconfirm); restart every256 screen updates ondata mount; only selected confirmations storetime-sampled fullfields",
+  "figure_selection": "atmost8 canonical endpointclasses byfrequency andfirstID, reserveW and exactF ifpresent; atmost3 runsperclass firstID; useconfirmedfields ifavailable; referencesseparate; trajectorytimes0,1,4,16,64,256,1024 plusactualend forMDS; atlastrajectorypanel0,4,16,64,256,1024,actualend, common1024horizon forshownscreens",
+  "MDS": "joint rawcomponentRMS distances ofselectedstarts, logtimes andendpoints; metricSMACOF seeds3801,3802, max500iterations relativeimprovement1e-7; normalizedstress sqrt(sum(d-dhat)²/sum(d²)); reportSpearman; ifstress>.15 PCA3supplement, no fabricatedlandscape",
+  "uncertainty": "Wilson95% per independentcondition; pairedGaussian sigma differences vsbaseline with pairedreplicate bootstrap10000 resamples seed3888; no independent sigma-sample assumption",
+  "resources": {
+    "max_compute_seconds": 14400,
+    "estimated_screen_seconds": 94.59986967086792,
+    "estimated_total_seconds": 1294.599869670868,
+    "estimated_peak_output_MiB": 210,
+    "estimated_RAM_GiB": 3,
+    "target_MiB": 256,
+    "hard_MiB": 512,
+    "data_reserve_GiB": 5,
+    "inode_reserve": 5000
+  },
+  "stop": "NoTask39, no training/spectra/rootrefinement/basinreconstruction, no manuscript changes"
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checkpoint_hashes": true,
+  "source_copy_hashes": true,
+  "predeclared_selection": true,
+  "actual_optimizer_updates": 100,
+  "frozen_unused_angle_row_unchanged": true,
+  "paired_final_inputs": true,
+  "recounted_individual_outcomes": true
+}

@@ -1,0 +1,1846 @@
+{
+  "chosen": [
+    {
+      "id": "r0625",
+      "kind": "primary",
+      "P": 1.0,
+      "sigma": 1.0,
+      "replicate": 1,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 39,
+      "local_index": 9,
+      "drive": {
+        "mean_dF": 0.060801071528136935,
+        "quantiles_dF": [
+          0.05127801934183728,
+          0.06054494375754017,
+          0.07116707694896116,
+          0.07517770105412706
+        ],
+        "mean_D": 0.0,
+        "quantiles_D": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fraction_exact": 1.0,
+        "max_D": 0,
+        "max_dF": 0.08184291225330058
+      },
+      "drive_second_half": {
+        "mean_dF": 0.06080675805021804,
+        "quantiles_dF": [
+          0.05134423151395185,
+          0.06057548848316441,
+          0.07082196652014232,
+          0.07482701684486652
+        ],
+        "mean_D": 0.0,
+        "quantiles_D": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fraction_exact": 1.0,
+        "max_D": 0,
+        "max_dF": 0.08079552580163005
+      },
+      "n_pulses": 4096,
+      "expected_pulses": 4096.0,
+      "probability_no_pulse": 0.0,
+      "first_visible_error": null,
+      "first_instantaneous_error": null,
+      "pulse_max_D": 0,
+      "pulse_max_dF": 0.09705137787315886,
+      "realized_mean_injected_squared_norm": 16.18367057491559,
+      "expected_injected_squared_norm": 16.0,
+      "driven_episode_count": 0,
+      "completed_driven_episodes": 0,
+      "driven_episode_return_fraction": null,
+      "driven_episodes": [],
+      "recovery_episodes": [],
+      "phenotype_recovery": {
+        "entry": 0,
+        "confirmation": 31,
+        "persists": true,
+        "first_raw_entry": 0,
+        "final_persistent_entry": 0
+      },
+      "F0_recovery": {
+        "entry": 1454,
+        "confirmation": 1485,
+        "persists": true,
+        "first_raw_entry": 1454,
+        "final_persistent_entry": 1454
+      },
+      "W_recovery": {
+        "entry": null,
+        "confirmation": null,
+        "persists": false,
+        "first_raw_entry": null,
+        "final_persistent_entry": null
+      },
+      "final_original_phenotype": true,
+      "final_D": 0,
+      "final_dF": 4.709273374466292e-16,
+      "final_dW": 0.9671970742792427,
+      "return_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "role": "robust"
+    },
+    {
+      "id": "r0368",
+      "kind": "primary",
+      "P": 0.03,
+      "sigma": 4.0,
+      "replicate": 0,
+      "horizon": 8192,
+      "recovery_horizon": 4096,
+      "fixed": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "outcome": "F0",
+        "shift": [
+          0,
+          0
+        ]
+      },
+      "batch": 23,
+      "local_index": 8,
+      "drive": {
+        "mean_dF": 0.02531075528216932,
+        "quantiles_dF": [
+          0.00035086060169318793,
+          0.013385443667831443,
+          0.08893248697269597,
+          0.11342323003440995
+        ],
+        "mean_D": 0.004150390625,
+        "quantiles_D": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fraction_exact": 0.995849609375,
+        "max_D": 1,
+        "max_dF": 0.1540213068237516
+      },
+      "drive_second_half": {
+        "mean_dF": 0.0281318637254068,
+        "quantiles_dF": [
+          0.0014510232562851,
+          0.016379161191085144,
+          0.08991833451529477,
+          0.11449608602735066
+        ],
+        "mean_D": 0.00390625,
+        "quantiles_D": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fraction_exact": 0.99609375,
+        "max_D": 1,
+        "max_dF": 0.15137773406363167
+      },
+      "n_pulses": 104,
+      "expected_pulses": 122.88,
+      "probability_no_pulse": 6.561808541792056e-55,
+      "first_visible_error": 939,
+      "first_instantaneous_error": 79,
+      "pulse_max_D": 1,
+      "pulse_max_dF": 0.2349685320350001,
+      "realized_mean_injected_squared_norm": 6.347903841540692,
+      "expected_injected_squared_norm": 7.68,
+      "driven_episode_count": 4,
+      "completed_driven_episodes": 4,
+      "driven_episode_return_fraction": 1.0,
+      "driven_episodes": [
+        {
+          "start": 939,
+          "last_error": 941,
+          "duration": 3,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 942
+        },
+        {
+          "start": 1953,
+          "last_error": 1958,
+          "duration": 6,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 1959
+        },
+        {
+          "start": 2297,
+          "last_error": 2300,
+          "duration": 4,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 2301
+        },
+        {
+          "start": 2814,
+          "last_error": 2817,
+          "duration": 4,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 2818
+        }
+      ],
+      "recovery_episodes": [],
+      "phenotype_recovery": {
+        "entry": 0,
+        "confirmation": 31,
+        "persists": true,
+        "first_raw_entry": 0,
+        "final_persistent_entry": 0
+      },
+      "F0_recovery": {
+        "entry": 1229,
+        "confirmation": 1260,
+        "persists": true,
+        "first_raw_entry": 1229,
+        "final_persistent_entry": 1229
+      },
+      "W_recovery": {
+        "entry": null,
+        "confirmation": null,
+        "persists": false,
+        "first_raw_entry": null,
+        "final_persistent_entry": null
+      },
+      "final_original_phenotype": true,
+      "final_D": 0,
+      "final_dF": 5.454672323779895e-16,
+      "final_dW": 0.9671970742792427,
+      "return_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "role": "regenerative"
+    },
+    {
+      "id": "r0563",
+      "kind": "primary",
+      "P": 0.3,
+      "sigma": 4.0,
+      "replicate": 3,
+      "horizon": 14096,
+      "recovery_horizon": 10000,
+      "fixed": {
+        "outcome": "unresolved",
+        "shift": null
+      },
+      "final": {
+        "outcome": "other_stationary_candidate",
+        "shift": null
+      },
+      "batch": 35,
+      "local_index": 11,
+      "drive": {
+        "mean_dF": 0.588990546697869,
+        "quantiles_dF": [
+          0.1548059854682605,
+          0.7700063663699,
+          0.8358490733894495,
+          0.8429154001748748
+        ],
+        "mean_D": 9.106201171875,
+        "quantiles_D": [
+          1.0,
+          13.0,
+          15.0,
+          15.0
+        ],
+        "fraction_exact": 0.04150390625,
+        "max_D": 16,
+        "max_dF": 0.8511952771972945
+      },
+      "drive_second_half": {
+        "mean_dF": 0.8145104190008767,
+        "quantiles_dF": [
+          0.7698612883699538,
+          0.8232852722301186,
+          0.8395184724789232,
+          0.8454245742919004
+        ],
+        "mean_D": 13.85888671875,
+        "quantiles_D": [
+          13.0,
+          14.0,
+          15.0,
+          15.0
+        ],
+        "fraction_exact": 0.0,
+        "max_D": 16,
+        "max_dF": 0.8511952771972945
+      },
+      "n_pulses": 1233,
+      "expected_pulses": 1228.8,
+      "probability_no_pulse": 0.0,
+      "first_visible_error": 71,
+      "first_instantaneous_error": 70,
+      "pulse_max_D": 16,
+      "pulse_max_dF": 0.8714425378228917,
+      "realized_mean_injected_squared_norm": 77.27552134843143,
+      "expected_injected_squared_norm": 76.8,
+      "driven_episode_count": 6,
+      "completed_driven_episodes": 5,
+      "driven_episode_return_fraction": 0.8333333333333334,
+      "driven_episodes": [
+        {
+          "start": 71,
+          "last_error": 73,
+          "duration": 3,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 74
+        },
+        {
+          "start": 87,
+          "last_error": 90,
+          "duration": 4,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 91
+        },
+        {
+          "start": 160,
+          "last_error": 160,
+          "duration": 1,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 161
+        },
+        {
+          "start": 175,
+          "last_error": 435,
+          "duration": 261,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 436
+        },
+        {
+          "start": 438,
+          "last_error": 440,
+          "duration": 3,
+          "left_censored": false,
+          "right_censored": false,
+          "return_time": 441
+        },
+        {
+          "start": 443,
+          "last_error": 4096,
+          "duration": 3654,
+          "left_censored": false,
+          "right_censored": true,
+          "return_time": null
+        }
+      ],
+      "recovery_episodes": [
+        {
+          "start": 4096,
+          "last_error": 14096,
+          "duration": 10001,
+          "left_censored": true,
+          "right_censored": true,
+          "return_time": null
+        }
+      ],
+      "phenotype_recovery": {
+        "entry": null,
+        "confirmation": null,
+        "persists": false,
+        "first_raw_entry": null,
+        "final_persistent_entry": null
+      },
+      "F0_recovery": {
+        "entry": null,
+        "confirmation": null,
+        "persists": false,
+        "first_raw_entry": null,
+        "final_persistent_entry": null
+      },
+      "W_recovery": {
+        "entry": null,
+        "confirmation": null,
+        "persists": false,
+        "first_raw_entry": null,
+        "final_persistent_entry": null
+      },
+      "final_original_phenotype": false,
+      "final_D": 15,
+      "final_dF": 0.8273507220116318,
+      "final_dW": 1.18016701844552,
+      "return_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "role": "nonreturn"
+    }
+  ],
+  "designs": {
+    "r0625": {
+      "event": 0,
+      "snapshots": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "pulse_plus"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          32,
+          "ordinary"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ],
+      "frames": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "pulse_plus"
+        ],
+        [
+          1,
+          "ordinary"
+        ],
+        [
+          32,
+          "ordinary"
+        ],
+        [
+          105,
+          "ordinary"
+        ],
+        [
+          210,
+          "ordinary"
+        ],
+        [
+          315,
+          "ordinary"
+        ],
+        [
+          420,
+          "ordinary"
+        ],
+        [
+          525,
+          "ordinary"
+        ],
+        [
+          630,
+          "ordinary"
+        ],
+        [
+          735,
+          "ordinary"
+        ],
+        [
+          840,
+          "ordinary"
+        ],
+        [
+          945,
+          "ordinary"
+        ],
+        [
+          1050,
+          "ordinary"
+        ],
+        [
+          1155,
+          "ordinary"
+        ],
+        [
+          1260,
+          "ordinary"
+        ],
+        [
+          1365,
+          "ordinary"
+        ],
+        [
+          1365,
+          "pulse_plus"
+        ],
+        [
+          1470,
+          "ordinary"
+        ],
+        [
+          1575,
+          "ordinary"
+        ],
+        [
+          1680,
+          "ordinary"
+        ],
+        [
+          1785,
+          "ordinary"
+        ],
+        [
+          1890,
+          "ordinary"
+        ],
+        [
+          1995,
+          "ordinary"
+        ],
+        [
+          2100,
+          "ordinary"
+        ],
+        [
+          2205,
+          "ordinary"
+        ],
+        [
+          2310,
+          "ordinary"
+        ],
+        [
+          2415,
+          "ordinary"
+        ],
+        [
+          2520,
+          "ordinary"
+        ],
+        [
+          2625,
+          "ordinary"
+        ],
+        [
+          2730,
+          "ordinary"
+        ],
+        [
+          2730,
+          "pulse_plus"
+        ],
+        [
+          2835,
+          "ordinary"
+        ],
+        [
+          2940,
+          "ordinary"
+        ],
+        [
+          3045,
+          "ordinary"
+        ],
+        [
+          3150,
+          "ordinary"
+        ],
+        [
+          3255,
+          "ordinary"
+        ],
+        [
+          3360,
+          "ordinary"
+        ],
+        [
+          3465,
+          "ordinary"
+        ],
+        [
+          3570,
+          "ordinary"
+        ],
+        [
+          3675,
+          "ordinary"
+        ],
+        [
+          3780,
+          "ordinary"
+        ],
+        [
+          3885,
+          "ordinary"
+        ],
+        [
+          3990,
+          "ordinary"
+        ],
+        [
+          4095,
+          "ordinary"
+        ],
+        [
+          4095,
+          "pulse_plus"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          4201,
+          "ordinary"
+        ],
+        [
+          4306,
+          "ordinary"
+        ],
+        [
+          4411,
+          "ordinary"
+        ],
+        [
+          4516,
+          "ordinary"
+        ],
+        [
+          4621,
+          "ordinary"
+        ],
+        [
+          4726,
+          "ordinary"
+        ],
+        [
+          4831,
+          "ordinary"
+        ],
+        [
+          4936,
+          "ordinary"
+        ],
+        [
+          5041,
+          "ordinary"
+        ],
+        [
+          5146,
+          "ordinary"
+        ],
+        [
+          5251,
+          "ordinary"
+        ],
+        [
+          5356,
+          "ordinary"
+        ],
+        [
+          5461,
+          "ordinary"
+        ],
+        [
+          5566,
+          "ordinary"
+        ],
+        [
+          5671,
+          "ordinary"
+        ],
+        [
+          5776,
+          "ordinary"
+        ],
+        [
+          5881,
+          "ordinary"
+        ],
+        [
+          5986,
+          "ordinary"
+        ],
+        [
+          6091,
+          "ordinary"
+        ],
+        [
+          6196,
+          "ordinary"
+        ],
+        [
+          6301,
+          "ordinary"
+        ],
+        [
+          6406,
+          "ordinary"
+        ],
+        [
+          6511,
+          "ordinary"
+        ],
+        [
+          6616,
+          "ordinary"
+        ],
+        [
+          6721,
+          "ordinary"
+        ],
+        [
+          6826,
+          "ordinary"
+        ],
+        [
+          6931,
+          "ordinary"
+        ],
+        [
+          7036,
+          "ordinary"
+        ],
+        [
+          7141,
+          "ordinary"
+        ],
+        [
+          7246,
+          "ordinary"
+        ],
+        [
+          7351,
+          "ordinary"
+        ],
+        [
+          7456,
+          "ordinary"
+        ],
+        [
+          7561,
+          "ordinary"
+        ],
+        [
+          7666,
+          "ordinary"
+        ],
+        [
+          7771,
+          "ordinary"
+        ],
+        [
+          7876,
+          "ordinary"
+        ],
+        [
+          7981,
+          "ordinary"
+        ],
+        [
+          8086,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ],
+      "fit_flags": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "fit_pulse_times": [
+        0,
+        1365,
+        2730,
+        4095
+      ]
+    },
+    "r0368": {
+      "event": 1952,
+      "snapshots": [
+        [
+          1952,
+          "ordinary"
+        ],
+        [
+          1952,
+          "pulse_plus"
+        ],
+        [
+          1953,
+          "ordinary"
+        ],
+        [
+          1959,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ],
+      "frames": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          79,
+          "ordinary"
+        ],
+        [
+          79,
+          "pulse_plus"
+        ],
+        [
+          105,
+          "ordinary"
+        ],
+        [
+          210,
+          "ordinary"
+        ],
+        [
+          315,
+          "ordinary"
+        ],
+        [
+          420,
+          "ordinary"
+        ],
+        [
+          525,
+          "ordinary"
+        ],
+        [
+          630,
+          "ordinary"
+        ],
+        [
+          735,
+          "ordinary"
+        ],
+        [
+          840,
+          "ordinary"
+        ],
+        [
+          945,
+          "ordinary"
+        ],
+        [
+          1050,
+          "ordinary"
+        ],
+        [
+          1155,
+          "ordinary"
+        ],
+        [
+          1260,
+          "ordinary"
+        ],
+        [
+          1365,
+          "ordinary"
+        ],
+        [
+          1470,
+          "ordinary"
+        ],
+        [
+          1575,
+          "ordinary"
+        ],
+        [
+          1645,
+          "ordinary"
+        ],
+        [
+          1645,
+          "pulse_plus"
+        ],
+        [
+          1680,
+          "ordinary"
+        ],
+        [
+          1785,
+          "ordinary"
+        ],
+        [
+          1890,
+          "ordinary"
+        ],
+        [
+          1952,
+          "ordinary"
+        ],
+        [
+          1952,
+          "pulse_plus"
+        ],
+        [
+          1953,
+          "ordinary"
+        ],
+        [
+          1959,
+          "ordinary"
+        ],
+        [
+          1995,
+          "ordinary"
+        ],
+        [
+          2100,
+          "ordinary"
+        ],
+        [
+          2205,
+          "ordinary"
+        ],
+        [
+          2310,
+          "ordinary"
+        ],
+        [
+          2415,
+          "ordinary"
+        ],
+        [
+          2520,
+          "ordinary"
+        ],
+        [
+          2625,
+          "ordinary"
+        ],
+        [
+          2730,
+          "ordinary"
+        ],
+        [
+          2791,
+          "ordinary"
+        ],
+        [
+          2791,
+          "pulse_plus"
+        ],
+        [
+          2835,
+          "ordinary"
+        ],
+        [
+          2940,
+          "ordinary"
+        ],
+        [
+          3045,
+          "ordinary"
+        ],
+        [
+          3150,
+          "ordinary"
+        ],
+        [
+          3255,
+          "ordinary"
+        ],
+        [
+          3360,
+          "ordinary"
+        ],
+        [
+          3465,
+          "ordinary"
+        ],
+        [
+          3570,
+          "ordinary"
+        ],
+        [
+          3675,
+          "ordinary"
+        ],
+        [
+          3780,
+          "ordinary"
+        ],
+        [
+          3885,
+          "ordinary"
+        ],
+        [
+          3990,
+          "ordinary"
+        ],
+        [
+          4043,
+          "ordinary"
+        ],
+        [
+          4043,
+          "pulse_plus"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          4201,
+          "ordinary"
+        ],
+        [
+          4306,
+          "ordinary"
+        ],
+        [
+          4411,
+          "ordinary"
+        ],
+        [
+          4516,
+          "ordinary"
+        ],
+        [
+          4621,
+          "ordinary"
+        ],
+        [
+          4726,
+          "ordinary"
+        ],
+        [
+          4831,
+          "ordinary"
+        ],
+        [
+          4936,
+          "ordinary"
+        ],
+        [
+          5041,
+          "ordinary"
+        ],
+        [
+          5146,
+          "ordinary"
+        ],
+        [
+          5251,
+          "ordinary"
+        ],
+        [
+          5356,
+          "ordinary"
+        ],
+        [
+          5461,
+          "ordinary"
+        ],
+        [
+          5566,
+          "ordinary"
+        ],
+        [
+          5671,
+          "ordinary"
+        ],
+        [
+          5776,
+          "ordinary"
+        ],
+        [
+          5881,
+          "ordinary"
+        ],
+        [
+          5986,
+          "ordinary"
+        ],
+        [
+          6091,
+          "ordinary"
+        ],
+        [
+          6196,
+          "ordinary"
+        ],
+        [
+          6301,
+          "ordinary"
+        ],
+        [
+          6406,
+          "ordinary"
+        ],
+        [
+          6511,
+          "ordinary"
+        ],
+        [
+          6616,
+          "ordinary"
+        ],
+        [
+          6721,
+          "ordinary"
+        ],
+        [
+          6826,
+          "ordinary"
+        ],
+        [
+          6931,
+          "ordinary"
+        ],
+        [
+          7036,
+          "ordinary"
+        ],
+        [
+          7141,
+          "ordinary"
+        ],
+        [
+          7246,
+          "ordinary"
+        ],
+        [
+          7351,
+          "ordinary"
+        ],
+        [
+          7456,
+          "ordinary"
+        ],
+        [
+          7561,
+          "ordinary"
+        ],
+        [
+          7666,
+          "ordinary"
+        ],
+        [
+          7771,
+          "ordinary"
+        ],
+        [
+          7876,
+          "ordinary"
+        ],
+        [
+          7981,
+          "ordinary"
+        ],
+        [
+          8086,
+          "ordinary"
+        ],
+        [
+          8192,
+          "ordinary"
+        ]
+      ],
+      "fit_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "fit_pulse_times": [
+        79,
+        1645,
+        2791,
+        4043
+      ]
+    },
+    "r0563": {
+      "event": 2766,
+      "snapshots": [
+        [
+          2766,
+          "ordinary"
+        ],
+        [
+          2766,
+          "pulse_plus"
+        ],
+        [
+          2767,
+          "ordinary"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          14096,
+          "ordinary"
+        ]
+      ],
+      "frames": [
+        [
+          0,
+          "ordinary"
+        ],
+        [
+          0,
+          "pulse_plus"
+        ],
+        [
+          105,
+          "ordinary"
+        ],
+        [
+          210,
+          "ordinary"
+        ],
+        [
+          315,
+          "ordinary"
+        ],
+        [
+          420,
+          "ordinary"
+        ],
+        [
+          525,
+          "ordinary"
+        ],
+        [
+          630,
+          "ordinary"
+        ],
+        [
+          735,
+          "ordinary"
+        ],
+        [
+          840,
+          "ordinary"
+        ],
+        [
+          945,
+          "ordinary"
+        ],
+        [
+          1050,
+          "ordinary"
+        ],
+        [
+          1155,
+          "ordinary"
+        ],
+        [
+          1260,
+          "ordinary"
+        ],
+        [
+          1348,
+          "ordinary"
+        ],
+        [
+          1348,
+          "pulse_plus"
+        ],
+        [
+          1365,
+          "ordinary"
+        ],
+        [
+          1470,
+          "ordinary"
+        ],
+        [
+          1575,
+          "ordinary"
+        ],
+        [
+          1680,
+          "ordinary"
+        ],
+        [
+          1785,
+          "ordinary"
+        ],
+        [
+          1890,
+          "ordinary"
+        ],
+        [
+          1995,
+          "ordinary"
+        ],
+        [
+          2100,
+          "ordinary"
+        ],
+        [
+          2205,
+          "ordinary"
+        ],
+        [
+          2310,
+          "ordinary"
+        ],
+        [
+          2415,
+          "ordinary"
+        ],
+        [
+          2520,
+          "ordinary"
+        ],
+        [
+          2625,
+          "ordinary"
+        ],
+        [
+          2730,
+          "ordinary"
+        ],
+        [
+          2766,
+          "ordinary"
+        ],
+        [
+          2766,
+          "pulse_plus"
+        ],
+        [
+          2767,
+          "ordinary"
+        ],
+        [
+          2835,
+          "ordinary"
+        ],
+        [
+          2940,
+          "ordinary"
+        ],
+        [
+          3045,
+          "ordinary"
+        ],
+        [
+          3150,
+          "ordinary"
+        ],
+        [
+          3255,
+          "ordinary"
+        ],
+        [
+          3360,
+          "ordinary"
+        ],
+        [
+          3465,
+          "ordinary"
+        ],
+        [
+          3570,
+          "ordinary"
+        ],
+        [
+          3675,
+          "ordinary"
+        ],
+        [
+          3780,
+          "ordinary"
+        ],
+        [
+          3885,
+          "ordinary"
+        ],
+        [
+          3990,
+          "ordinary"
+        ],
+        [
+          4091,
+          "ordinary"
+        ],
+        [
+          4091,
+          "pulse_plus"
+        ],
+        [
+          4096,
+          "ordinary"
+        ],
+        [
+          4352,
+          "ordinary"
+        ],
+        [
+          4608,
+          "ordinary"
+        ],
+        [
+          4865,
+          "ordinary"
+        ],
+        [
+          5121,
+          "ordinary"
+        ],
+        [
+          5378,
+          "ordinary"
+        ],
+        [
+          5634,
+          "ordinary"
+        ],
+        [
+          5890,
+          "ordinary"
+        ],
+        [
+          6147,
+          "ordinary"
+        ],
+        [
+          6403,
+          "ordinary"
+        ],
+        [
+          6660,
+          "ordinary"
+        ],
+        [
+          6916,
+          "ordinary"
+        ],
+        [
+          7172,
+          "ordinary"
+        ],
+        [
+          7429,
+          "ordinary"
+        ],
+        [
+          7685,
+          "ordinary"
+        ],
+        [
+          7942,
+          "ordinary"
+        ],
+        [
+          8198,
+          "ordinary"
+        ],
+        [
+          8454,
+          "ordinary"
+        ],
+        [
+          8711,
+          "ordinary"
+        ],
+        [
+          8967,
+          "ordinary"
+        ],
+        [
+          9224,
+          "ordinary"
+        ],
+        [
+          9480,
+          "ordinary"
+        ],
+        [
+          9737,
+          "ordinary"
+        ],
+        [
+          9993,
+          "ordinary"
+        ],
+        [
+          10249,
+          "ordinary"
+        ],
+        [
+          10506,
+          "ordinary"
+        ],
+        [
+          10762,
+          "ordinary"
+        ],
+        [
+          11019,
+          "ordinary"
+        ],
+        [
+          11275,
+          "ordinary"
+        ],
+        [
+          11531,
+          "ordinary"
+        ],
+        [
+          11788,
+          "ordinary"
+        ],
+        [
+          12044,
+          "ordinary"
+        ],
+        [
+          12301,
+          "ordinary"
+        ],
+        [
+          12557,
+          "ordinary"
+        ],
+        [
+          12813,
+          "ordinary"
+        ],
+        [
+          13070,
+          "ordinary"
+        ],
+        [
+          13326,
+          "ordinary"
+        ],
+        [
+          13583,
+          "ordinary"
+        ],
+        [
+          13839,
+          "ordinary"
+        ],
+        [
+          14096,
+          "ordinary"
+        ]
+      ],
+      "fit_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "fit_pulse_times": [
+        0,
+        1348,
+        2766,
+        4091
+      ]
+    }
+  },
+  "selection_sha256": "9263abc349dd0cf3df2adc1f9ad05bcf8c60a250c550430d1f940ed91bcda0c0",
+  "code_sha256": "e7b601753134807386ed1f3a925bdd772a6b4a8e2ae342c369647dc7036edbe5"
+}

@@ -1,0 +1,96 @@
+{
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "basis_sha256": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+  "dose_source_raw_sha256": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+  "organisms": 24,
+  "seed_formula": "261000 + organism ID 0..23, individual CUDA generator",
+  "phi": 0,
+  "sigma": 0,
+  "initial_h_noise_sd": 0.05,
+  "seed_marker": 2,
+  "marker_channels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "pulse": "after ordinary t=1 update; single cell, once, before1->2",
+  "epsilon": 0.374654125244112,
+  "dose_definition": ".25 * median of48 normal ||h(2)-h(1)|| norms,24 Task25 fit organisms x A,S",
+  "dose_summary": {
+    "min": 0.9210472848159621,
+    "q10": 0.9457343915410779,
+    "median": 1.498616500976448,
+    "q90": 2.054528175417871,
+    "max": 2.1066332119621043,
+    "mean": 1.5056374034587137,
+    "sd": 0.5363979320844479
+  },
+  "direction_info": {
+    "O2": {
+      "original_pc": 2,
+      "projection_norm": 0.9886401394340892,
+      "signed_angle_to_readout_degrees": 98.64442511818784,
+      "unsigned_axis_angle_degrees": 81.35557488181216,
+      "norm": 1.0,
+      "dot_w": -4.163336342344337e-17,
+      "relative_dot_w": -2.6426510784641848e-17
+    },
+    "O3": {
+      "original_pc": 3,
+      "projection_norm": 0.9336236641994219,
+      "signed_angle_to_readout_degrees": 110.99308608007856,
+      "unsigned_axis_angle_degrees": 69.00691391992144,
+      "norm": 1.0,
+      "dot_w": -1.1102230246251565e-16,
+      "relative_dot_w": -7.04706954257116e-17
+    },
+    "P": {
+      "norm": 1.0,
+      "dot_w": 1.5754392913512898,
+      "relative_dot_w": 1.0
+    },
+    "OR": {
+      "norm": 1.0,
+      "dot_w": -3.469446951953614e-17,
+      "relative_dot_w": -2.2022092320534872e-17
+    }
+  },
+  "random_direction_seed": 260026,
+  "random_generator": "NumPy default_rng PCG64, standard_normal16, orthogonalize and normalize",
+  "directions_sha256": "2be7339c77baacbaac002792ae33a67ce6174f4dcbd6bf44edb487a1f86e781a",
+  "conditions_sha256": "c210aa1f6b9cce0fdef1afcc62f3dcd4221f101d21da2cf66f4a4ca06890a956",
+  "branches": 18,
+  "max_branch_trajectories": 432,
+  "max_time": 48,
+  "hidden_times": [
+    2,
+    3,
+    5,
+    8,
+    16,
+    32,
+    48
+  ],
+  "shell_metric": "toroidal Manhattan L1 distance from perturbed site",
+  "shells": [
+    0,
+    1,
+    2,
+    3,
+    "4+"
+  ],
+  "original_logit_threshold": ">0",
+  "orthogonal_logit_abs_tolerance": 1e-05,
+  "P_logit_abs_tolerance": 1e-05,
+  "first_missing": -1,
+  "first_missing_never_imputed": true,
+  "paired_unit": "organism",
+  "signs_separate": true,
+  "figures": "all organism means; no selected best cases",
+  "gpu_uuid": "GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4",
+  "training": false,
+  "refit_PCA": false,
+  "extra_conditions": false,
+  "stop_after_report": true
+}

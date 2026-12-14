@@ -1,0 +1,213 @@
+{
+  "task": 40,
+  "created_unix": 1796057256.0421972,
+  "sources": {
+    "20_Frozen_Robustness_From_Scratch/runs/R1/best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/roots.npz": "8b1605c1393434ef2bd21db256e865e83be62f895f36c9b056f7d81a4efd4ed9",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_jacobian.npz": "cb725e8dfc7c12e65852b18552f41a8c241d45fea6b6bec14a8554e9b62033e3",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_arnoldi128.npz": "ffa419529c9626f0ead7b7350981b5a2e3e08adce801b3dd5220fb5c6aa45f0e",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_dense.npz": "d148af407a622fed7a225bdca0a5a2e73a3d581914719dc89443e2b29b8bde07",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_blocks.npz": "4a24b655bc006e659dd72bfaba91183eb0867c7df1fc7fe8b6e3a16b78ba9156",
+    "35_Fixed_Point_Verification_and_Spectral_Stability/F0_relaxation.npz": "03b86fec5f68b345bcd5940f3bf25f273b7ca1627814afadc322178fb962dc7f",
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes/modes.npz": "46c8d71fef60d3f92d49e693b322b128259a965f2fe34ef3c97aaa3e8a09ae2f",
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes/units.json": "6f4eea6628a8e736890afc8f200297e7a4e30c2b68940f6382c7742d24a96668",
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes/clusters.json": "74f67183b00e8d03d76653eb7806876b038fc0a86a9acc094d3fa14cf11706f9",
+    "34_Localized_Excitations_and_Background_Competence/reconstruction64.npz": "a1b6d6a8fd8ae1ebd99b0e08badb199ae9673c13d19d1a57f67256c28b11982b",
+    "39_Repeated_Stochastic_Perturbations/plan.json": "ff70421702468b056a7c5e4e2540f74118b96585f01837ba7ec615c6667a1edb",
+    "39_Repeated_Stochastic_Perturbations/selection.json": "9263abc349dd0cf3df2adc1f9ad05bcf8c60a250c550430d1f940ed91bcda0c0",
+    "39_Repeated_Stochastic_Perturbations/summary.json": "bb0a4df89231e66e8642e495ba2f10630bff9b37a7fc0b1780f4a538866a1aae"
+  },
+  "previous_manifests": {
+    "13_Tissue_Polarity_Regularization": "ad2d771bb3668b1b811f1f10b6e76797da98b44a441fdd4d6634e26280c17d31",
+    "17_Long_Window_Frozen_Robustness": "d8b593225f19df0f68d0a154df822a9415ac8e73cd5d32ba77e000193a1ab21c",
+    "18_Frozen_Robustness_Continuation": "9f1bb0ba5861ad104a7c42921c3e45e730178e72662743fa80b594a4fd6d1cd7",
+    "19_Frozen_Robustness_10deg": "d9c43fa0a79ad4dfe5bb815d21b06f61cabe94efc518f01cc7c413f8b8cedc0b",
+    "20_Frozen_Robustness_From_Scratch": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7",
+    "21_Frozen_Robustness_J": "e45ffa3d6089be392bd2ab02768247186160e3ae8de79188adccd08044fe4385",
+    "22_Relative_Position_Probes": "c5c9511a9eca8315d9ab655f888d07ba24c258125e3f8035f8741776a49b8212",
+    "23_Position_Probe_Followup": "c4b2f2cf9892bb2eb3878292fcbd3e6c61edd77370cc005b7cd79fa2961c207b",
+    "24_F_Activation_Timing": "454493c57f635e9d0def48c45cb376b98016587c22cccaf3ef523dc8a2973385",
+    "25_Hidden_Morphogenetic_Fields": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5",
+    "26_PCA_Causal_Interventions": "001e5d76951635fd8808bec8a9f3216749cf2f464544ee83cfc7b14e18b712f1",
+    "27_Early_PCA_Morphogenesis": "1f2e4c3394c72346932e8bafad2110afc931ccd065213e285150c74fcd1525c7",
+    "28_Hidden_Individuality": "8747bba21d4a4d913b820c83edd8e647fe93d39a20e9396b9179f5f3ab45428e",
+    "29_Local_Cell_Attractors": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182",
+    "30_Collective_Stabilization_D": "d103ca92978b24d6d6af59d27b09765ebba1ff4e9ce93e4c46cb29c2e6580bb5",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging": "100d17cdaa83d8f3d985af36a121310713b6347f611225adc2386d3d814f1512",
+    "32_Late_Fixed_Points_and_Collective_Stabilization": "40dc144db0f652d56d565d473613db9bcf358b57599762ddd203f75483c825cd",
+    "33_Seedless_Background_and_Seed_Propagation": "4b277263121af159336f8d21ecc633683de33b592e8f35969e33f4aaa5177c6a",
+    "34_Localized_Excitations_and_Background_Competence": "d00c866332fe9c48cdfcc23016e26e21796b6aa519b8f20aba6e7657be09f15c",
+    "35_Fixed_Point_Verification_and_Spectral_Stability": "745754a6d60129f93225c39688b92c2cdae2cccba7c92bf7f8c34ef6f41fbd33",
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes": "e1c6e35ddbc2cebf676037ce4e57155512a65130c5a533ae545ced397881825d",
+    "37_Morphogenetic_Basin_Boundary": "ebf5df8abfb84021af890f975ee3de5fa75b04e5296a9d7a75806dc3c21c3dbf",
+    "38_Seedless_Morphogenesis_and_Attractor_Discovery": "41ebae5855af804f1eab85a9e7e4585bc062f883069f0946e84e67bc1bf270f5",
+    "39_Repeated_Stochastic_Perturbations": "e34db309af3c362244a3ca1846247ee19b07f14e5bd368aad64931ea8d44156e"
+  },
+  "A": {
+    "primary": "all11 algebraic eigenvalues modulus>=.98;9 real units",
+    "secondary": "all45 above rho(W)",
+    "left_solver": {
+      "k": 64,
+      "ncv": 180,
+      "tol": 1e-12,
+      "maxiter": 12000,
+      "seed": 400000,
+      "wall_limit_seconds": 240
+    },
+    "matching_tolerance": 1e-08,
+    "conditioning_limit": 100000000.0,
+    "identity_tolerance": 1e-07,
+    "near_cluster_gap": 1e-05,
+    "solve": "QR right/left real invariant bases; stable solve for low-rank oblique projector, no denseP",
+    "fallback": "orthogonal geometric overlap only if oblique audit fails",
+    "archive_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "reconstruct": {
+      "precision": "float64",
+      "device": "CPU2threads",
+      "branches": "both original8 NO_SEED/SEED, batch16",
+      "horizon": 1024,
+      "save": "summary histories and predetermined selected states only",
+      "checkpoint_matching_RMS": 1e-09
+    },
+    "linear_validity": {
+      "primary_E": 0.01,
+      "secondary_E": 0.05,
+      "minimum_resolvable_samples": 8,
+      "definition": "first post-formation time after which every remaining resolvable E satisfies tolerance",
+      "floor": "max(1e-13,100*maximum F0 unperturbed-control RMS or outgoing-stepRMS)"
+    },
+    "prediction_starts": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "prediction_horizons": [
+      1,
+      8,
+      32,
+      64,
+      128
+    ],
+    "spatial_times": [
+      32,
+      128,
+      512
+    ]
+  },
+  "B": {
+    "readout_horizons": [
+      0,
+      1,
+      8,
+      32
+    ],
+    "readout_method": "full-cell maps by adjoint propagation of blockC;64/128 omitted by fixed budget",
+    "susceptibility": "norm(PBi)_F^2/16 using low-rank factors, separately from right output leverage",
+    "directions": 8,
+    "direction_seed": 400002,
+    "normalization": "16D L2unit directions; pulse amplitude a*4 so cell-component RMS=a",
+    "amplitudes": [
+      0.1,
+      0.5,
+      1,
+      2
+    ],
+    "horizon": 1024,
+    "selection_by_runtime_only": {
+      "pilot": "original float64G only, fixed64steps, batches16/32/64/128, measureGPU1 if free elseCPU; pilots inspect no biological outcomes",
+      "budget_seconds": 1500,
+      "safety_factor": 1.5,
+      "priority": [
+        {
+          "amplitudes": [
+            0.1,
+            0.5,
+            1,
+            2
+          ],
+          "directions": 8
+        },
+        {
+          "amplitudes": [
+            1,
+            2
+          ],
+          "directions": 8
+        },
+        {
+          "amplitudes": [
+            1,
+            2
+          ],
+          "directions": 4
+        }
+      ],
+      "if_none": "skipB2 with runtime estimate; completeA/B1"
+    },
+    "small_signal": {
+      "amplitude": 1e-05,
+      "sites": [
+        0,
+        20,
+        231,
+        552
+      ],
+      "directions": [
+        0,
+        1
+      ]
+    },
+    "extension": {
+      "horizon": 4096,
+      "rule": "first lexicographic unresolved trial per3 siteclasses and2 tested amplitude strata, max6; not all finite nonreturns extended"
+    },
+    "return_criterion": "RMS<=1e-10 and maxcomponent<=1e-8 for32 consecutive updates",
+    "phenotype": "all576bits exactlytarget atstrictlogit>0; no damage separate from regeneration",
+    "statistics": "descriptive Spearman, no naive cell/direction pvalues, no independent-cell confidence intervals"
+  },
+  "C": {
+    "conditional": "reliable primary projector, measurable slow activity and remaining runtime; prioritize6 first damaged/recovering cases per siteclass and maxD1/>=2 severity stratum",
+    "max_cases": 6,
+    "intervention_times": [
+      0,
+      512
+    ],
+    "horizon": 2048,
+    "alphas": [
+      0,
+      0.5,
+      1
+    ],
+    "controls_per_kind": 2,
+    "control_seed": 400100,
+    "controls": [
+      "normmatched random",
+      "per-cell-norm spatial-support matched",
+      "complementary invariant (I-P) direction"
+    ],
+    "replay": "selected originalB batches at unchanged precision/batchsize, match saved histories, no new random realizations",
+    "if_no_damage": "restrict to microscopic relaxation: IDs0,1 atdevelopmentt128,256,512",
+    "budget_seconds": 400
+  },
+  "resources": {
+    "total_compute_seconds": 3600,
+    "output_target_MiB": 1024,
+    "output_hard_MiB": 2048,
+    "reserve_GiB": 5,
+    "RAM_max_GiB": 6,
+    "threads": 2,
+    "bounded_batch_max": 128
+  },
+  "stop": "AfterTask40. No manuscript changes, oldsource changes, training, new dense eigendecomposition or automatic followup."
+}

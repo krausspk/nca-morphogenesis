@@ -1,0 +1,108 @@
+{
+  "seed_ready": false,
+  "seed_validation": {
+    "mode": "seed",
+    "samples": 64,
+    "seed": 186410,
+    "steps": 48,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 0.34749525785446167,
+    "window_mean_soft_iou": 0.38181206583976746,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.28219130635261536
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.34903740882873535
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.3860536217689514
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.40060338377952576
+      }
+    },
+    "endpoint_exact_rotation_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "endpoint_exact_position_counts": {},
+    "update": 3800,
+    "last_loss": 0.15437522530555725,
+    "elapsed_seconds": 107.8848123330099
+  },
+  "seed_test": {
+    "mode": "seed",
+    "samples": 256,
+    "seed": 186510,
+    "steps": 256,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 0.34005817770957947,
+    "window_mean_soft_iou": 0.37465259432792664,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.27515649795532227
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.3416118621826172
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.37981829047203064
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.39158719778060913
+      },
+      "64": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.3593464195728302
+      },
+      "96": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.27325165271759033
+      },
+      "128": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.21946454048156738
+      },
+      "256": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.1577494740486145
+      }
+    },
+    "endpoint_exact_rotation_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "endpoint_exact_position_counts": {}
+  }
+}

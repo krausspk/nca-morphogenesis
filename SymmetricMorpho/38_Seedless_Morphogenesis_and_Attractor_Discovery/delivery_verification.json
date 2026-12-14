@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scientific_audit_passed": true,
+  "old_manifest_entries_audited": 1336,
+  "screen_starts": 1120,
+  "confirmed_replays": 48,
+  "mask_classes": 109,
+  "all_archives_CRC_checked": 21,
+  "frozen_scientific_code_and_array_hashes_checked": true,
+  "figure_data_and_code_linkage_checked": true,
+  "all_report_links_and_script_syntax_checked": true,
+  "figure_sets_checked": 9,
+  "output_MiB": 131.8942699432373,
+  "simulation_restarted_after_interruption": false
+}

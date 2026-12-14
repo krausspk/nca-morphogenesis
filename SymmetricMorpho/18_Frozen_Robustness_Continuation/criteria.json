@@ -1,0 +1,78 @@
+{
+  "source_sha256": "40a9062d3285f9185dd3f5dd14fb090dd493eba7a13d90efb67a94ff40564554",
+  "eligibility": "source0 always candidate; new checkpoints require formed48=32 and continuous_to128=32 at sigma0",
+  "ranking": [
+    "continuous5",
+    "continuous10",
+    "formed48_5",
+    "formed48_10",
+    "earlier_update"
+  ],
+  "phase1_updates": 200,
+  "phase2_max_updates": 200,
+  "phase1_mixture": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "phase2_mixture": [
+    0.2,
+    0.4,
+    0.4
+  ],
+  "sigma_train_degrees": [
+    0,
+    5,
+    10
+  ],
+  "phase2_gate": "Some new eligible checkpoint: cont5 >= source5+2 OR (cont5 >= source5 AND cont10 >= source10+3); additionally last200 cont0 >=28. No other model or test data used.",
+  "validation_updates": [
+    0,
+    100,
+    200,
+    300,
+    400
+  ],
+  "validation_samples": 32,
+  "validation_sigmas": [
+    0,
+    5,
+    10
+  ],
+  "test_seed": 185740,
+  "validation_seed": 185730,
+  "train_seed": 185720,
+  "test_samples": 64,
+  "test_sigmas": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "test_horizon": 256,
+  "train_horizon": 128,
+  "early_times": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late_times": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "loss_weights": [
+    0.5,
+    0.5
+  ],
+  "lr": 0.0001,
+  "clip": 1,
+  "batch": 8,
+  "max_seconds_per_update": 0.5,
+  "max_gpu_allocated_mib": 9216,
+  "optional_original_B_test": false
+}

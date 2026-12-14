@@ -1,0 +1,12 @@
+{
+  "user_authorized_one_restart": true,
+  "user_answer_verbatim": "Einmaligen Neustart freigeben",
+  "reason": "Attempt1 failed in Replay torch.cat because singleton neighbor condition axis was not expanded to13 central branches. FULL reached64 but had not been saved. No numerical outcome summaries were inspected.",
+  "fix": "Expand fixed neighbor gradient tensors to the central h shape before concatenation. Save FULL arrays before Replay starts.",
+  "original_protocol_preserved": true,
+  "first_attempt_preserved_in": "attempt1",
+  "max_additional_attempts": 1,
+  "conditions_organisms_doses_horizon_unchanged": true,
+  "no_automatic_further_restart": true,
+  "scientific_budget_disclosure": "Attempt1 already computed8 full controls and96 full pulses to64; these were lost on process exit. The user-approved restart repeats those trajectories and computes the planned Replay experiment. Both attempts are disclosed."
+}

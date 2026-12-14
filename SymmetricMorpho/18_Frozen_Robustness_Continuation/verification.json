@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "source_and_checkpoint_hashes": true,
+  "predeclared_selection": true,
+  "fresh_adam_step0": true,
+  "phase2_from_end200_adam_rng_bitwise_restored": true,
+  "optimizer_updates": 400,
+  "paired_inputs": true,
+  "individual_metrics_recounted": true,
+  "frozen_angle_output_row_unchanged": true,
+  "selection_before_test": true
+}

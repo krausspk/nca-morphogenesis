@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "test_runs_checked": 7,
+  "validation_checkpoints_checked": 287,
+  "full_error_times0_to256": true,
+  "checkpoint_selection_independently_recomputed": true,
+  "parameters_checked": {
+    "16": 5282,
+    "4": 1418,
+    "2": 774,
+    "1": 452
+  },
+  "continuation_start_checkpoint_exact": true,
+  "expected_result_table_matches": true,
+  "discrepancies": [
+    "1D R2 checkpoint supplied as unspecified in brief: verified500"
+  ],
+  "technical_limit": "Current server CUDA driver/library mismatch prevents regenerating original GPU random fields; no model evolution or optimization executed"
+}

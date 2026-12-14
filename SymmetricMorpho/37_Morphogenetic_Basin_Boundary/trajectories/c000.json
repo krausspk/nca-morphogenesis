@@ -1,0 +1,67 @@
+{
+  "alpha": 0.0,
+  "outcome": "W",
+  "shift": null,
+  "horizon": 31,
+  "sensitivity": {
+    "loose": [
+      "W"
+    ],
+    "primary": [
+      "W"
+    ],
+    "strict": [
+      "W"
+    ]
+  },
+  "first_persistent_mask": {
+    "W": 0,
+    "F0": null
+  },
+  "initial": {
+    "rms_W": 0.0,
+    "rms_F0": 0.9671970742792427,
+    "hamming_W": 0,
+    "hamming_F0": 20,
+    "minimum_absolute_logit": 11.90365549286554,
+    "interpolation_max_error": 0.0
+  },
+  "final": {
+    "rms_W": 1.0960500745088062e-14,
+    "rms_F0": 0.9671970742792421,
+    "inf_W": 3.452793606584237e-14,
+    "inf_F0": 5.96554561616631,
+    "hamming_W": 0.0,
+    "hamming_F0": 20.0,
+    "step_rms": 1.2412670766236366e-16,
+    "margin_W": 11.90365549286553,
+    "margin_F0": -11.90365549286553,
+    "min_abs_logit": 11.90365549286553,
+    "mask_changes": 0.0,
+    "step_inf": 4.440892098500626e-16
+  },
+  "last512": {
+    "mask_changes": 0,
+    "exact_mask_period_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "step_rms_min": 1.2412670766236366e-16,
+    "step_rms_max": 2.0733247781937857e-15
+  },
+  "stationary_candidate": false,
+  "id": "c000"
+}

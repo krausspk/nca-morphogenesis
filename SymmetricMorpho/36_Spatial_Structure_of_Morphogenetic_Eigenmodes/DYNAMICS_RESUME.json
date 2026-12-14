@@ -1,0 +1,5 @@
+{
+  "reason": "Cancellation in initial direction comparison; actual initialstates bitwise identical, compare generator direction directly",
+  "code_sha256": "fc6b0b84865b0e57a05d2216f98230a5a39954220c3a68705794a7bd8653f8ca",
+  "no_new_dynamics_started_before_failure": true
+}

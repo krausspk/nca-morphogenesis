@@ -1,0 +1,156 @@
+TASK 25 — Die verborgenen morphogenetischen Felder: erste PCA- und Readout-Analyse
+================================================================================
+
+ZIEL
+----
+Rein beobachtender, begrenzter Reverse-Engineering-Pilot am erfolgreichen F-R1-
+NCA. Untersuche die räumlich-zeitliche Dynamik der 16 gekoppelten h-Felder
+während der F-Bildung (t=0...48). Erzeuge EINE gemeinsame PCA-Basis und stelle
+PC-Felder als zeitabhängige, seedrelative Karten dar. Verknüpfe ihre Beiträge
+EXAKT mit dem linearen Schwarz/Weiß-Readout und mit der aus Task24 bekannten
+Schwärzungsreihenfolge. Untersuche anschließend explorativ, ob ausgewählte
+Zellregionen unterschiedliche lokale Unterräume benutzen.
+
+Dies ist KEIN Training und KEIN Eingriff ins NCA; PCA ist eine lineare
+Beobachtertransformation, kein Beweis für eine dynamisch kausale Mode.
+
+Neuer Ordner:
+  /home/claus/projects/SymmetricMorpho/25_Hidden_Morphogenetic_Fields
+Task1–24 und alle vorhandenen Checkpoints unverändert lassen.
+
+QUELLE UND GEOMETRIE
+-------------------
+- Nur Task20/runs/R1/best.pt (F, Update 2500), SHA256:
+  09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc
+- SteerableNCA('B'), 24x24-Torus, h in R^16, theta ausnahmslos
+  bitgenau eingefroren. Originale model.py, protocol.py, targets.py verwenden,
+  Checkpointhash und Parametergleichheit vor/nachher prüfen.
+- Gleiche Seedkonvention wie Task24: u nach rechts, v nach oben; Seed=(0,0),
+  Zelle (0,+1) ist die erste schwarze F-Zelle. Die Seedzelle ist Hintergrund.
+  Zielmaske hat 20 Pixel; Schwarz genau bei logit > 0.
+- Fuer den Hauptpilot nur phi=0 Grad, sigma_theta=0 Grad; das hält die
+  PCA-Raumorientierung klar und reduziert Kosten. Eine optionale kleine
+  sigma=10-Grad-Kontrolle ist ausdrücklich NICHT Teil dieses Tasks.
+- Nutze canonical_indices aus dem geprüften Protokoll zur seedrelativen
+  Ausrichtung, NICHT PCA je Organismus oder Zeitpunkt getrennt fitten.
+
+DATENSAMMLUNG — KURZ
+--------------------
+- 32 neue unabhängige Organismen, feste dokumentierte RNG-Seeds, disjunkt
+  zu bisherigen Tasks. Original-h-Initialisierung (SD=0.05, Seedmarker +2
+  auf h-Kanälen 0...3), zufällige Seedposition; theta=0 fest.
+- Nur deterministische Inferenz bis t=48, inklusive t=0; alle 49
+  vollständigen h-Gitter [24,24,16] und Logits sichern; keine langen
+  Rollouts, kein Sampling aus nachträglich ausgewählten Erfolgsfällen.
+- An genau diesen Daten die binären Erstaktivierungen der 20 F-Pixel
+  bestimmen und die zentrale Task24-Beobachtung (0,+1 zuerst, typischerweise
+  t=2) prüfen und eventuelle Abweichungen transparent berichten.
+- Train/Test-Split für PCA-Darstellung: erste 24 Organismen zur Definition
+  der PCA-Basis, weitere 8 zur unveränderten Anwendung/Illustration.
+  Dieser Split dient Generalisierung der BILDBASIS, nicht einer
+  prädiktiven Modellbewertung. Organismen niemals zwischen Splits mischen.
+- PCA-Datensätze und Karten auf lokales Fenster u,v in [-6,+6]
+  (169 Zellen) begrenzen, damit der ferne Hintergrund nicht dominiert.
+  Für Berichte separat 20 F-Pixel und übrige 149 lokale Hintergrundzellen.
+
+A: GLOBALE PCA
+--------------
+- Eine einzige, zeitübergreifende PCA für die h-Vektoren ALLER 169 lokalen
+  Zellen, Zeiten t=0...48 und 24 Fit-Organismen. Jede beobachtete 16D-Zelle
+  zählt gleich; über alle Beobachtungen einen einzigen globalen
+  16D-Mittelwert mu bilden und die Kovarianz diagonalieren (z.B. np.linalg.eigh
+  an 16x16-Matrix, keine große Datenmatrix/SVD erforderlich).
+- NICHT individuell pro Zelle, Organismus, Zeitpunkt oder Feld normieren;
+  für diese Hauptanalyse nur global zentrieren. Eigenvektoren nach fallenden
+  Eigenwerten sortieren, PC-Vorzeichen deterministisch festlegen (größter
+  Betrag einer Ladung positiv), Eigenwerte/Varianzanteile und kumulative
+  Varianz sowie Participation Ratio berichten. Numerische Degenerationen
+  der Eigenwerte transparent kennzeichnen.
+- Hauptbasis aus 24 Organismen festschreiben; auf 8 gehaltene Organismen
+  ohne erneutes Fit anwenden. Alle 16 PC-Felder z_a(u,v,t) speichern, aber
+  Karten hauptsächlich für PC1–PC4 zeigen.
+- Für die zentrale Darstellung t={0,1,2,3,5,8,12,16,24,32,48} wählen.
+  Je PC einen sinnvollen GEMEINSAMEN, um null zentrierten Wertebereich über
+  alle gezeigten Zeiten nutzen, keine unabhängige Autoskalierung je Panel.
+  Zeige mittlere Karten über Testorganismen sowie optional ein vorab fixiertes
+  Beispiel (Test-ID 0); nicht nach visueller Schönheit auswählen.
+- Mindestens ein Zeitstreifen/Film-Ersatz als Figure: PC1–PC4 x gewählte
+  Zeiten; 13x13-Raster, F-Umriss und Seed als nur visuelle Overlays.
+  Kein Bildgenerator und keine Animation notwendig.
+
+B: READOUT-PARALLELER ANTEIL UND EXAKTE PC-BEITRAEGE
+---------------------------------------------------
+- Lese den unveränderten Readout w in R^16 und Bias b. Definiere
+    z_a = e_a^T (h - mu),  a_a = w^T e_a,
+    b_eff = b + w^T mu,
+    logit = b_eff + SUM_{a=1}^{16} a_a*z_a.
+  Prüfe numerisch, dass die Summe aller 16 Beiträge den Original-Logit
+  bis auf Gleitkomma-Rundung reproduziert (auch auf Testorganismen).
+- Wichtig: Die Beiträge a_a*z_a sind VORZEICHENBEHAFTET, nicht einfach
+  Eigenwerte oder Varianzanteile. Berichte Varianzanteil und readout-
+  gerichtete Ladung jeder PC SEPARAT.
+- Ergänzend e_parallel=w/||w||: Darstellung von
+    q_parallel=(w/||w||)^T h,
+    logit=b+||w|| q_parallel,
+  und falls nützlich die Norm des orthogonalen Anteils ||h - q_parallel e_parallel||.
+  Dies ist eine klare, PCA-unabhängige Kontrolle der sichtbaren Dynamik.
+- Für ALLE 20 F-Pixel auf Testorganismen: logit(t), einzelne PC-Beiträge,
+  first_on. Berichte bei t=first_on-1 und first_on die wichtigsten
+  positiven/negativen Beiträge; vergleiche die Zelle (0,+1) gezielt mit
+  Seed, unten, links, rechts bei t=0,1,2,3.
+- Erstelle eine gut lesbare Figure mit Logit-Verläufen für die erste
+  Zelle und ihre vier Nachbarn (t=0...8) sowie den wichtigsten PC-
+  Beiträgen zur Logitänderung von t=1 auf t=2. Vorsicht bei Baseline b_eff:
+  konstante Baseline separat darstellen; Änderungen der Beiträge summieren
+  sich zur Änderung des Logits. PC-Beiträge erklären eine algebraische
+  Zerlegung, NICHT automatisch die kausale Entstehung einer Komponente.
+- Optional kompakte 20-Pixel-Tabelle: erste Schwarzzeit, dominante
+  signed PC-Beiträge beim Crossing, ohne ein Ranking kausaler PCs zu
+  behaupten. Statistiken zunächst pro Organismus, dann ueber Organismen.
+
+C: LOKALE UNTERAEUME (EXPLORATIV, KLEINES BUDGET)
+-------------------------------------------------
+- Nutze DIESELBEN 16D-h-Daten, ohne neue Rollouts. Vergleiche vorab
+  definierte disjunkte relative Zellregionen: (i) die ersten F-Pixel
+  des mittleren Balkens inklusive (0,+1), (ii) restlicher mittlerer
+  Balken, (iii) oberer Balken und senkrechter Stamm ohne doppelte
+  Zählung, (iv) lokale Hintergrundzellen. Dokumentiere die exakten
+  Koordinaten und Nenner. Alternativ klare disjunkte anatomische
+  Teilbereiche des F, falls obige Aufteilung geometrisch degeneriert;
+  vor Auswertung fixieren.
+- Pro Region Kovarianz über h aller zugehörigen Zellen, Zeiten und
+  Fitorganismen; Eigenwertspektrum, Participation Ratio, erste 2–3
+  Unterraumachsen. Die Variation über Zeit und die Variation zwischen
+  Organismen bei festgehaltenen Zellkoordinaten wenn möglich getrennt
+  berechnen und klar benennen; nicht in einer einzigen Dimensionsaussage
+  verschmelzen.
+- Vergleiche Subraum-Überlappung mittels singular values/principal angles
+  für festes k=2 (und optional k=3), sofern genügend effektive Varianz.
+  Nicht nur rohe Einzelkanäle vergleichen; Vorzeichen und beinahe
+  entartete Eigenrichtungen begrenzen Interpretierbarkeit.
+- Eine kleine Vergleichsgrafik oder Tabelle genügt. Eine große
+  per-Zell-PCA-Karte mit 169 Fits ist nicht vorgesehen.
+
+AUSGABEN UND KONTROLLEN
+----------------------
+- ERGEBNISSE.md mit: (1) wie viel 16D-Varianz decken erste PCs ab?
+  (2) welche räumlich-zeitlichen Strukturen zeigen die Felder?
+  (3) lässt sich die Schwärzungsreihenfolge mittels der exakten
+  PC-Readout-Zerlegung nachvollziehen? (4) wie unterschiedlich sind
+  regionale Unterräume? (5) welche kausalen Fragen bleiben offen?
+- README.md (Seeds, Geometrie, Sampling, PCA-Konvention, Definition der
+  lokalen Regionen, Reproduktionsbefehle), audit.json, results.json,
+  eigenvalues.tsv, readout_pc.tsv, first_crossings.tsv, local_subspaces.tsv,
+  PCA-Basis+Mittelwert als npz, Karten+Zeitreihen als komprimierte npz.
+- Maximal 3 Figuren: (1) PC1–4-Karten über Zeit, (2) frühe Logit- und
+  PC-Beitragskurven, (3) Varianzspektren und regionale Subräume.
+- Prüfe numerische Wiederherstellung von h aus allen 16 PCs und des
+  Logits aus allen 16 Beiträgen, seedrelative Maskenkonvention,
+  theta-Konstanz, NCA-Gewichtshash und Datenvollständigkeit.
+- Benenne explizit: PCA-Varianz != readout-Wichtigkeit != kausale
+  Bedeutung. Niedrige Varianz kann readout- oder dynamisch wichtig sein.
+- Budget: exakt 32 NCA-Rollouts bis t=48, KEIN Training des NCA, KEINE
+  neuen Probes/MLPs, KEINE Intervention, KEINE Hyperparametersuche.
+  PCA/Kovarianz ist klein (16x16); lokale Fits nur für wenige Regionen.
+- Bei Fehlern dokumentiert stoppen, nicht auf zusätzliche Kohorten oder
+  längere Horizonte ausweichen. Nach Bericht vollständig STOPP.

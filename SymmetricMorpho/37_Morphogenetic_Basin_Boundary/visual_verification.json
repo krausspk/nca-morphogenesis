@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "layouts": {
+    "A": {
+      "dimensions_px": [
+        2551,
+        2622
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "png_sha256": "a99ed7ca1758815320efc44964098692e6d6fdda84c07e5f44ec16cac334ac82",
+      "pdf_sha256": "f0528b777139d94eac64c2f7efb34e196e2d652a187879ffc624546a2c17da3e",
+      "svg_sha256": "1d6cf965c452961119e1c4594f5e3f669b299aeb6d03712de40039c39d0d1520"
+    },
+    "B": {
+      "dimensions_px": [
+        2551,
+        2763
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "png_sha256": "bc918afd13f65cdd238f93a2fc551a0aca7952cabbe41195073bc89287623ae7",
+      "pdf_sha256": "d6ae0a584850eff1ec0447418970153c441923b1aa7f46bd7e355ab1c430df95",
+      "svg_sha256": "b1fd77829ec73269218a55bf69726ea9e6e0220f3fa71745c58e0af63153e9e3"
+    }
+  },
+  "full_resolution_inspection": true,
+  "manuscript_scale_inspection": "661px width per layout, equivalent to 175mm at96dpi",
+  "supplement_inspected": true,
+  "corrections": [
+    "separated scan xlabel and pair title",
+    "reduced scan marker size to preserve gaps",
+    "moved supplemental header away from panel titles"
+  ],
+  "recommendation": "B; quantitative-first, candid about intermediate stationary outcomes"
+}

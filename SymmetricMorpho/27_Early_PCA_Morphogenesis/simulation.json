@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "organisms": 32,
+  "max_time": 6,
+  "theta_all_steps_bitwise": true,
+  "nca_weights_bitwise_unchanged": true,
+  "unique_h0": 32,
+  "raw_sha256": "ef11d2b9c4e2d50f965a16654e70e768d7d95a8083becd135ce2a789f51b33a7",
+  "plan_sha256": "dc2abf9ec4c96966020ecef135d37adc84d77926073f6e3247eb3832e7850ca9",
+  "elapsed_seconds": 0.9740351799991913
+}

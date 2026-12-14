@@ -1,0 +1,477 @@
+[
+  {
+    "id": "U00",
+    "members": [
+      0
+    ],
+    "representative": 0,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      9.469723065636205e-13
+    ]
+  },
+  {
+    "id": "U01",
+    "members": [
+      1
+    ],
+    "representative": 1,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      3.592994992174184e-11
+    ]
+  },
+  {
+    "id": "U02",
+    "members": [
+      2,
+      3
+    ],
+    "representative": 3,
+    "kind": "complex_pair",
+    "primary": true,
+    "real_rank": 2,
+    "principal_angles": [
+      1.2121162707012187e-12,
+      7.407397838763726e-13
+    ]
+  },
+  {
+    "id": "U03",
+    "members": [
+      4
+    ],
+    "representative": 4,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      2.93913050068667e-11
+    ]
+  },
+  {
+    "id": "U04",
+    "members": [
+      5
+    ],
+    "representative": 5,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      1.718322136245453e-11
+    ]
+  },
+  {
+    "id": "U05",
+    "members": [
+      6,
+      7
+    ],
+    "representative": 7,
+    "kind": "complex_pair",
+    "primary": true,
+    "real_rank": 2,
+    "principal_angles": [
+      3.180872365055563e-11,
+      5.430104983132674e-12
+    ]
+  },
+  {
+    "id": "U06",
+    "members": [
+      8
+    ],
+    "representative": 8,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      3.306997661462619e-11
+    ]
+  },
+  {
+    "id": "U07",
+    "members": [
+      9
+    ],
+    "representative": 9,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      3.140677132337217e-11
+    ]
+  },
+  {
+    "id": "U08",
+    "members": [
+      10
+    ],
+    "representative": 10,
+    "kind": "real",
+    "primary": true,
+    "real_rank": 1,
+    "principal_angles": [
+      9.683345390757129e-12
+    ]
+  },
+  {
+    "id": "U09",
+    "members": [
+      11
+    ],
+    "representative": 11,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      7.140637524801853e-12
+    ]
+  },
+  {
+    "id": "U10",
+    "members": [
+      12
+    ],
+    "representative": 12,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      2.5728974091315396e-11
+    ]
+  },
+  {
+    "id": "U11",
+    "members": [
+      13,
+      14
+    ],
+    "representative": 14,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      8.727600254844743e-12,
+      1.0074949560729236e-12
+    ]
+  },
+  {
+    "id": "U12",
+    "members": [
+      15,
+      16
+    ],
+    "representative": 16,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      1.7869199251489837e-11,
+      1.5424741359570569e-12
+    ]
+  },
+  {
+    "id": "U13",
+    "members": [
+      17
+    ],
+    "representative": 17,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.0243734434308153e-11
+    ]
+  },
+  {
+    "id": "U14",
+    "members": [
+      18,
+      19
+    ],
+    "representative": 19,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      2.3254075897778697e-12,
+      1.7230842877485674e-12
+    ]
+  },
+  {
+    "id": "U15",
+    "members": [
+      20
+    ],
+    "representative": 20,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      3.372555771682043e-10
+    ]
+  },
+  {
+    "id": "U16",
+    "members": [
+      21
+    ],
+    "representative": 21,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      5.020264496736827e-11
+    ]
+  },
+  {
+    "id": "U17",
+    "members": [
+      22
+    ],
+    "representative": 22,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.8710643244041534e-11
+    ]
+  },
+  {
+    "id": "U18",
+    "members": [
+      23,
+      24
+    ],
+    "representative": 24,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      1.046585498547136e-12,
+      6.720666575882072e-13
+    ]
+  },
+  {
+    "id": "U19",
+    "members": [
+      25
+    ],
+    "representative": 25,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      6.877566699371758e-12
+    ]
+  },
+  {
+    "id": "U20",
+    "members": [
+      26,
+      27
+    ],
+    "representative": 27,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      5.46623194125467e-13,
+      1.655484047838446e-13
+    ]
+  },
+  {
+    "id": "U21",
+    "members": [
+      28
+    ],
+    "representative": 28,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      7.371142245996156e-12
+    ]
+  },
+  {
+    "id": "U22",
+    "members": [
+      29
+    ],
+    "representative": 29,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      8.192975903255786e-11
+    ]
+  },
+  {
+    "id": "U23",
+    "members": [
+      30,
+      31
+    ],
+    "representative": 30,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      5.740849184854937e-12,
+      2.4535362031383878e-12
+    ]
+  },
+  {
+    "id": "U24",
+    "members": [
+      32
+    ],
+    "representative": 32,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.2774227732202372e-10
+    ]
+  },
+  {
+    "id": "U25",
+    "members": [
+      33
+    ],
+    "representative": 33,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      2.088359071067387e-11
+    ]
+  },
+  {
+    "id": "U26",
+    "members": [
+      34,
+      35
+    ],
+    "representative": 35,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      5.747828118309337e-12,
+      1.6216368997735268e-12
+    ]
+  },
+  {
+    "id": "U27",
+    "members": [
+      36
+    ],
+    "representative": 36,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.4921057461177827e-11
+    ]
+  },
+  {
+    "id": "U28",
+    "members": [
+      37
+    ],
+    "representative": 37,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.4856156612225392e-11
+    ]
+  },
+  {
+    "id": "U29",
+    "members": [
+      38
+    ],
+    "representative": 38,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      5.039152199363508e-11
+    ]
+  },
+  {
+    "id": "U30",
+    "members": [
+      39
+    ],
+    "representative": 39,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      1.1650183165022864e-11
+    ]
+  },
+  {
+    "id": "U31",
+    "members": [
+      40,
+      41
+    ],
+    "representative": 41,
+    "kind": "complex_pair",
+    "primary": false,
+    "real_rank": 2,
+    "principal_angles": [
+      1.4553780774884918e-12,
+      1.263868932301391e-12
+    ]
+  },
+  {
+    "id": "U32",
+    "members": [
+      42
+    ],
+    "representative": 42,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      6.278206794548119e-11
+    ]
+  },
+  {
+    "id": "U33",
+    "members": [
+      43
+    ],
+    "representative": 43,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      2.472678866747736e-10
+    ]
+  },
+  {
+    "id": "U34",
+    "members": [
+      44
+    ],
+    "representative": 44,
+    "kind": "real",
+    "primary": false,
+    "real_rank": 1,
+    "principal_angles": [
+      2.6007531158423068e-11
+    ]
+  }
+]

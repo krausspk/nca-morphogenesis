@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "training_source": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\SymmetricMorpho\\20_Frozen_Robustness_From_Scratch\\targets.py",
+  "training_source_sha256": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8",
+  "training_anchor": "Subtract(4,4) from zero-based8x8glyph indices; this referencecell isnot theFstem andiswhite",
+  "schematic_grid_size": 12,
+  "examples": [
+    {
+      "example": 1,
+      "organizer_row_col": [
+        4,
+        10
+      ],
+      "orientation_degrees": 0,
+      "black_cells": 20,
+      "training_offsets_match": true,
+      "SVG_target_matches_training": true,
+      "periodic_wrap": [
+        "right"
+      ],
+      "organizer_reference_cell_is_white": true
+    },
+    {
+      "example": 2,
+      "organizer_row_col": [
+        1,
+        6
+      ],
+      "orientation_degrees": 90,
+      "black_cells": 20,
+      "training_offsets_match": true,
+      "SVG_target_matches_training": true,
+      "periodic_wrap": [
+        "top"
+      ],
+      "organizer_reference_cell_is_white": true
+    },
+    {
+      "example": 3,
+      "organizer_row_col": [
+        10,
+        1
+      ],
+      "orientation_degrees": 270,
+      "black_cells": 20,
+      "training_offsets_match": true,
+      "SVG_target_matches_training": true,
+      "periodic_wrap": [
+        "bottom",
+        "left"
+      ],
+      "organizer_reference_cell_is_white": true
+    }
+  ],
+  "labels": [
+    {
+      "label": "Initial",
+      "center_error_points": 0.0004405336516697389,
+      "gap_above_grid_points": 3.608188747789299
+    },
+    {
+      "label": "Target",
+      "center_error_points": 0.0004405336516697389,
+      "gap_above_grid_points": 3.608188747789299
+    }
+  ],
+  "vector_only": true
+}

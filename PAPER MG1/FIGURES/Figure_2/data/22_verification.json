@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "organism_region_metric_checks": 1536,
+  "aggregate_rows_checked": 480,
+  "saved_probes_reproduce_predictions": true,
+  "train_only_standardization": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "no_additional_NCA_rollouts": true
+}

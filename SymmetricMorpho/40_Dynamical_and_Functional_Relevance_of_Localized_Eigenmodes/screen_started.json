@@ -1,0 +1,14 @@
+{
+  "plan_sha256": "1f9f0be3d0faa429492e57b298695683b4c2b6c33960b747ba78449956f9510e",
+  "script_sha256": "7cdb0ace8c00b31569bb6635501dd17d00bd8fe4fde3045463eb641faaa7f160",
+  "time": 1796057604.3742142,
+  "selected": {
+    "amplitudes": [
+      1,
+      2
+    ],
+    "directions": 8,
+    "trials": 9216,
+    "estimated_seconds": 978.2427679896355
+  }
+}

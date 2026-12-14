@@ -1,0 +1,38 @@
+{
+  "runs": {
+    "R1": {
+      "update": 2500,
+      "total_updates": 4000,
+      "target_eligible": true,
+      "sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+      "score": [
+        1,
+        32,
+        32,
+        32,
+        32,
+        -2500,
+        0
+      ]
+    },
+    "R2": {
+      "update": 3000,
+      "total_updates": 4000,
+      "target_eligible": true,
+      "sha256": "9bfd5e4edb5b63f31244ca8e20b42ea34dad0fd4ad1b560747c1ae7e9205b56c",
+      "score": [
+        1,
+        32,
+        32,
+        32,
+        32,
+        -3000,
+        -1
+      ]
+    }
+  },
+  "preferred_by_validation": "R1",
+  "finalized_before_test": true,
+  "test_seed": 205740,
+  "test_horizon": 256
+}

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 345" width="340" height="345" font-family="Arial, Helvetica, sans-serif">
+  <rect x="156" y="10" width="28" height="28" rx="2" fill="#dce6ef" stroke="#739fc6" fill-opacity="1" />
+  <rect x="124" y="42" width="28" height="28" rx="2" fill="#dce6ef" stroke="#739fc6" fill-opacity="1" />
+  <rect x="156" y="42" width="28" height="28" rx="2" fill="#739fc6" stroke="#739fc6" fill-opacity="1" />
+  <rect x="188" y="42" width="28" height="28" rx="2" fill="#dce6ef" stroke="#739fc6" fill-opacity="1" />
+  <rect x="156" y="74" width="28" height="28" rx="2" fill="#dce6ef" stroke="#739fc6" fill-opacity="1" />
+  <path d="M170 56 L182 44 M182 44 L175 45 M182 44 L181 51" fill="none" stroke="#173f65" stroke-opacity="1" stroke-width="2" />
+  <text x="217" y="59" fill="#0d0d0d" font-size="14" text-anchor="start" opacity="1" font-family="Arial, sans-serif">Neighbors</text>
+  <path d="M170 104 V122" fill="none" stroke="#0d0d0d" stroke-opacity="0.6" stroke-width="1" />
+  <path d="M166 117 L170 122 L174 117" fill="none" stroke="#0d0d0d" stroke-opacity="1" stroke-width="1" />
+  <rect x="8" y="126" width="78" height="37" rx="3" fill="#8295a6" stroke="#8295a6" fill-opacity="0.1" />
+  <text x="47" y="141" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">State</text>
+  <text x="47" y="155" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="0.65" font-family="Arial, sans-serif">16D</text>
+  <path d="M47 163 V174 H170" fill="none" stroke="#0d0d0d" stroke-opacity="0.4" stroke-width="1" />
+  <rect x="90" y="126" width="78" height="37" rx="3" fill="#8295a6" stroke="#8295a6" fill-opacity="0.1" />
+  <text x="129" y="141" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Laplacian</text>
+  <text x="129" y="155" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="0.65" font-family="Arial, sans-serif">16D</text>
+  <path d="M129 163 V174 H170" fill="none" stroke="#0d0d0d" stroke-opacity="0.4" stroke-width="1" />
+  <rect x="172" y="126" width="78" height="37" rx="3" fill="#8295a6" stroke="#8295a6" fill-opacity="0.1" />
+  <text x="211" y="141" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Grad. along</text>
+  <text x="211" y="155" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="0.65" font-family="Arial, sans-serif">16D</text>
+  <path d="M211 163 V174 H170" fill="none" stroke="#0d0d0d" stroke-opacity="0.4" stroke-width="1" />
+  <rect x="254" y="126" width="78" height="37" rx="3" fill="#8295a6" stroke="#8295a6" fill-opacity="0.1" />
+  <text x="293" y="141" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Grad. across</text>
+  <text x="293" y="155" fill="#0d0d0d" font-size="13" text-anchor="middle" opacity="0.65" font-family="Arial, sans-serif">16D</text>
+  <path d="M293 163 V174 H170" fill="none" stroke="#0d0d0d" stroke-opacity="0.4" stroke-width="1" />
+  <path d="M170 174 V187" fill="none" stroke="#0d0d0d" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="88" y="187" width="164" height="28" rx="4" fill="#8295a6" stroke="#8295a6" fill-opacity="0.13" />
+  <text x="170" y="205" fill="#0d0d0d" font-size="14" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Perception vector (64D)</text>
+  <path d="M170 215 V231" fill="none" stroke="#0d0d0d" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="88" y="231" width="164" height="29" rx="4" fill="#739fc6" stroke="#739fc6" fill-opacity="0.21" />
+  <text x="170" y="249" fill="#0d0d0d" font-size="15" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Neural network (MLP)</text>
+  <path d="M170 260 V275" fill="none" stroke="#0d0d0d" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="88" y="275" width="164" height="29" rx="4" fill="#739fc6" stroke="#739fc6" fill-opacity="0.21" />
+  <text x="170" y="293" fill="#0d0d0d" font-size="15" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">State update (16D)</text>
+  <path d="M170 304 V319" fill="none" stroke="#0d0d0d" stroke-opacity="0.6" stroke-width="1" />
+  <rect x="103" y="320" width="134" height="24" rx="3" fill="#8295a6" stroke="#8295a6" fill-opacity="0.1" />
+  <text x="170" y="336" fill="#0d0d0d" font-size="15" text-anchor="middle" opacity="1" font-family="Arial, sans-serif">Phenotypic readout</text>
+  <rect x="245" y="324" width="16" height="16" rx="0" fill="#111111" stroke="#888888" fill-opacity="1" />
+  <rect x="264" y="324" width="16" height="16" rx="0" fill="#ffffff" stroke="#888888" fill-opacity="1" />
+</svg>

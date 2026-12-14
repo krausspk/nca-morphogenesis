@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "all115_runs_delivered": true,
+  "refined_bracket_histories_checked": true,
+  "nearest_sampled_W_F0_pair_checked": true,
+  "scientific_code_plan_and_array_hashes_checked": true,
+  "all_report_links_checked": true,
+  "syntax_indentation_checked": true,
+  "independent_scientific_audit_passed": true,
+  "previous_manifest_entries": 1053,
+  "output_MiB": 97.93179035186768
+}

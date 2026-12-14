@@ -1,0 +1,8 @@
+[
+  {
+    "stage": "preparation before plan or scientific outcomes",
+    "failure": "Path detection selected private data parent because Task35 is also stored there; Task20 checkpoint absent at derived path",
+    "recovery": "Detect full project by Task20 presence, otherwise fixed verified server project path",
+    "scientific_runs_discarded": 0
+  }
+]

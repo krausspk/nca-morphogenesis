@@ -1,0 +1,6 @@
+{
+  "seconds": 8.645314455032349,
+  "k": 64,
+  "maximum_residual": 9.394850921299903e-13,
+  "method": "sparse transpose ARPACK LM, fixed start"
+}

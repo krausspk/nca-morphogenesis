@@ -1,0 +1,9 @@
+{
+  "continue": false,
+  "replicas": 2,
+  "final_updates": 4000,
+  "reason": "B mit Seed 1 bildet bei festen Nullwinkeln ein exaktes F und erhält es in 64/64 Starts bis 512 sowie in 128/128 neuen Starts bis 4096. Damit ist die zentrale Machbarkeitsfrage innerhalb des fairen 4000-Update-Vergleichs beantwortet. Weitere 2000 Updates für alle sechs Läufe würden 12000 zusätzliche Trainingsupdates erfordern. Sie werden im rechensparsamen Protokoll ausgelassen. A/B bilden früh, C bleibt bei einem Soft-IoU von etwa 0,38 ohne vollständige Form. Beide Seeds aller Varianten behalten dasselbe 4000-Update-Budget.",
+  "long_term_training": false,
+  "optional_J": false,
+  "optional_J_reason": "Die priorisierte F-Frage ist beantwortet. Die optionale J-Replikation bleibt für einen gesonderten Auftrag offen."
+}

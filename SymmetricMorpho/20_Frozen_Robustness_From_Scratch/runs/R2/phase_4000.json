@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "updates": 4000,
+  "train_seconds": 321.91420599998673,
+  "stage_update_seconds": 162.13704973598942,
+  "stage_process_seconds": 164.62257971201325,
+  "selected_update": 3000,
+  "resume": {
+    "from_update": 2000,
+    "weights_optimizer_rng_bitwise": true,
+    "own_run_only": true
+  }
+}

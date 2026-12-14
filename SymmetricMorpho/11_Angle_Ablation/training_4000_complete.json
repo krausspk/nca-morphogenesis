@@ -1,0 +1,6 @@
+{
+  "end": 4000,
+  "replicas": 2,
+  "decision": "phase1_decision.json",
+  "next_step": "Inspect validation progress and compute before selecting another stage."
+}

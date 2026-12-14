@@ -1,0 +1,290 @@
+{
+  "seed_ready": false,
+  "seed_validation": {
+    "mode": "seed",
+    "samples": 64,
+    "seed": 186410,
+    "steps": 48,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 0.45460087060928345,
+    "window_mean_soft_iou": 0.488377183675766,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.36337363719940186
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.4594610929489136
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.4965463876724243
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.4966326951980591
+      }
+    },
+    "exact_pose_at_first_formation": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_48": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_end": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "update": 10000,
+    "last_loss": 0.13877883553504944,
+    "elapsed_seconds": 294.3076619649946
+  },
+  "seed_test": {
+    "mode": "seed",
+    "samples": 256,
+    "seed": 186610,
+    "steps": 256,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 0.442837655544281,
+    "window_mean_soft_iou": 0.47324639558792114,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.35888200998306274
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.44754165410995483
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.48050838708877563
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.48006317019462585
+      },
+      "64": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.37247639894485474
+      },
+      "96": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.36996522545814514
+      },
+      "128": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.291959673166275
+      },
+      "256": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 0.2183954119682312
+      }
+    },
+    "exact_pose_at_first_formation": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_48": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_end": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    }
+  },
+  "noise_transfer": {
+    "mode": "noise",
+    "samples": 256,
+    "seed": 186620,
+    "steps": 256,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 2.838910586433485e-05,
+    "window_mean_soft_iou": 3.053458931390196e-05,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 7.734070823062211e-05
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 3.389049743418582e-05
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 2.975480856548529e-05
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 3.0743234674446285e-05
+      },
+      "64": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 4.002187415608205e-05
+      },
+      "96": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 4.162054756307043e-05
+      },
+      "128": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 4.16211478295736e-05
+      },
+      "256": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 4.1621155105531216e-05
+      }
+    },
+    "exact_pose_at_first_formation": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_48": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_end": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    }
+  },
+  "noise_validation": {
+    "mode": "noise",
+    "samples": 64,
+    "seed": 186420,
+    "steps": 48,
+    "ever_exact": 0,
+    "median_first_exact": null,
+    "exact_fixed_pose_32_48": 0,
+    "exact_fixed_pose_32_end": 0,
+    "window_mean_min_fixed_soft_iou": 2.8424254196579568e-05,
+    "window_mean_soft_iou": 3.0489216442219913e-05,
+    "snapshots": {
+      "24": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 7.624001591466367e-05
+      },
+      "32": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 3.3738077036105096e-05
+      },
+      "40": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 2.971292815345805e-05
+      },
+      "48": {
+        "exact": 0,
+        "within_two": 0,
+        "mean_soft_iou": 3.080456372117624e-05
+      }
+    },
+    "exact_pose_at_first_formation": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_48": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    },
+    "exact_pose_at_end": {
+      "rotation_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "position_counts": {}
+    }
+  }
+}

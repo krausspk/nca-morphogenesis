@@ -1,0 +1,1142 @@
+% !TeX program = pdflatex
+% Independent supplement for Frontiers in Complex Systems.
+% Filename intentionally follows the requested spelling: suplemental.tex.
+% Compile from this directory: pdflatex suplemental.tex (twice for references).
+%
+% Official sources checked 2026-11-27:
+% https://www.frontiersin.org/journals/complex-systems/for-authors/author-guidelines
+% https://www.frontiersin.org/design/zip/Frontiers_Supplementary_Material.zip
+% The unmodified frontiers_suppmat.cls and logo1.eps are from that archive.
+%
+% Frontiers publishes supplementary material as supplied, without typesetting.
+% Keep complete captions here. Do not repeat the article title, author list,
+% affiliations or correspondence; do not enable line numbers or edit markup.
+% Supplementary image files: RGB and at least 300 dpi at their final size.
+% Keep each figure plus its caption within a page; check final-size legibility.
+% Cite supplementary figures in the main manuscript in numerical order.
+% Journal panel-label guidance uses bold (A), (B), ...; the existing project
+% convention is (a), (b), ... . Keep figure/caption markers consistent when
+% adding figures, and reconcile the panel style before journal submission.
+
+\documentclass[utf8]{frontiers_suppmat}
+\usepackage{xr-hyper}
+\usepackage{url,hyperref,microtype}
+\usepackage[onehalfspacing]{setspace}
+
+% These counters are independent of main.tex and are not reset by sections.
+% The official class supplies Figure S1, Table S1 and Equation (S1) numbering.
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\graphicspath{{./}}
+\hypersetup{hidelinks,pdftitle={Supplementary Material},pdfauthor={}}
+
+\externaldocument[main-]{main}
+
+\begin{document}
+\onecolumn
+\firstpage{1}
+\title{{\helveticaitalic{Supplementary Material}}}
+\maketitle
+
+% BEGIN ADDED SUPPLEMENTARY METHODS
+\section{Supplementary Methods}
+\label{sec:supplementary_methods}
+
+\subsection{Coordinates, measurements, and paired organizer responses}
+
+All analyses use the selected F checkpoint of the first training run,
+at optimization step 2500. Network weights, readout parameters, and the
+original update rule remain fixed. Unless angular disorder is explicitly
+tested, every cell has $\theta_i=0$. Fields are stored as
+$(\mathrm{row},\mathrm{column},\mathrm{channel})$ arrays and flattened
+with the channel index changing fastest. Organizer-relative coordinates
+are $u=\mathrm{column}$ to the right and
+$v=-\mathrm{row}$ upwards, modulo 24; reference orientations are undone
+when pooling rotated organisms. A common display translation by 12 rows
+and columns centers the periodic cut. It does not align different
+patterns by optimizing their appearance.
+
+For global fields $H,H'$, component RMS is
+$\|H-H'\|_2/96$, the infinity distance is the largest absolute
+component difference, and cellwise distance is
+$\|h_i-h_i'\|_2$. A cell is black exactly when its affine readout logit
+is positive; equality is white. All exact-mask comparisons retain all
+576 pixels. The target contains 20 black cells; the organizer position
+itself is white. For fixed-point comparisons, F* denotes the reference
+organized root, also denoted F0 in the numerical archives.
+
+Main Figure~\ref{main-Fig_2} and Figure~\ref{Fig_S5} use 64 independent Gaussian fields with
+component SD 0.05, copied into seeded and unseeded branches. Only the
+seeded branch receives $+2$ in its first four organizer components.
+Both branches use identical float32 CPU arithmetic and evolve through
+10000 updates; full early fields are stored at every update through 128.
+Four paired early trajectories were reconstructed in float64 from the
+same stored initial values. Toroidal Manhattan distance sums the two
+minimum-image coordinate distances; distance to the F is the minimum over
+its 20 target cells. Euclidean distances likewise use minimum images.
+The causal bound follows from the update stencil and is not a fitted
+response-front speed. Main Figure~\ref{main-Fig_2}(c) uses the maximum cellwise response
+in each organizer-distance shell. Its first-neighbor comparison uses all
+64 independent pairs, whereas spatial snapshots use the prespecified
+first pair.
+
+Figure~\ref{Fig_S4} uses mature paired fields and eight matched float64
+reconstructions, distinct from the refined roots used in main
+Figure~\ref{main-Fig_2}(d). Shell medians, means, and cell quantiles are computed within
+each organism before averaging over organisms. Squared-distance
+localization is the fraction $\sum_{d_F(i)\leq r}d_i^2/\sum_i d_i^2$.
+Descriptive spatial fits compare $A\exp(-d/\xi)$,
+$A(1+d)^{-p}$, and $A\exp(-d/\xi)+c$, using equal-shell squared
+residuals of the logarithm of shell amplitude. The first two fits use linear
+regression of log amplitude against distance and $\log(1+d)$,
+respectively; the offset model uses nonlinear least squares with
+positive parameters. Primary fits use run-averaged shell medians at
+positive F distance, retain only amplitudes above ten times the
+precision-control floor, and require at least five distinct distances.
+The floor is derived separately for each precision from the maximum
+unseeded cellwise deviation from the empirical homogeneous state and
+the late unseeded one-step residual; the float64 floor also includes a
+machine-epsilon-scaled homogeneous-state norm. Mean-versus-median, distance metric,
+minimum-distance, and floor-factor sensitivity checks are retained in the
+analysis archive. These finite-range fits do not establish an asymptotic
+decay law.
+
+\subsection{Differentiation timing and developmental competence}
+
+Main Figure~\ref{main-Fig_3} and Figures~\ref{Fig_S6}--\ref{Fig_S8} use independent cohorts of 128 organisms
+with uniform polarity and 64 with Gaussian angular SD $10^\circ$, all
+with reference orientation zero. Internal initialization and organizer
+dose are as during training. Every binary sample from $t=0$ through 128
+is retained. For cell $i$, first activation is
+$\min\{t:p_i(t)=1\}$. Persistent activation is the first $t$ for
+which every sample from $t$ through 128 is black. Missing events remain
+missing; they are not assigned an endpoint time. Summaries are
+conditional on observed events with missing counts retained. Pairwise
+order probabilities compare first activation using earlier, equal, and
+later categories, with denominators restricted to organisms in which
+both events occurred. The aggregate uses the 190 unordered pairs of
+distinct target cells. Background activity counts include all 556
+nontarget cells. Counts of black cell--time samples describe discrete
+observations, not continuous durations. Permanence always refers to the
+observed window.
+
+Main Figure~\ref{main-Fig_4} reuses the 64 paired backgrounds described above, matured
+without an organizer to ages
+$T=0,1,4,16,32,64,128,256,512,10000$. Each receives the standard pulse
+and has a time-matched unpulsed control. The ordinary observation window
+is 1024 updates after intervention. Ages 2 and 3, and ages 5--15, were
+not tested. Figure~\ref{main-Fig_4}(a) retains the original first organism and compares
+$T=0$ with $T=16$, the earliest tested age with white endpoints in all
+64 cases. Formation frequency counts any exact F by the endpoint;
+separate archived measures record the first completion of 16 consecutive
+correct masks and whether correctness persists thereafter. Tissue
+maturation is measured by the norm of each organism's spatially averaged
+16-component state, then averaged across organisms.
+
+The late-intervention controls in Figure~\ref{Fig_S9} compare standard addition
+with replacement of all 16 organizer components by that organism's
+original seeded initial vector, at $T=512$ and 10000. Both protocols use
+64 backgrounds. At $T=10000$, additional first-four-component doses
+$0.5,1,2,3,4$ and pre-pulse tissue noise with SD 0.01 or 0.05 use the
+first eight backgrounds. Added tissue noise is identical in each
+intervention--control pair; zero-noise and standard-dose references reuse
+existing cohorts. Homogeneous-root controls comprise one deterministic
+additive case and eight replacement vectors, which are not independent
+tissue replicates. Figure~\ref{Fig_S10} compares the same four early backgrounds
+through 128 updates and the same eight late backgrounds through 10000
+updates in both precisions. Float64 reconstructions begin at the promoted
+original initial values, not just at a promoted late endpoint. Other
+float32 late cases end at 1024; no padded values enter long-time summaries.
+
+\subsection{Position-decoding probes}
+
+Figures~\ref{Fig_S1}--\ref{Fig_S3} use separate $0^\circ$ and $10^\circ$ angular-disorder
+cohorts, each split into 24 training, eight validation, and 16 test
+organisms with balanced reference orientations. Every cell and time of an
+organism stays in its assigned split. The target is its geometric
+organizer-relative $(u,v)$ position in the $13\times13$ window
+$[-6,6]^2$. Inputs contain only the 16 internal components of one cell;
+neighboring states, orientation, time, and coordinates are not supplied.
+Input means and population SDs are estimated from training data only,
+with SD bounded below by $10^{-6}$. Coordinate targets remain in lattice
+units. These analysis models do not update the NCA.
+
+Ridge regression has an unpenalized intercept and minimizes
+$\mathrm{SSE}+\alpha\|w\|_2^2$, with
+$\alpha\in\{0.01,1,100\}$ chosen by validation MSE.
+The nonlinear decoder is an MLP with widths $16\to32\to32\to2$ and
+ReLU hidden units, trained using Adam with learning rate $10^{-3}$,
+batch size 512, and mean squared coordinate error. Training is limited
+to 100 epochs, with patience 10 and minimum validation-MSE improvement
+$10^{-6}$; the best validation checkpoint is restored. There is no
+test-based model selection or refit on validation data.
+
+Pooled-time probes use $t=32,48,128$ jointly; evaluation at $t=16$ is
+temporal generalization outside their training times. Controls are a
+constant $(0,0)$ prediction and Ridge probes trained after shuffling
+training coordinate labels, retaining true validation and test labels.
+Time-specific probes are fitted separately at $t=8,16,24,32,48,128$.
+Additional background-only MLPs at $t=32,128$ use the 149 white-target
+cells; comparisons evaluate competing probes on the same region.
+Cross-time evaluation applies finished decoders without refitting.
+The time-specific analysis reuses the original split and test organisms;
+it is a follow-up, not a new external test cohort. Errors are averaged
+over cells within each test organism, then summarized by mean and sample
+SD across the 16 organisms. Region-specific $R^2$ uses the corresponding
+target variance. Decodability is not evidence that the cellular update
+causally uses the decoded coordinates.
+
+\subsection{Fixed-point verification and spectra}
+
+The numerical root study uses float64 for the original parameters,
+intermediate updates, states, and derivatives; eigenanalysis uses double
+precision, including complex eigenpairs. The homogeneous root is checked
+with the uniform 16-dimensional map and a damped Newton refinement
+procedure. Its supplied candidate already meets the residual stopping
+criterion, so this check does not alter it. The eight F candidates are
+the endpoints of independent float64 reconstructions at $t=10000$.
+All already meet the acceptance bounds, RMS $\leq10^{-12}$ and maximum
+component $\leq10^{-10}$; no Newton--Krylov refinement was needed.
+Clustering uses these same distance bounds in fixed coordinates.
+Small residuals and numerical coincidence do not establish global root
+uniqueness or rigorous root enclosures.
+
+The update Jacobian includes the identity residual term, the derivative
+of the output nonlinearity, the trained MLP weights, and the actual ReLU
+activation pattern. Orientations are excluded from its 9216 state
+variables. Each output cell has five $16\times16$ blocks corresponding
+to itself and the east, west, north, and south source cells. Sparse
+matrix actions and their transposes are checked against automatic
+differentiation; central differences use step sizes
+$10^{-3},10^{-5},10^{-7},10^{-9}$ in random and localized directions.
+ReLU preactivations are inspected to distinguish derivative tests that
+cross activation boundaries from small-step rounding effects.
+
+For the homogeneous root, a Fourier mode proportional to
+$\exp[i(k_xu+k_yv)]$ gives the symbol
+\begin{equation}
+ J(k)=B_0+B_Ee^{ik_x}+B_We^{-ik_x}
+             +B_Ne^{ik_y}+B_Se^{-ik_y},
+ \qquad k_{x,y}=2\pi n_{x,y}/24.
+\end{equation}
+All 16 eigenvalues are computed at each of the 576 wavevectors.
+Directional differences are retained. For F*, the complete dense LAPACK
+calculation gives all 9216 eigenvalues. Independent Arnoldi calculations
+request 32, 64, and 128 leading eigenpairs, using Krylov subspace sizes
+160, 256, and 400, tolerance $10^{-10}$, and maximum 10000 iterations.
+Eigenpair residuals and agreement across calculations are checked.
+Eigenvalue ranks at different wavevectors do not necessarily track the
+same eigenvector branch. The decay time $-1/\log\rho$ describes the
+slowest linear eigenmode, not a fitted exponential for arbitrary
+perturbations.
+
+\subsection{Nonlinear return tests and long observation}
+
+Eight Gaussian perturbation directions are normalized to unit global
+component RMS and reused at amplitudes $10^{-7},10^{-5},10^{-3}$ for
+each root. Additional tests use both signs of selected eigenmode
+components. For complex eigenvectors the largest component fixes a real
+phase, after which nonzero real and imaginary parts are separately
+normalized. The W tests include uniform and slowest nonuniform Fourier
+modes; the F tests include its dominant mode. There are 42 perturbed W
+trials and 30 perturbed F trials, plus unperturbed controls. These counts
+include mode, sign, and amplitude variants and do not denote that many
+independent random backgrounds.
+
+Each trajectory is followed for 4096 updates, with unresolved cases
+eligible for observation through 10000. Microscopic return is confirmed
+at the last state of the first 32-state window satisfying both RMS
+distance $\leq10^{-10}$ and maximum distance $\leq10^{-8}$ to the
+original root. Entry and confirmation are distinct times. The linear
+prediction repeatedly applies the same root Jacobian to the actual
+represented initial difference, through update 128. Figure~\ref{Fig_S13} averages
+only the eight random directions at each amplitude; full-vector relative
+errors are summarized only while nonlinear RMS exceeds $10^{-13}$.
+Unresolvable late differences are not interpreted as physical deviations.
+
+Figure~\ref{Fig_S14} is a separate cohort of 64 standard Gaussian starts, evolved
+without interventions in float32 on CUDA through $t=100000$. Formation
+is confirmed after 16 consecutive exact F masks. Every subsequent mask
+is checked, while hidden-state summaries are stored at selected times.
+Hidden drift is measured from each organism's own confirmation state,
+not from a float64 root. Precision replays and deterministic controls
+do not increase the count of independent initial fields.
+
+\subsection{Common and residual principal component analyses}
+
+Main Figure~\ref{main-Fig_5} uses eight float64 trajectories sampled at
+$t=0,1,2,4,8,16,32,64,128,256,512$, and at $t=1024,9999,10000$.
+A single jointly feature-centered PCA is fitted to their 112 flattened
+full-state vectors, with equal sample weight and no feature scaling.
+Every organism and every stored time receives equal weight, including
+both late samples. The sign of each axis is fixed by its largest loading.
+Explained variance refers to the corresponding fitted dataset, not to
+the binary readout. Connecting sparse checkpoints does not supply
+unobserved intermediate states or exact formation times.
+
+For residual PCA, the mean across organisms is subtracted at each time,
+then a common feature-centered PCA is fitted to all residual samples.
+No organism-specific PCA, temporal amplitude normalization, or artificial
+offset is applied. Near convergence, a common reference trajectory is
+subtracted before summing offsets with compensated summation, avoiding
+loss of tiny differences when forming a large absolute centroid.
+The dispersion $V=\sum_k\|H_k-\overline H\|_2^2/(KND)$, $K=8$, is
+independently checked using
+\begin{equation}
+ V(t)=\frac{1}{K^2ND}\sum_{k<l}\|H_k(t)-H_l(t)\|_2^2.
+\end{equation}
+The squared one-unit-in-the-last-place reference is a representation
+scale of late stored fields, not a certified noise floor. Maxima reported
+for dispersion refer to the stored times, rather than a continuously
+resolved peak.
+
+\subsection{Interpolation experiments and organizer-free screening}
+
+Main Figure~\ref{main-Fig_6} uses $H(\alpha)=(1-\alpha)W+\alpha F^*$ at
+$\alpha=0,0.01,\ldots,1$. There is no extra organizer pulse and no
+clamping of any state component. All 101 starts are evolved for 4096
+updates unless microscopic return to W or F* is confirmed earlier by
+the 32-state criterion. Cases not returned are followed through 10000.
+Other stationary candidates require outgoing-step RMS $\leq10^{-10}$
+and maximum component $\leq10^{-8}$ at every final-window state.
+The two sampled transitions adjoining the alternative-state region are
+refined by midpoint subdivision until bracket width is below $10^{-4}$,
+adding seven starts per bracket. All 115 endpoints are retained in
+Figure~\ref{Fig_S15}. Discrete sampled alpha sets are not inferred continuous basin
+intervals. Figure~\ref{Fig_S16} includes an independent original-Torch versus
+NumPy replay of the selected W/F-returning pair from identical saved
+starts; this does not verify local stability of the additional candidates.
+
+For main Figure~\ref{main-Fig_7}, the primary organizer-free family is
+$H(0)=\sigma Z$, with independent standard Gaussian components and
+$\sigma=0.05,0.1,0.2,0.5,1,2,3,4$, using 64 replicate fields at
+each amplitude. Within this family the standardized field is paired
+across amplitudes. Additional families use 32 replicates per amplitude
+$\sigma=0.5,1,2$: variance-one uniform and Laplace noise, spatially
+correlated Gaussian fields of widths one or two lattice cells,
+Gaussian fields with first-four-channel pairwise correlation 0.5,
+and Gaussian fluctuations added around W rather than zero. Spatial
+correlation is generated by circular convolution with a normalized
+separable Gaussian kernel, using minimum periodic coordinate distances;
+division by the kernel's Euclidean norm preserves unit pointwise
+variance before scaling. Channel correlation uses a common per-cell
+Gaussian component added to each of the first four independent channels,
+with division by $\sqrt{2}$. The uniform interval is
+$[-\sqrt{3},\sqrt{3}]$ and the Laplace scale is $1/\sqrt{2}$.
+Clipped controls at $\sigma=2,4$ reuse the first 16 primary Gaussian
+fields per amplitude, clipped to $[-4,4]$. In total there are 28
+conditions and 1120 runs. No organizer, spatial marker, rejection of
+unfavorable starts, or temporal noise is introduced.
+
+Initial fields are generated in float64 and rounded once to float32.
+Screening uses these stored float32 values on GPU. At 1024 updates,
+provisional stationarity requires outgoing-step RMS $\leq10^{-6}$
+and maximum component $\leq10^{-4}$ for the final 32 states;
+provisional W return uses distances $\leq10^{-5}$ and $\leq10^{-3}$.
+Unresolved runs continue to 4096 updates. The screen's 48 selected CPU
+replays promote the exact same initial values to float64 and evolve to
+10000 updates. Selection reserves eight baseline runs and the first four
+unresolved runs, then prioritizes representatives of nonwhite mask
+classes by decreasing frequency and first run ID, within the fixed cap.
+Strict stationarity and known-root return use RMS $10^{-10}$ and maximum
+$10^{-8}$ over the final 32 states. Screening frequencies retain their
+original per-condition denominators; selected replays are not pooled
+into frequency estimates. Same-time precision comparisons are kept
+separate from comparisons at different observation horizons.
+
+The binary catalog assigns each mask the lexicographically smallest
+packed representation among all 576 toroidal translations. Rotations
+and reflections are not identified. Microscopic comparisons minimize
+component RMS over translations using Fourier cross-correlation followed
+by direct differences, with grouping thresholds $10^{-4}$ for screening
+and $10^{-8}$ for confirmations. Exact F matching requires complete-mask
+equality with a translated target, not merely overlap with an F-like
+fragment. Catalog membership, stationarity, and local stability remain
+distinct classifications. Neither persistent activity nor an unchanged
+binary pattern establishes a limit cycle or chaos.
+
+\subsection{Repeated stochastic perturbations, episodes, and uncertainty}
+
+Main Figure~\ref{main-Fig_8} and Figures~\ref{Fig_S20}--\ref{Fig_S22} begin from the same verified F* and
+use float64 CPU updates. The parameter grid is
+$P\in\{0.001,0.003,0.01,0.03,0.1,0.3,1\}$ and
+$\sigma\in\{0.1,0.3,0.6,1,2,4\}$, with 16 independent schedule
+replicates per condition, or 672 primary runs. At each driven time
+$t=0,\ldots,4095$, a uniform variate decides whether $U_t<P$.
+If so, one uniformly chosen cell receives $\sigma\xi_t$, with
+$\xi_t\sim\mathcal{N}(0,I_{16})$, before applying the original map.
+The realized pulse norm is random; $\sigma$ is its component SD.
+The same uniform, cell-location, and standardized Gaussian schedules
+are reused across conditions for a given replicate index. Eight
+deterministic technical controls do not contribute additional
+independent replicates to the primary maps.
+
+Pulses cease at global state $H(4096)$, followed by 4096 autonomous
+updates to $H(8192)$. The primary endpoint is this same recovery duration
+for every run. Only the five cases unresolved at that endpoint receive
+conditional extensions to at most 10000 recovery updates; their later
+classification is reported separately. Return confirmation requires
+32 consecutive ordinary states within both microscopic distance bounds
+of the original F*. Other stationary endpoints satisfy the outgoing-step
+bounds; translated known roots and the homogeneous W reference are
+checked separately. Exact final F masks are not automatically F* returns.
+
+Driven summaries use $H(1),\ldots,H(4096)$, excluding instantaneous
+post-pulse states $H^+(t)$. A damage episode is a maximal consecutive
+sequence of ordinary states with nonzero Hamming error. An episode is
+completed when an ordinary exact F mask reappears within the same phase;
+episodes extending through the phase boundary are right-censored there.
+Immediate post-pulse errors are tabulated separately, including events
+that the next update repairs. Recovery entry, its confirmation 31 updates
+later, and persistence through the observed endpoint are recorded
+separately. Main-example time axes share the primary horizon, even if a
+selected run was observed longer. Example choices follow archived rules
+for intact, repaired, and finite-nonreturn behavior; they do not supply
+additional independent statistical evidence.
+
+For Figure~\ref{Fig_S20}, uncertainty in medians of run-mean RMS and means of
+exact-mask time fractions uses 10000 bootstrap resamples of the 16
+complete schedule replicates, with replacement. A single resampling
+index matrix is used across conditions (seed 3999), preserving pairing.
+Intervals are the 2.5th and 97.5th percentiles. The organizer-free
+paired-amplitude analysis likewise uses 10000 replicate resamples
+(seed 3888); spatial-profile uncertainty uses 2000 whole-organism
+resamples (seed 340100). Pointwise Wilson 95\% intervals are used for
+binomial proportions, without a claim of simultaneous coverage over
+the parameter grid. SD and empirical-quantile bands describe variation
+among organisms; within-shell cell ranges have a different meaning and
+are labeled separately. Cells, repeated times, technical controls, and
+precision replays are never counted as additional independent organisms.
+All classifications use actual stored values and individual observation
+horizons, irrespective of display floors or missing-data padding.
+
+% BEGIN TASK41 SUPPLEMENTARY METHODS
+\subsection{Dynamics of untrained cellular media}
+\label{sec:untrained_media_methods}
+
+To distinguish properties of the original architecture from those of the
+selected trained model, we initialized 16 independent untrained models
+using the unchanged original constructor and weight seeds 410100--410115.
+This retains the original initialization of every linear layer, including
+biases and readout: the final update weights are Gaussian with SD 0.02,
+their biases are zero, and the readout bias is $-1$. Initialization is
+performed in the original float32 precision before parameters are
+promoted to float64. No optimization is performed. The trained reference
+is the same F-R1 checkpoint at step 2500 used throughout the paper.
+The separately archived initial R1 weights, exactly reproduced using
+their original seed 205700, provide an additional single-model reference;
+they do not replace any of the 16 independent models.
+
+Four independent standardized Gaussian fields (seeds 410200--410203)
+are reused identically across all models. Conditions A and B have
+component SD 0.05, with B alone receiving the original organizer at
+$(\mathrm{row},\mathrm{column})=(0,0)$; C and D scale the same fields
+to SD 0.5 and 2, respectively, without an organizer. The organizer adds
+2 to the first four state components once, with no later forcing.
+There is no selection by initial phenotype. All 256 primary untrained
+trajectories, 16 trained trajectories, and 16 historical-initialization
+trajectories evolve for 4096 synchronous updates at fixed zero polarity
+in float64. Batched evaluation wraps the original update directly;
+pre-run comparisons with separate direct calls are bitwise identical
+for all 18 models. A prospective plan fixes seeds, metrics, thresholds,
+and selection before starting the cohort.
+
+At every update we measure outgoing activity
+$A(t)=\|\mathcal{G}(H(t))-H(t)\|_2/96$, its maximum absolute
+component, and spatial heterogeneity
+\begin{equation}
+ V_{\mathrm{space}}(t)=\frac{1}{ND}\sum_i
+       \|h_i(t)-\overline h_{\mathrm{space}}(t)\|_2^2.
+\end{equation}
+This spatial variance is distinct from the between-organism dispersion
+in main Figure~\ref{main-Fig_5}. Horizontal and vertical neighbor correlations pool
+the per-channel spatially centered covariances and divide by
+$V_{\mathrm{space}}$; they are undefined when this variance is at most
+$10^{-24}$. Mean squared neighbor differences remain defined and are
+also archived. The paired A/B response uses both global RMS and
+cellwise Euclidean distances. Reproducibility uses all six pairwise
+RMS distances among the four endpoint fields per model and condition,
+in absolute coordinates without translation optimization. The complete
+per-model values, including neighbor diagnostics, are retained with the
+data. Own original readouts are displayed only as additional projections;
+their meanings are not assumed equivalent across untrained and trained
+models. Exact F counts require the complete fixed-coordinate target
+mask, using the same positive-logit rule in every model.
+
+Full fields are stored at $t=0,4,16,64,256,1024,4096$ and at every
+time from 4065 through 4096. An additional single outgoing update at
+4096 supplies the endpoint residual. Numerical stationarity requires
+RMS $\leq10^{-10}$ and maximum component $\leq10^{-8}$ for all
+32 final-window steps. Four field replicates are averaged within each
+untrained model before computing the median and 10--90\% quantiles
+across the 16 weight initializations. The trained reference's four
+fields are shown separately; dotted curves summarize the four fields
+of the historical R1 initialization. Neither reference provides an
+ensemble of independently trained models.
+
+The representative untrained model in Figure~\ref{Fig_S23} is chosen by joint
+median proximity of its field-mean final activity and variance in
+condition B: squared rank distances from the two median ranks are
+summed, with model ID breaking ties. The representative field is
+closest to its model's mean endpoint activity and variance in squared
+log-distance, using floors $10^{-16}$ and $10^{-24}$ only for this
+selection. A different stationarity-class example would be added if
+present; none occurs among the untrained models. Maps retain the same
+coordinates and common scales. Exact zeros are white in logarithmic
+maps; positive values below the stated scale are saturated at its lower
+color. In activity and variance traces, filled downward endpoint markers
+denote zero and open markers positive values below the display floor.
+
+None of the 256 untrained trajectories, or the 16 historical R1-initial
+trajectories, meets the stationarity criterion by 4096 updates. All four
+trained standard-organizer fields form an exact F; no untrained
+trajectory attains that complete fixed-coordinate mask in the recorded
+window. The trained reference has 15 stationary endpoints out of its
+16 trajectories; one moderate-noise case remains active. Thus spatial
+heterogeneity and a spreading organizer response can occur without
+training, while the tested untrained initializations do not reproduce
+the trained standard F-forming behavior. These are finite observations
+of one architecture and one trained reference, not a general causal
+estimate of training effects. Stationarity is not a local-stability
+proof, and continued activity does not identify chaos or a limit cycle.
+No additional spectra, PCA, or basin analyses are performed.
+% BEGIN LOW-DIMENSIONAL SUPPLEMENT
+\subsection{Reduced cellular state dimensionality}
+\label{sec:low_dimensional_media}
+
+To assess whether the target morphology requires a high-dimensional
+cellular state, we trained two independently initialized networks at
+each of three reduced state dimensions ($D=4,2,1$), retaining the
+original local interaction scheme and training objective. The lattice
+remained $24\times24$ with periodic boundaries and synchronous updates.
+The perception and output dimensions were adjusted to $4D$ and $D+1$,
+respectively, while the hidden layer retained 64 ReLU neurons. The extra
+output is the disabled angle update. Including the linear phenotypic
+readout, parameter counts are 5282, 1418, 774, and 452 for $D=16,4,2,1$.
+All cells share these parameters. The organizer adds 2 to the first
+$\min(D,4)$ state components, giving impulse norm
+$2\sqrt{\min(D,4)}$. Both impulse norm and parameter count therefore
+change with state dimension; these experiments do not isolate dimension
+as the only changed quantity. Prescribed orientations remain additional
+local parameters: a scalar-state model has one dynamic state component,
+not an orientation-free cell.
+
+Each reduced network was trained from random initial weights for 10000
+optimization steps. Initial state components have Gaussian SD 0.05.
+Adam used learning rate 0.001, batch size eight, gradient clipping at
+norm one, and full 128-step backpropagation through time. The original
+early/late morphology loss, equally weighted four reference
+orientations, and static angular SD mixture $0^\circ/5^\circ/10^\circ$
+with probabilities $0.25/0.5/0.25$ were retained. Validation occurred
+every 250 steps on 32 fixed fields. Selected checkpoints were evaluated
+on 64 previously unseen initial fields per angular-disorder condition,
+including 16 in each reference orientation. Fields were paired across
+angular conditions and models within each dimensionality experiment;
+models are reported separately rather than pooled into $n=128$.
+Success required exact formation of the full 576-pixel target mask by
+update 48 and uninterrupted retention through update 256. Formation
+alone and endpoint correctness were measured separately.
+
+One scalar-state network, R1, was subsequently trained for another
+10000 steps, starting at its complete step-10000 checkpoint with restored
+Adam and random-generator states and reduced learning rate 0.0003.
+Its best validation checkpoint was step 17750, and it was evaluated on
+fresh test fields. This is a continuation of R1, not a third independent
+scalar-state model. The selected initial-run checkpoints were 9000/10000
+for 4D R1/R2, 9000/9750 for 2D R1/R2, and 9250/500 for 1D R1/R2.
+The longer training budget of the continuation is distinct from the
+original 10000-step comparisons.
+
+Both two- and four-dimensional networks achieved 64/64 strict successes
+at $0^\circ$ and $5^\circ$ angular disorder; at $10^\circ$, success
+counts ranged from 56/64 to 63/64 (Figure~\ref{Fig_S24}).
+Neither scalar-state network succeeded in the initial tests. After
+extended training, the selected scalar-state network achieved 16/64
+strict successes at $5^\circ$ and 3/64 at $10^\circ$, but none at
+$0^\circ$. Formation counts alone were 0/64, 26/64, and 11/64;
+mean endpoint Hamming errors were 1.00, 1.02, and 4.08 cells,
+respectively. Thus, two dynamic state components per cell suffice for
+reliable morphogenesis under the tested conditions, and even a scalar
+state can support the target morphology in some realizations with
+static orientational disorder. The mechanism behind the apparent
+beneficial effect of moderate disorder remains unresolved. These
+finite tests do not establish a minimum necessary dimension or a
+universal success rate, nor comparable microscopic stability or dynamical
+diversity in the reduced models. Their fixed points, spectra, long-term
+stability, alternative attractors, and homeostasis were not examined.
+\clearpage
+% END LOW-DIMENSIONAL SUPPLEMENT
+
+\clearpage
+% END TASK41 SUPPLEMENTARY METHODS
+
+\clearpage
+% END ADDED SUPPLEMENTARY METHODS
+
+\section{Supplementary Figures}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.51\textheight,keepaspectratio]{Fig_S1.pdf}
+\caption{\textbf{Position decoding from single-cell states with pooled-time probes.}
+Each probe receives only the 16 internal components of one cell and predicts its
+organizer-relative coordinates $(u,v)$ in the $13\times13$ window $[-6,6]^2$.
+Separate cohorts have angular standard deviations $\sigma_\theta=0^\circ$ and
+$10^\circ$. There are 24 training, 8 validation and 16 held-out test organisms
+per cohort; four global orientations are balanced, with four test organisms each.
+The displayed error is first averaged over cells within an organism and then
+across the 16 organisms. Bands and error bars show sample SD across organisms.
+\textbf{(a,b)} Ridge and MLP probes trained jointly on $t=32,48,128$, with a
+shuffled-training-label Ridge control and constant $(0,0)$ baseline.
+Evaluation at $t=16$ is backward temporal generalization, outside the training
+times. \textbf{(c,d)} Error at $t=128$ on all 169 cells, the 20 prescribed F cells,
+and the 149 white-target cells, using the same trained probes and unchanged
+constant baseline. Hyperparameters and early stopping used validation data only.
+All times and regions of an organism remain in the same split. Statistical
+decodability alone does not establish a causally used positional map.}
+\label{Fig_S1}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.69\textheight,keepaspectratio]{Fig_S2.pdf}
+\caption{\textbf{Temporal specificity and background-cell decoding.}
+The cohorts, single-cell inputs, coordinate window and organism-level error
+definition are as in Figure~\ref{Fig_S1}. Shading and error bars are sample SD
+over 16 test organisms, not over independent cells or times.
+\textbf{(a,b)} Separately trained Ridge and MLP probes at each indicated time,
+compared with the constant baseline. \textbf{(c)} All-cell-trained and
+white-target-cell-trained MLPs evaluated on exactly the same 149 white-target
+test cells. \textbf{(d)} Their errors at $t=128$ grouped by
+$\max(|u|,|v|)$; the three rings contain 21, 40 and 88 white-target cells per
+organism. Solid and dashed lines denote $0^\circ$ and $10^\circ$ angular SD.
+\textbf{(e,f)} Cross-time generalization of the finished time-specific MLPs:
+row denotes training time and column testing time. Both matrices share one
+linear color scale. Test-time states are never used to refit a probe.
+The four global orientations are pooled. No additional probe training or
+cellular-automaton simulation was performed for these figures.}
+\label{Fig_S2}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.69\textheight,keepaspectratio]{Fig_S3.pdf}
+\caption{\textbf{Spatial structure of position-decoding errors.}
+\textbf{(a,b)} Mean Euclidean decoding error at each cell of the $13\times13$
+organizer-relative window, averaged over the 16 test organisms, for the
+time-specific MLPs at all six archived times. The upper and lower rows show
+$0^\circ$ and $10^\circ$ angular SD and share a linear color scale. White
+contours indicate the prescribed F target, not the visible phenotype at early
+times. \textbf{(c,d)} Arrows from true to decoded coordinates for the first
+prespecified test organism in each cohort at $t=128$. The square indicates the
+true coordinate window; complete predicted endpoints are retained, including
+predictions outside that window. Arrows are decoding errors, not temporal
+trajectories or measured cellular motion. Coordinates are aligned to the
+organizer and global reference orientation as in the original probe analysis.}
+\label{Fig_S3}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.69\textheight,keepaspectratio]{Fig_S4.pdf}
+\caption{\textbf{Detailed spatial decay and localization of mature organizer responses.}
+$D_i$ is the cellwise 16D distance between paired seeded and unseeded fields
+at $t=10{,}000$: 64 float32 pairs and matched float64 reconstructions for eight
+pairs, distinct from the refined roots in main Figure~\ref{main-Fig_2}(d).
+\textbf{(a--c)} Minimal toroidal distances to the F or organizer. Blue and
+orange: run-mean shell medians and means. Shading: run-averaged within-shell
+10--90\% cell range, not a confidence interval. Dotted black: float64 shell
+medians. Gray: empirical float32 precision-control floor, not a universal
+error bound. \textbf{(d)} Cumulative fraction of squared distance within each
+Manhattan radius of the F. \textbf{(e)} Mean profiles along the four cardinal
+rays, excluding the antipodal distance 12. \textbf{(f)} Previously fitted
+exponential, power-law and exponential-with-offset descriptions of the same
+float64 profile above the control floor. These descriptive fits do not
+establish a universal decay law.}
+\label{Fig_S4}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.69\textheight,keepaspectratio]{Fig_S5.pdf}
+\caption{\textbf{Variability of propagation across independent initial fields.}
+All panels use the same 64 independent paired Gaussian initializations
+($\sigma_h=0.05$), with identical initial fields within each seeded/unseeded
+pair and fixed $\theta_i=0$. \textbf{(a)} Individual first-neighbor norms
+$d_i(1)$; black marks show mean $\pm$ sample SD. \textbf{(b)} Neighbor norms
+over time, mean $\pm$ sample SD. \textbf{(c)} All paired whole-grid Euclidean
+norm histories, with their mean in black; overlapping curves remain plotted.
+\textbf{(d)} Number of cells exceeding $d_i=10^{-3}$: mean and 5--95\%
+quantiles across runs. \textbf{(e)} Number of mismatching binary cells in the
+two branches: mean and full range. The unseeded masks remain entirely white;
+all seeded masks first match the complete F target at $t=26$--29.
+\textbf{(f)} First time at which at least half the cells in a distance shell
+have individually crossed the threshold at least once. Thin lines are runs;
+the heavy line and band are median and 5--95\% run quantiles. All shown
+shells are reached in all 64 runs. The dashed line is the earliest causal
+time, not an estimated propagation speed. Only distances through 11 are
+shown; crossings after $t=12$ may already involve periodic wraparound.
+Variability across runs is not a confidence interval for a universal front.}
+\label{Fig_S5}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S6.pdf}
+\caption{\textbf{Local readout dynamics around the organizer.}
+The two independent cohorts have $n=128$ ($0^\circ$ angular SD) and $n=64$
+($10^\circ$); initial state SD is $0.05$. Curves and bands are median and
+10--90\% organism quantiles of the linear readout logit, not probabilities or
+confidence intervals. Black phenotype requires logit $>0$ (dashed zero line).
+The organizer is $(u,v)=(0,0)$; north, south, west and east are $(0,1)$,
+$(0,-1)$, $(-1,0)$ and $(1,0)$. \textbf{(a,b)} Early samples through $t=8$.
+\textbf{(c,d)} All samples through $t=128$, with matched vertical limits within
+each row. The north cell is the unique first black cell in every organism:
+$t=2$ in all 128 starts at $0^\circ$, and in 63 of 64 at $10^\circ$ (one at
+$t=1$). The 10--90\% bands need not reveal this single early event. The
+organizer remains white throughout all stored trajectories.}
+\label{Fig_S6}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S7.pdf}
+\caption{\textbf{First activation versus activation sustained through the observation window.}
+Cohorts and original cell IDs are as in main Figure~\ref{main-Fig_3}. \textbf{(a,b)} Median
+and 10--90\% organism quantiles for the 20 F-target cells in the same common
+order as main Figure~\ref{main-Fig_3}. First activation is the earliest black sample;
+sustained activation is the earliest sample from which every subsequent sample
+through $t=128$ is black. Quantiles are conditional on the event being observed.
+The star marks cell 20 at $10^\circ$: sustained activation is absent in two
+of 64 starts, which are excluded from its sustained-time quantiles, never
+assigned $t=128$. All first activations are observed.
+\textbf{(c)} Fraction of organisms in which a target cell becomes black and
+later has a white sample. \textbf{(d)} Cumulative fractions first attaining the
+exact whole-grid F (solid) or attaining it continuously through $t=128$
+(dashed). Exactness includes all 556 prescribed white background cells.
+Sustained behavior refers only to this finite observation window.}
+\label{Fig_S7}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S8.pdf}
+\caption{\textbf{Transient black readouts outside the prescribed F target.}
+The 556 background cells include the organizer. Cohorts are independent,
+with $n=128$ at $0^\circ$ and $n=64$ at $10^\circ$ angular SD.
+\textbf{(a,b)} Per-cell fraction of starts with at least one black sample
+between $t=0$ and 128, on a common logarithmic scale. Never-black cells are
+white; the 20 excluded F-target cells are gray. Orange outlines mark the
+organizer. Both maps retain the entire $24\times24$ field in the same periodic
+cut as main Figure~\ref{main-Fig_3}(a). \textbf{(c)} Median and 10--90\% organism quantiles
+of the number of black background cells at each time.
+\textbf{(d)} The same count for all 192 organisms and all 129 samples;
+the orange line separates cohorts. \textbf{(e)} Distinct background cells ever
+black per organism (ranges 9--10 and 9--17).
+\textbf{(f)} Black background cell-samples summed over all cells and sampled
+times, rather than physical duration. Points in (e,f) are individual organisms;
+black bars are medians. All background cells are white at $t=128$.}
+\label{Fig_S8}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S9.pdf}
+\caption{\textbf{Tested late interventions do not restore F-forming competence.}
+$S$ is the squared state difference from the paired, time-matched unpulsed
+control, as defined in main Figure~\ref{main-Fig_4}(d). Curves and bands are median and
+10--90\% organism quantiles; they show an internal response despite failure
+to produce an exact F by $\tau=1024$.
+\textbf{(a)} Additive standard pulse versus replacement of the entire
+organizer's 16D state by its own original seeded initial vector, at $T=512$
+and 10,000; $n=64$ backgrounds per condition, all float32.
+\textbf{(b)} Pulse amplitude $a=0.5,1,2,3,4$ in each of the first four
+components, at $T=10{,}000$; $n=8$ (original IDs 0--7) per condition.
+\textbf{(c)} Independent Gaussian noise with component SD 0.01 or 0.05,
+added to the mature field before the standard pulse; the same noise array is
+used in the paired control, $n=8$ per condition. Standard-dose and zero-noise
+curves reuse the existing $a=2$ cohort, not additional replicates.
+\textbf{(d)} The refined homogeneous white fixed point, float64: one
+deterministic additive-pulse case and eight original organizer vectors for
+replacement. These eight vectors are not eight independent tissues, and no
+binomial interval is assigned. No tested case forms an exact F. These finite,
+restricted interventions do not prove restoration fundamentally impossible.}
+\label{Fig_S9}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S10.pdf}
+\caption{\textbf{Precision and long-observation controls for developmental competence.}
+Energy curves and bands are median and 10--90\% organism quantiles of the
+paired squared response $S$; all stored updates are plotted.
+\textbf{(a)} Standard pulse at $T=0$: float32 and float64 histories of the
+same four initial fields (IDs 0--3), through $\tau=128$.
+\textbf{(b,c)} Additive and whole-organizer replacement pulses at
+$T=10{,}000$: float32 and float64 histories for the same eight original IDs,
+through $\tau=10{,}000$. The float64 fields were reconstructed from the original
+promoted initial values, rather than promoted only at the late endpoint.
+The precision-dependent residual plateaus do not establish exact extinction
+or asymptotic behavior. \textbf{(d)} Mean whole-grid Hamming error for the
+four float64 late-intervention conditions ($T=512$ or 10,000, additive or
+replacement); each retains all eight cases through $\tau=10{,}000$ and none
+forms an exact F. All displayed curves overlap at error 20. The first eight
+float32 cases in (b,c) were also observed to this horizon; other float32
+cases ended at 1024 and are excluded from long-tail summaries. Padding beyond
+an individual horizon is never interpreted as an observed white field.
+Precision reconstructions are controls of the same backgrounds, not new
+independent biological replicates.}
+\label{Fig_S10}
+\end{figure}
+\clearpage
+
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S11.pdf}
+\caption{\textbf{Complete Fourier-mode analysis of the homogeneous white fixed point.}
+The original $24\times24$ periodic lattice has 576 wavevectors and a
+$16\times16$ update symbol at each wavevector, accounting for all 9216
+linearized degrees of freedom at fixed orientation. \textbf{(a)} Spectral
+radius at each signed discrete wavevector index. Physical wavevectors are
+$2\pi(n_x,n_y)/24$. \textbf{(b)} All 9216 eigenvalue moduli versus index
+magnitude; points with equal magnitude are retained rather than averaged,
+and radial plotting does not imply isotropy. \textbf{(c,d)} All 16 moduli
+along the coordinate axes, ordered by modulus independently at each wavevector;
+lines join ranks and do not track a unique eigenvector branch through crossings.
+Dashed lines mark modulus one. The maximum is $0.9552511607$ at zero wavevector.
+The Fourier calculation retains directional differences and is a complete
+numerical spectrum on this finite lattice, not a continuum stability theorem.
+The accompanying source table records every mode and complex eigenvalue.}
+\label{Fig_S11}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S12.pdf}
+\caption{\textbf{Fixed-point verification, microscopic agreement, and ReLU margins.}
+\textbf{(a)} Component RMS residual $\|G(H^*)-H^*\|_2/96$ of the homogeneous
+root and all eight F candidates from the float64 reconstructions.
+\textbf{(b)} Pairwise component RMS distances between F candidates, without
+translation optimization; the maximum is $4.32\times10^{-16}$ and all eight
+are assigned to the same numerical root cluster. These comparisons do not
+prove global uniqueness. \textbf{(c)} Empirical distributions of the absolute
+values of all 36,864 ReLU preactivations at each root. The smallest distances
+from zero are $3.91\times10^{-3}$ for $W$ and $1.24\times10^{-5}$ for $F^*$;
+none is exactly zero. These preactivation distances are not state-space basin
+radii. \textbf{(d)} Archived central finite-difference checks against the full
+update Jacobian, in random and localized directions. Large-step deviations
+include actual ReLU switches; small-step deviations can be dominated by rounding.
+All calculations refer to the full 9216D map with the original weights and
+fixed orientation, in float64. Small residuals and successful derivative
+checks are numerical evidence, not formally certified root enclosures.}
+\label{Fig_S12}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S13.pdf}
+\caption{\textbf{Linear predictions versus nonlinear relaxation near each fixed point.}
+Eight archived Gaussian directions, each normalized to unit component RMS,
+are tested at initial RMS $10^{-7},10^{-5},10^{-3}$. These are the same
+24 random-direction tests per root as in main Figure~\ref{main-Fig_5}(g); eigenmode tests
+are excluded from these averages. \textbf{(a,b)} Mean nonlinear RMS distance
+to the original root (solid) and the archived prediction obtained by applying
+the same fixed Jacobian repeatedly to the actual represented initial difference
+(dashed), through 128 updates. \textbf{(c,d)} Mean full-vector relative error
+$\|\delta H_{\rm nonlinear}-J^t\delta H(0)\|_2/\|\delta H_{\rm nonlinear}\|_2$.
+A test/time contributes only while its nonlinear component RMS exceeds
+$10^{-13}$; the conditional mean is omitted when no test remains resolvable.
+The late numerical floor is not interpreted as physical disagreement.
+Repeated amplitudes share directions and are not additional independent
+background realizations. No exponential fit is imposed on random-direction
+decay, and matching projected norms alone is not used as proof of vector agreement.}
+\label{Fig_S13}
+\end{figure}
+\clearpage
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.66\textheight,keepaspectratio]{Fig_S14.pdf}
+\caption{\textbf{Independent long observation of 64 F-forming initial fields.}
+This separate cohort uses the original model in float32 on CUDA, fixed zero
+orientation, and no interventions; it is not the eight float64 root-verification
+runs. \textbf{(a)} Whole-grid Hamming error, mean and full organism range.
+All 64 form the F, with confirmation after 16 consecutive correct masks at
+$t=42$--44, and none fails thereafter through $t=100{,}000$. Every archived
+update was checked for errors; the plot uses all times through 128 plus the
+stored summary times. \textbf{(b,c)} Single-update component RMS motion and
+RMS drift from each organism's own confirmation state: median and 10--90\%
+organism quantiles, at all stored summary times from 44 onward. Step RMS
+measures adjacent updates, not differences between summary samples. Drift
+from confirmation is not distance to the verified float64 root.
+\textbf{(d)} Minimum correctly signed readout logit within each organism:
+median, 10--90\% range, and cohort minimum. Axes are linear near zero time and
+logarithmic thereafter; positive margins indicate correct binary classification.
+Numerical residual activity depends on precision. Zero observed failures over
+a finite horizon establishes neither an infinite lifetime nor a hidden-aging mechanism.}
+\label{Fig_S14}
+\end{figure}
+\clearpage
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S15.pdf}
+\caption{\textbf{Microscopic characterization of the interpolated-state scan.}
+\textbf{(a)} Final component RMS distances to $W$ and $F$ for all 101 coarse
+(filled) and 14 refined (open) starts. \textbf{(b)} Maximum outgoing step RMS
+and maximum component step over the final 32 updates; dashed lines mark
+$10^{-10}$ and $10^{-8}$. Exact zeros are downward triangles.
+Root-returning runs stop after 32 consecutive updates with RMS distance
+$\leq10^{-10}$ and maximum component distance $\leq10^{-8}$; other
+candidates run to 10000 updates. \textbf{(c)} Starts at $\alpha=0.50$ and
+0.57 share the 16-cell M7 mask but have stationary endpoint RMS separation
+0.013399. The heatmap gives their per-cell component RMS difference.
+\textbf{(d)} Full-field atlas including the five- and six-cell refined-only
+masks R1/R2. Each alpha label identifies one actual representative; full
+sampled sets and endpoint tables accompany the plotting source. Binary
+identity is distinct from microscopic identity. Numerical stationarity
+does not establish local stability of the additional candidates.}
+\label{Fig_S15}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S16.pdf}
+\caption{\textbf{Sampled transitions, mask histories and independent replay.}
+\textbf{(a)} Coarse (filled) and refined (open) observations near the W/other
+and other/F transitions. Dotted lines and printed values identify the final
+sampled brackets; neither is a direct W/F boundary.
+\textbf{(b)} Actual archived masks at both bracket endpoints. All fields are
+$24\times24$ with identical centering; the final-column times differ and are
+explicitly labeled. \textbf{(c)} Corresponding full RMS histories to $W$ and
+$F$; colors and line styles match the row labels in (b).
+Curves stop at their recorded horizons and are not extended artificially.
+\textbf{(d)} Archived independent Torch/NumPy replay of the W- and F-returning
+starts ($\alpha=0.390078125,0.6434375$), through 1722 updates. Maximum
+checkpoint RMS disagreement is $1.13\times10^{-13}$; all replayed binary
+masks agree exactly. Exact-zero differences are triangles. This replay
+does not test local stability of the additional stationary candidates or
+imply a tiny W/F initial-state difference.}
+\label{Fig_S16}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio,page=1]{Fig_S17.pdf}
+\caption{\textbf{Complete repertoire of screening endpoint masks.}
+All 109 classes modulo periodic translations are shown across four pages,
+in catalog order with class IDs and frequencies among 1120 endpoints.
+Each image is the archived canonical mask, displayed with the same fixed
+translation and full $24\times24$ geometry. Rotations and reflections are
+not identified. Separate $W$ and $F$ root references are not additional
+samples. Screening uses float32 on GPU and ends after 1024 or 4096 updates;
+classes include provisional stationary and unresolved endpoints. These
+are binary mask classes, not demonstrated stable attractors, and their
+pooled frequencies are not basin-volume estimates.}
+\label{Fig_S17}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=2,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure \ref{Fig_S17} (continued).} Complete screening morphology atlas, page 2/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=3,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure \ref{Fig_S17} (continued).} Complete screening morphology atlas, page 3/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[page=4,width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S17.pdf}
+\par\vspace{13pt}\noindent\textbf{Figure \ref{Fig_S17} (continued).} Complete screening morphology atlas, page 4/4. Class IDs and frequencies retain the original catalog order; the reference roots are not additional samples. Binary classes are not demonstrated attractors.
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S18.pdf}
+\caption{\textbf{Dependence on the statistics of the initial field.}
+All 1120 starts are retained, with condition-specific sample sizes and
+float32 screening frequencies. Initial-field mean, variance, fraction
+outside $[-4,4]$, spatial-neighbor correlation and mean first-four-channel
+correlation are averaged over the actual stored fields. For W-centered
+controls these statistics include the W channel offsets. Spatial filters
+have widths 1/2; channel-correlated fields use correlation 0.5 in the first
+four channels. Only explicitly clipped controls truncate values at
+$\pm4$. Standardized fields are paired across noise levels within each
+family; clipping controls are paired with their Gaussian originals.
+Per-start statistics and pair IDs accompany the source data. Different
+initialization distributions must not be pooled into one basin-volume
+estimate. Screening stationarity is provisional: final-32-update step
+RMS $\leq10^{-6}$ and maximum component step $\leq10^{-4}$.}
+\label{Fig_S18}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S19.pdf}
+\caption{\textbf{Long-term activity and numerical comparisons for all selected replays.}
+\textbf{(a)} Actual archived activity samples for all 48 purposively selected
+float64 CPU replays; blue/purple/orange denote W/stationary/open outcomes.
+Filled/open triangles mark zero/positive values below $10^{-20}$.
+\textbf{(b)} Every ID, noise level, final category and final-window metric.
+W/S/U denote 8 white, 7 stationary nonwhite and 33 unresolved cases.
+Maxima and accumulated mask changes refer to the final 32 outgoing
+updates. Strict stationarity requires both RMS $\leq10^{-10}$ and maximum
+component step $\leq10^{-8}$ throughout that window; all 33 open cases
+have late mask changes. ``d same'' compares binary masks at the same
+1024/4096-update horizon (3/48 differ); ``d end'' compares screening-end
+masks with the 10000-update endpoints (36/48 differ). GPU/CPU hardware
+and precision differ, and the latter comparison also changes duration;
+neither isolates precision causality. Selection is not representative
+sampling, and open dynamics does not establish cycles or chaos.}
+\label{Fig_S19}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S20.pdf}
+\caption{\textbf{Quantitative retention and microscopic return across all conditions.}
+Each row contains 16 paired replicate seeds. Gray points show individual
+run summaries; small vertical offsets separate replicates for display
+only. Colored squares and intervals show the median per-run mean driven
+RMS with its archived paired-replicate bootstrap interval (left), mean
+exact-phenotype time fraction with its archived bootstrap interval
+(middle), and confirmed F* return fraction with pointwise Wilson 95\%
+intervals (right). Ordinary driven states are $H_1,\ldots,H_{4096}$;
+instantaneous post-pulse states are excluded from these time fractions.
+All return comparisons use the same 4096 unforced updates. Seeds are
+paired across parameter conditions, and time points are not independent
+replicates. Complete individual summaries and all archived intervals
+accompany the plotting source. These finite-exposure statistics do not
+estimate infinite-time robustness.}
+\label{Fig_S20}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S21.pdf}
+\caption{\textbf{Visible damage, repair episodes and measurement timing.}
+\textbf{(a)} Fractions of runs with ordinary-state damage and instantaneous
+post-pulse damage, and median maximum ordinary Hamming error, across all
+42 conditions. \textbf{(b)} All 804 ordinary-state damage episodes during
+driving: 713 end before drive-off, while 91 are right-censored there.
+An episode is a consecutive sequence of incorrect ordinary masks;
+completion means return to an exact F mask, not microscopic F* return.
+Censored durations are observed lower bounds.
+\textbf{(c)} Mutually exclusive run groups: no damage in either measurement,
+ordinary-only, post-pulse-only, or both. Overall 138/672 have ordinary
+errors, 131/672 post-pulse errors, and 528/672 remain correct in both.
+Forty-four runs have completed driven damage and confirmed F* return at
+the common recovery horizon. Episodes within a run are not independent
+organisms; instantaneous pulse errors are not ordinary-state durations.}
+\label{Fig_S21}
+\end{figure}
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{Fig_S22.pdf}
+\caption{\textbf{Microscopic recovery and alternative finite-time outcomes.}
+\textbf{(a)} Cumulative confirmed F* returns divided by all 672 runs,
+using the common recovery horizon. Confirmation requires 32 consecutive
+states with component RMS $\leq10^{-10}$ and maximum component error
+$\leq10^{-8}$ relative to F*. Nonreturns remain censored.
+\textbf{(b)} At 4096 recovery updates: 570 F*, 97 other stationary
+candidates and five unresolved cases. Only the five unresolved cases are
+extended, yielding 570 F* and 102 other stationary candidates by at most
+10000 recovery updates. \textbf{(c)} Endpoint RMS versus Hamming error at
+individual final horizons. Exact F masks occur in 581 runs, including
+11 with a different microscopic stationary candidate; these are not
+additional confirmed F* returns. \textbf{(d)} Actual outgoing-step RMS
+during the five conditional extensions; the dashed line is the RMS
+stationarity threshold. Full classification also checks maximum component
+steps over 32 updates. Finite nonreturn does not prove basin escape, and
+numerical stationarity does not prove local stability.}
+\label{Fig_S22}
+\end{figure}
+
+\clearpage
+% BEGIN TASK41 FIGURE
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.81\textheight,keepaspectratio]{Fig_S23.pdf}
+\caption{\textbf{Dynamics of untrained cellular media.}
+Randomly initialized media develop spatial heterogeneity and respond to
+an organizer without having learned the F morphology.
+\textbf{(a)} Actual state maps for the trained reference and a
+rule-selected untrained example, with their own endpoint readouts.
+\textbf{(b,c)} Microscopic activity and spatial variance under four
+initialization conditions. Solid curves and bands show model medians
+and 10--90\% ranges after averaging four fields within each of 16
+untrained models; dots show individual model means.
+Dashed curves retain the trained model's four fields per condition;
+dotted curves show means for the archived R1 initialization.
+\textbf{(d)} Paired organizer responses and actual local difference maps.
+An extended response alone does not establish organized morphogenesis.
+Protocols, finite-window classifications, and numerical display
+conventions are given in Supplementary Methods~\ref{sec:untrained_media_methods}.}
+\label{Fig_S23}
+\end{figure}
+% END TASK41 FIGURE
+
+\clearpage
+% BEGIN LOW-DIMENSIONAL FIGURE
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{Fig_S24.pdf}
+\caption{\textbf{Morphogenesis with reduced cellular state dimensionality.}
+\textbf{(a)} Two and four dynamic state components support reliable
+formation and maintenance of the F. Each bar reports one selected
+model on 64 test fields; colors indicate static angular disorder.
+Strict success requires an exact complete target mask by $t=48$ and
+uninterrupted retention through $t=256$. Labels give successful-field
+counts. The shaded R1+ group is the same scalar-state R1 after longer
+training at reduced learning rate and a new test, not an additional
+independent model. \textbf{(b)} In that continued scalar model, formation
+alone is more common than continuous retention. The table gives mean
+endpoint errors. Moderate disorder permits some exact, maintained F
+morphologies, whereas uniform polarity leaves a small residual error.
+The comparison does not establish a minimum necessary dimension;
+network size, organizer impulse norm, and, for R1+, training budget
+also differ. Protocols and interpretive limits are given in
+Supplementary Methods~\ref{sec:low_dimensional_media}.}
+\label{Fig_S24}
+\end{figure}
+% END LOW-DIMENSIONAL FIGURE
+
+\end{document}

@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "rollouts": 192,
+  "max_time": 128,
+  "nca_weights_bitwise_unchanged": true,
+  "theta_bitwise_frozen_all_steps": true,
+  "all_readouts_finite": true,
+  "initial_noise_mean": 1.3237342619795948e-05,
+  "initial_noise_sd": 0.04996472792821039,
+  "h0_unique_count": 192,
+  "elapsed_seconds": 1.805570064985659,
+  "plan_sha256": "d181614efb20a0d98c83c1df55601e0e4c1e426aa7cf438b64127aeb67db4789"
+}

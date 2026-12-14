@@ -1,0 +1,233 @@
+{
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "sources": {
+    "24_F_Activation_Timing\\target_summary.tsv": "e239aadc6734bb63bc9b79454bc8b30ae315445daf089243c4079564e691e953",
+    "24_F_Activation_Timing\\pair_order.tsv": "45ee0f28510a38651d4d972462ff0523ce319deb525b865c0f35fae4f9f201cd",
+    "24_F_Activation_Timing\\neighbors.tsv": "e6df86c5ae984bacc18cc9cc9ddc4793ca17388478b2684aa2cbc6b8c9fadba1",
+    "24_F_Activation_Timing\\organism_events.tsv": "4c5b6fafdde4095f7608aeb2461cd42f2361b3bd31101283adc736a8df106e5f",
+    "24_F_Activation_Timing\\time_summary.tsv": "23e5f78f795ec0d662b970752d5679adebc7091271070ceff13b2da2dfda5761",
+    "24_F_Activation_Timing\\target_organisms.tsv": "a415577699f2cf0fd1f6d736f77688c304fb8f2c35cbc97b6a4470884805e66a",
+    "24_F_Activation_Timing\\background_summary.tsv": "dcb6b01d9520955da45588958b86887f86477e357dd5e7e2c6a576a23f076e64",
+    "24_F_Activation_Timing\\plan.json": "d181614efb20a0d98c83c1df55601e0e4c1e426aa7cf438b64127aeb67db4789",
+    "24_F_Activation_Timing\\README.md": "5c30181ce67215b37ad23536930cece11d69ae1578ecd25dbcec2f0c1efcbda2",
+    "24_F_Activation_Timing\\verification.json": "f4113068c5fda01a28097eb5ccd2bd36a5ae04023ae86f01319a87797e994e3f",
+    "20_Frozen_Robustness_From_Scratch\\runs\\R1\\best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "24_F_Activation_Timing\\raw_sigma0.npz": "a58c7a97db92e4227cee4d995dc88c3eaeee45aeccf98bfba04ce0dfe8f9cec9",
+    "24_F_Activation_Timing\\raw_sigma10.npz": "11e4609b5b2b7a2cf71756810ac8ac9d7b40e6bb2a3291d6bd85013b8f927c6f",
+    "33_Seedless_Background_and_Seed_Propagation\\arrival_summary.npz": "fc88509c90d1eb8901720ce46d735135f56e2d4a7934f9d4daf18c9d0b549051",
+    "33_Seedless_Background_and_Seed_Propagation\\summary.json": "a2d97be216f5a51ec2c0633a5c2ff1f17804a677ef0ce4b142a0ffe87eaa70d8"
+  },
+  "cohorts": {
+    "0": {
+      "n": 128,
+      "invariant_pairs": 153,
+      "mean_modal_relation": 0.9680509868421052,
+      "first_unique_cell": [
+        0,
+        1
+      ],
+      "first_t2": 128,
+      "first_t1": 0,
+      "organizer_ever_black": 0,
+      "stable_missing_cells": [],
+      "background_ever_range": [
+        9,
+        10
+      ],
+      "background_black_at128": 0,
+      "first_exact_range": [
+        27,
+        29
+      ]
+    },
+    "10": {
+      "n": 64,
+      "invariant_pairs": 131,
+      "mean_modal_relation": 0.9504111842105263,
+      "first_unique_cell": [
+        0,
+        1
+      ],
+      "first_t2": 63,
+      "first_t1": 1,
+      "organizer_ever_black": 0,
+      "stable_missing_cells": [
+        [
+          3,
+          19
+        ],
+        [
+          58,
+          19
+        ]
+      ],
+      "background_ever_range": [
+        9,
+        17
+      ],
+      "background_black_at128": 0,
+      "first_exact_range": [
+        26,
+        46
+      ]
+    },
+    "independent_confirmation": {
+      "n": 64,
+      "first_cell": [
+        0,
+        1
+      ],
+      "first_time": 2,
+      "source": "Task33"
+    }
+  },
+  "selection": "first three original sigma0 organism indices, no outcome selection",
+  "order_rule": "one common order by sigma0 median first activation, ties by original pixel ID; original IDs retained",
+  "cell_mapping": [
+    {
+      "original_ID": 15,
+      "u": 0,
+      "v": 1,
+      "median_first0": 2.0,
+      "display_rank": 1
+    },
+    {
+      "original_ID": 14,
+      "u": -1,
+      "v": 1,
+      "median_first0": 3.0,
+      "display_rank": 2
+    },
+    {
+      "original_ID": 16,
+      "u": 1,
+      "v": 1,
+      "median_first0": 5.0,
+      "display_rank": 3
+    },
+    {
+      "original_ID": 13,
+      "u": -2,
+      "v": 1,
+      "median_first0": 6.0,
+      "display_rank": 4
+    },
+    {
+      "original_ID": 12,
+      "u": -3,
+      "v": 1,
+      "median_first0": 11.0,
+      "display_rank": 5
+    },
+    {
+      "original_ID": 4,
+      "u": -1,
+      "v": 4,
+      "median_first0": 12.0,
+      "display_rank": 6
+    },
+    {
+      "original_ID": 6,
+      "u": 1,
+      "v": 4,
+      "median_first0": 13.0,
+      "display_rank": 7
+    },
+    {
+      "original_ID": 3,
+      "u": -2,
+      "v": 4,
+      "median_first0": 14.0,
+      "display_rank": 8
+    },
+    {
+      "original_ID": 17,
+      "u": -4,
+      "v": 0,
+      "median_first0": 15.0,
+      "display_rank": 9
+    },
+    {
+      "original_ID": 7,
+      "u": 2,
+      "v": 4,
+      "median_first0": 16.0,
+      "display_rank": 10
+    },
+    {
+      "original_ID": 18,
+      "u": -4,
+      "v": -1,
+      "median_first0": 16.0,
+      "display_rank": 11
+    },
+    {
+      "original_ID": 2,
+      "u": -3,
+      "v": 4,
+      "median_first0": 17.0,
+      "display_rank": 12
+    },
+    {
+      "original_ID": 5,
+      "u": 0,
+      "v": 4,
+      "median_first0": 17.0,
+      "display_rank": 13
+    },
+    {
+      "original_ID": 11,
+      "u": -4,
+      "v": 1,
+      "median_first0": 18.0,
+      "display_rank": 14
+    },
+    {
+      "original_ID": 19,
+      "u": -4,
+      "v": -2,
+      "median_first0": 20.0,
+      "display_rank": 15
+    },
+    {
+      "original_ID": 1,
+      "u": -4,
+      "v": 4,
+      "median_first0": 23.0,
+      "display_rank": 16
+    },
+    {
+      "original_ID": 8,
+      "u": 3,
+      "v": 4,
+      "median_first0": 23.0,
+      "display_rank": 17
+    },
+    {
+      "original_ID": 9,
+      "u": -4,
+      "v": 3,
+      "median_first0": 24.0,
+      "display_rank": 18
+    },
+    {
+      "original_ID": 10,
+      "u": -4,
+      "v": 2,
+      "median_first0": 26.0,
+      "display_rank": 19
+    },
+    {
+      "original_ID": 20,
+      "u": -4,
+      "v": -3,
+      "median_first0": 27.0,
+      "display_rank": 20
+    }
+  ],
+  "black_definition": "strict logit>0; zero white",
+  "stable_definition": "earliest time from which every sampled state through128 remains black; missing=-1, never replaced by128",
+  "packed_bitorder": "little",
+  "figure_data_sha256": "ee827dfa03e60a38ca711ac35f9a0b73ccefb2d8de038942358b38dc48308bc5",
+  "new_simulations": false
+}

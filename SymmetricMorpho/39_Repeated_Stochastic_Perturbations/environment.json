@@ -1,0 +1,89 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "torch": "2.5.1+cu118",
+  "host": "research-gpu",
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1567170211840,
+    "output_bytes": 27801,
+    "inodes_free": 98303504
+  },
+  "mounts": "Dateisystem    Größe Benutzt Verf. Verw% Eingehängt auf\n/dev/sda5       115G     62G   48G   57% /\n/dev/sdc1       1,5T    847M  1,5T    1% /data/claus/private\n",
+  "inodes": "Dateisystem      Inodes IBenutzt    IFrei IUse% Eingehängt auf\n/dev/sdc1      98304000      496 98303504    1% /data/claus/private\n",
+  "RAM": "               gesamt       benutzt     frei      gemns.  Puffer/Cache verfügbar\nSpeicher:       31Gi       8,1Gi       1,8Gi        89Mi        21Gi        23Gi\nAuslager:      8,0Gi       6,3Gi       1,7Gi\n",
+  "GPU": "index, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]\n0, NVIDIA GeForce GTX TITAN X, 690 MiB, 12288 MiB, 0 %\n1, NVIDIA GeForce GTX TITAN X, 1530 MiB, 12288 MiB, 98 %\n",
+  "load": " 09:33:59 up 11 days,  1:10,  3 users,  load average: 1,57, 1,49, 1,45\n",
+  "benchmark": [
+    {
+      "threads": 1,
+      "batch": 8,
+      "seconds_per_batch_step": 0.007062543656502385,
+      "seconds_per_run_step": 0.0008828179570627981
+    },
+    {
+      "threads": 1,
+      "batch": 16,
+      "seconds_per_batch_step": 0.013988137296109926,
+      "seconds_per_run_step": 0.0008742585810068704
+    },
+    {
+      "threads": 1,
+      "batch": 32,
+      "seconds_per_batch_step": 0.03082799757794419,
+      "seconds_per_run_step": 0.0009633749243107559
+    },
+    {
+      "threads": 2,
+      "batch": 8,
+      "seconds_per_batch_step": 0.0035620222643046873,
+      "seconds_per_run_step": 0.0004452527830380859
+    },
+    {
+      "threads": 2,
+      "batch": 16,
+      "seconds_per_batch_step": 0.006226807250641286,
+      "seconds_per_run_step": 0.0003891754531650804
+    },
+    {
+      "threads": 2,
+      "batch": 32,
+      "seconds_per_batch_step": 0.018222425045678392,
+      "seconds_per_run_step": 0.0005694507826774498
+    },
+    {
+      "threads": 4,
+      "batch": 8,
+      "seconds_per_batch_step": 0.0024182015149563085,
+      "seconds_per_run_step": 0.00030227518936953857
+    },
+    {
+      "threads": 4,
+      "batch": 16,
+      "seconds_per_batch_step": 0.004329601562858443,
+      "seconds_per_run_step": 0.0002706000976786527
+    },
+    {
+      "threads": 4,
+      "batch": 32,
+      "seconds_per_batch_step": 0.012443960124073783,
+      "seconds_per_run_step": 0.0003888737538773057
+    }
+  ],
+  "chosen_CPU": {
+    "threads": 4,
+    "batch": 16,
+    "seconds_per_batch_step": 0.004329601562858443,
+    "seconds_per_run_step": 0.0002706000976786527
+  },
+  "root_residuals": {
+    "F0": {
+      "RMS": 1.2160745037110801e-18,
+      "infinity": 1.1102230246251565e-16
+    },
+    "W": {
+      "RMS": 2.0733247781937857e-15,
+      "infinity": 5.773159728050814e-15
+    }
+  }
+}

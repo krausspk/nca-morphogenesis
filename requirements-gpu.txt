@@ -1,0 +1,5 @@
+# Install into a separate environment for faithful original CUDA training:
+# python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+# Then install the non-torch dependencies from requirements.txt.
+# Original experiments: torch 2.5.1+cu118, physical GPU 1; select a free assigned GPU.
+# Do not launch training automatically or displace existing users' GPU jobs.

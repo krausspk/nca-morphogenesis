@@ -1,0 +1,73 @@
+{
+  "source_sha256": "abafe5c199996f5a7d5566732eb3d957cfc3d49827c76a34e13808df8722acb7",
+  "source_origin": "Task18 best.pt, new Task19 update0",
+  "ranking": [
+    "continuous10",
+    "continuous5",
+    "formed48_10",
+    "earlier_update"
+  ],
+  "eligibility": "source0 always candidate; new candidate requires continuous0=32 and continuous5 >= new source baseline continuous5",
+  "stage1_updates": 400,
+  "stage2_extra_max": 400,
+  "max_updates": 800,
+  "safety_stop": "At update200 if continuous0 <28/32, stop immediately and do not repair.",
+  "stage2_gate": "Last400 continuous0 >=31 AND continuous5 >=29; AND some new eligible checkpoint continuous10 >=16.",
+  "fixed_mixture": [
+    0.2,
+    0.3,
+    0.5
+  ],
+  "sigma_train_degrees": [
+    0,
+    5,
+    10
+  ],
+  "validation_updates": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800
+  ],
+  "validation_samples": 32,
+  "test_samples": 64,
+  "train_seed": 195720,
+  "validation_seed": 195730,
+  "test_seed": 195740,
+  "test_sigmas": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "train_horizon": 128,
+  "test_horizon": 256,
+  "early_times": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late_times": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "group_loss_weights": [
+    0.5,
+    0.5
+  ],
+  "lr": 0.0001,
+  "batch": 8,
+  "clip": 1,
+  "max_seconds_per_update": 0.2,
+  "max_allocated_mib": 1024
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "parent_update": 10000,
+  "weight_hash": "d1e4e3452c14645fe2331eb742e12d43ebcb05d2c3167a027827d1d867f081b7",
+  "Adam_moments_and_steps_exact": true,
+  "all_training_and_global_rng_exact": true,
+  "old_learning_rate": 0.001,
+  "new_learning_rate": 0.0003,
+  "original_checkpoint_unchanged": true,
+  "original_validation_baseline_exact": true
+}

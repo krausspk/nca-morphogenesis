@@ -1,0 +1,29 @@
+{
+  "resolved": true,
+  "reason": "OS ENOSPC writing completed F simulation archive on full system partition",
+  "moves": [
+    {
+      "source": "/home/claus/projects/SymmetricMorpho/35_Fixed_Point_Verification_and_Spectral_Stability/W_relaxation.npz",
+      "destination": "/data/claus/private/SymmetricMorpho/35_Fixed_Point_Verification_and_Spectral_Stability/W_relaxation.npz",
+      "bytes": 166687002,
+      "sha256": "3f7eadfac671698afcfb775fa4405968c881bc7553a0ef867b84794f0e439470"
+    },
+    {
+      "source": "/home/claus/projects/SymmetricMorpho/35_Fixed_Point_Verification_and_Spectral_Stability/F0_relaxation.npz",
+      "destination": "/data/claus/private/SymmetricMorpho/35_Fixed_Point_Verification_and_Spectral_Stability/F0_relaxation_incomplete_attempt1.npz.partial",
+      "bytes": 151014237,
+      "sha256": "d530079c3a1eec21d4e183897423d7187f3f6f75bbc88c488b81b28872cc42d2"
+    }
+  ],
+  "data_directory": "/data/claus/private/SymmetricMorpho/35_Fixed_Point_Verification_and_Spectral_Stability",
+  "action": "one deterministic repeat of F30 probes, same code/starts/seeds/amplitudes/horizon",
+  "retained": "complete W, roots and all spectra unchanged; incomplete F archive retained privately for provenance",
+  "system_free_after_moves": 318132224,
+  "start_UTC": "2026-11-26T14:26:33Z",
+  "identical_prior_progress_lines": [
+    "F0 0 active 31 max RMS 0.0010000000000000009",
+    "F0 1024 active 31 max RMS 1.5182656399257504e-08",
+    "F0 2048 active 31 max RMS 2.1086831651843168e-13",
+    "F0 3072 active 31 max RMS 1.022870411231981e-15"
+  ]
+}

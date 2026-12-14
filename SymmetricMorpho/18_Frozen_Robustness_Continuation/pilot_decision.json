@@ -1,0 +1,20 @@
+{
+  "continue_phase2": true,
+  "qualifying_updates": [
+    200
+  ],
+  "source_continuous5": 28,
+  "source_continuous10": 9,
+  "last200_continuous0": 32,
+  "minimum_last200_continuous0": 28,
+  "rule": "New eligible +2 at5 OR nonworse5 and +3 at10; AND last200 cont0>=28.",
+  "next_distribution": [
+    0.2,
+    0.4,
+    0.4
+  ],
+  "resume": "state_200.pt end weights, Adam and all four RNG states; never best.pt",
+  "decision_based_on_validation_only": true,
+  "final_test_not_run": true,
+  "continue": true
+}

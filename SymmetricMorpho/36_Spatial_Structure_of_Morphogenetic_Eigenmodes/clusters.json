@@ -1,0 +1,34 @@
+[
+  {
+    "cluster_id": "C00",
+    "members": [
+      29,
+      32
+    ],
+    "rank": 2,
+    "max_principal_angle_rad": 2.9638597232240714e-11,
+    "basis_condition": 6.996786036695024,
+    "statistics": {
+      "IPR": 0.07784677082139879,
+      "N_eff": 12.845747992479561,
+      "N_eff_fraction": 0.022301645820277015,
+      "energy_black": 0.11370196538435849,
+      "energy_adjacent": 0.11430264096001774,
+      "energy_other_white": 0.7719953936556235,
+      "mean_distance": 3.1483989700248523,
+      "enrichment_black": 3.2746166030695245,
+      "enrichment_adjacent": 1.6881620818710315,
+      "enrichment_other_white": 0.8600954482507528,
+      "within_d0": 0.11370196538435849,
+      "within_d1": 0.22800460634437625,
+      "within_d2": 0.5134911969339777,
+      "within_d3": 0.6215155232747155,
+      "within_d4": 0.6800084746433811,
+      "within_d6": 0.9213305907699852,
+      "within_d8": 0.9952120569221897,
+      "d50": 2,
+      "d90": 6,
+      "d95": 7
+    }
+  }
+]

@@ -1,0 +1,240 @@
+{
+  "task": 37,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "sources": {
+    "roots.npz": "8b1605c1393434ef2bd21db256e865e83be62f895f36c9b056f7d81a4efd4ed9",
+    "target.npz": "8be4407caf38a8eb60381a81b4cd328663600a465e56ab336a14ef69bed3a7bb",
+    "common.py": "e2a4111b489fb02ffbd261eb952e5f026e84224c69d2265caa6d1a63c17350b5",
+    "verification.json": "596bde45ef85301ae9575f005569ff81930f00f3c9e77c23c9a755bf99b8e653",
+    "manifest.sha256": "745754a6d60129f93225c39688b92c2cdae2cccba7c92bf7f8c34ef6f41fbd33"
+  },
+  "previous_manifests": {
+    "36_Spatial_Structure_of_Morphogenetic_Eigenmodes": "e1c6e35ddbc2cebf676037ce4e57155512a65130c5a533ae545ced397881825d",
+    "34_Localized_Excitations_and_Background_Competence": "d00c866332fe9c48cdfcc23016e26e21796b6aa519b8f20aba6e7657be09f15c",
+    "27_Early_PCA_Morphogenesis": "1f2e4c3394c72346932e8bafad2110afc931ccd065213e285150c74fcd1525c7",
+    "33_Seedless_Background_and_Seed_Propagation": "4b277263121af159336f8d21ecc633683de33b592e8f35969e33f4aaa5177c6a",
+    "28_Hidden_Individuality": "8747bba21d4a4d913b820c83edd8e647fe93d39a20e9396b9179f5f3ab45428e",
+    "30_Collective_Stabilization_D": "d103ca92978b24d6d6af59d27b09765ebba1ff4e9ce93e4c46cb29c2e6580bb5",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging": "100d17cdaa83d8f3d985af36a121310713b6347f611225adc2386d3d814f1512",
+    "26_PCA_Causal_Interventions": "001e5d76951635fd8808bec8a9f3216749cf2f464544ee83cfc7b14e18b712f1",
+    "25_Hidden_Morphogenetic_Fields": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5",
+    "20_Frozen_Robustness_From_Scratch": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7",
+    "24_F_Activation_Timing": "454493c57f635e9d0def48c45cb376b98016587c22cccaf3ef523dc8a2973385",
+    "22_Relative_Position_Probes": "c5c9511a9eca8315d9ab655f888d07ba24c258125e3f8035f8741776a49b8212",
+    "29_Local_Cell_Attractors": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182",
+    "32_Late_Fixed_Points_and_Collective_Stabilization": "40dc144db0f652d56d565d473613db9bcf358b57599762ddd203f75483c825cd",
+    "35_Fixed_Point_Verification_and_Spectral_Stability": "745754a6d60129f93225c39688b92c2cdae2cccba7c92bf7f8c34ef6f41fbd33",
+    "23_Position_Probe_Followup": "c4b2f2cf9892bb2eb3878292fcbd3e6c61edd77370cc005b7cd79fa2961c207b",
+    "21_Frozen_Robustness_J": "e45ffa3d6089be392bd2ab02768247186160e3ae8de79188adccd08044fe4385"
+  },
+  "roots_keys": {
+    "W": [
+      24,
+      24,
+      16
+    ],
+    "F": [
+      8,
+      24,
+      24,
+      16
+    ],
+    "F_starts": [
+      8,
+      24,
+      24,
+      16
+    ],
+    "uniform_start": [
+      16
+    ],
+    "uniform_root": [
+      16
+    ],
+    "representative_ids": [
+      1
+    ],
+    "cluster_representative": [
+      8
+    ],
+    "pair_L2": [
+      8,
+      8
+    ],
+    "pair_RMS": [
+      8,
+      8
+    ],
+    "pair_infinity": [
+      8,
+      8
+    ],
+    "pair_max_cell_L2": [
+      8,
+      8
+    ]
+  },
+  "grid": [
+    24,
+    24,
+    16
+  ],
+  "theta": 0,
+  "dtype": "float64",
+  "device": "CPU",
+  "threads": 2,
+  "interpolation": "(1-alpha)*W+alpha*F0; exact stored endpoints, no clipping/seed/noise",
+  "coarse_alphas": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15,
+    0.16,
+    0.17,
+    0.18,
+    0.19,
+    0.2,
+    0.21,
+    0.22,
+    0.23,
+    0.24,
+    0.25,
+    0.26,
+    0.27,
+    0.28,
+    0.29,
+    0.3,
+    0.31,
+    0.32,
+    0.33,
+    0.34,
+    0.35000000000000003,
+    0.36,
+    0.37,
+    0.38,
+    0.39,
+    0.4,
+    0.41000000000000003,
+    0.42,
+    0.43,
+    0.44,
+    0.45,
+    0.46,
+    0.47000000000000003,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.5700000000000001,
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67,
+    0.68,
+    0.6900000000000001,
+    0.7000000000000001,
+    0.71,
+    0.72,
+    0.73,
+    0.74,
+    0.75,
+    0.76,
+    0.77,
+    0.78,
+    0.79,
+    0.8,
+    0.81,
+    0.8200000000000001,
+    0.8300000000000001,
+    0.84,
+    0.85,
+    0.86,
+    0.87,
+    0.88,
+    0.89,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.9400000000000001,
+    0.9500000000000001,
+    0.96,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+  ],
+  "horizon": 4096,
+  "unresolved_horizon": 10000,
+  "early_stop": "only primary microscopic return for32 consecutive updates",
+  "criteria": {
+    "primary": [
+      1e-10,
+      1e-08
+    ],
+    "loose": [
+      1e-09,
+      1e-07
+    ],
+    "strict": [
+      1e-11,
+      1e-09
+    ],
+    "consecutive": 32
+  },
+  "refinement": {
+    "primary": "lowest-alpha adjacent resolved W/F0 coarse pair",
+    "width": 1e-06,
+    "max_midpoints": 24,
+    "unresolved_subdivision_max": 16,
+    "other_transitions_max": 2,
+    "other_width": 0.0001
+  },
+  "selected_pair": "narrowest resolved opposite pair with identical initial mask from primary history, else narrowest primary pair; retain primary independently",
+  "robustness": "independent Torch originalfloat64 and independently validated Task35 NumPy from exact saved starts, no early stop; classifications and full scalar/checkpoint comparisons; if sensitive choose nearest wider primary-history pair with successful repeat",
+  "comparison_tolerances": {
+    "checkpoint_rms": 1e-07,
+    "scalar_abs": 1e-06,
+    "mask_exact": true
+  },
+  "separation_growth": "first t with pair RMS >= max(10*initial_pair_RMS,1e-8)",
+  "numerical_plot_floor": 1e-13,
+  "snapshot_rule": "0, last frame before first mask divergence, first mask divergence, halfway from divergence to convergence, max convergence; fill gaps by equally spaced actual times to 5..7 unique; same timecolumns",
+  "common_horizon": "max selected return horizons, cap10000; actual trajectories rerun without earlystop",
+  "shifted_F": "all576 translations explicitly at final state; primary criterion for final32 states, preserve row/col shift; only stationary candidates examined",
+  "other_stationary": "final32 outgoing step RMS<=1e-10 AND max<=1e-8; candidate only, no stability claim",
+  "unresolved_diagnostics": "last512 mask changes, exact packed-mask period candidates1..128, step and rootdistance ranges; no forced attractor label",
+  "resources": {
+    "output_target_MiB": 256,
+    "hard_limit_MiB": 512,
+    "peak_estimate_MiB": 200,
+    "RAM_estimate_GiB": 2,
+    "reserve_GiB": 5,
+    "reserve_inodes": 5000,
+    "storage": "/data/claus/private/SymmetricMorpho/37_Morphogenetic_Basin_Boundary"
+  },
+  "no_followup": "noTask38; no manuscript edits; no training"
+}

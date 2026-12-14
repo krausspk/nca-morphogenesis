@@ -1,0 +1,9 @@
+{
+  "resolved": true,
+  "reason": "Missing target.npz at transition to F probes, before any F update",
+  "retained": "All roots, Fourier, threeArnoldi, complete dense spectrum andall42 completed W probes unchanged",
+  "action": "create target from unchanged Task34 reference; run only original F experiment once",
+  "W_npz_before_sha256": "3f7eadfac671698afcfb775fa4405968c881bc7553a0ef867b84794f0e439470",
+  "start_UTC": "2026-11-26T14:21:54Z",
+  "additional_archive_failure": "STORAGE_RECOVERY.json"
+}

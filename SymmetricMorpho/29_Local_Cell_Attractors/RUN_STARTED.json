@@ -1,0 +1,7 @@
+{
+  "local_trajectories": 1248,
+  "contexts": 96,
+  "controls": 96,
+  "max_tau": 64,
+  "plan_sha256": "baa1901fb238fb4298c4d6edaebc17f5c0e3796b72c8d8421f9d3b340c2e4975"
+}

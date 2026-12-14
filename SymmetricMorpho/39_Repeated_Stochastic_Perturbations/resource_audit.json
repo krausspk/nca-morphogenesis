@@ -1,0 +1,16 @@
+{
+  "primary_seconds": 3047.1657814979553,
+  "wall_seconds_to_report": 3721.3536701202393,
+  "limit_seconds": 14400,
+  "device": "CPU float64 4threads; busy GPU1 respected",
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566882795520,
+    "output_bytes": 287131050,
+    "inodes_free": 98303347
+  },
+  "optional_extra_simulations": false,
+  "manuscript_changed": false,
+  "training": false,
+  "io_recovery_documented": true
+}

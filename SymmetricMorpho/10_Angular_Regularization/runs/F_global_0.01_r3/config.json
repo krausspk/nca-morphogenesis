@@ -1,0 +1,25 @@
+{
+  "glyph": "F",
+  "dose": 0.01,
+  "scope": "global",
+  "replica": 2,
+  "train_seed": 105722,
+  "validation_seed": 85730,
+  "test_seed": 105740,
+  "updates": 6000,
+  "batch": 8,
+  "validate_every": 200,
+  "validation": 64,
+  "device": "cuda",
+  "capture": true,
+  "torch": "2.5.1+cu118",
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "lr": 0.001,
+  "gradient_clip": 1.0
+}

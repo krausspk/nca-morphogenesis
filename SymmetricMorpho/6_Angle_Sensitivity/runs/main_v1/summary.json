@@ -1,0 +1,1351 @@
+{
+  "n": 256,
+  "excluded_ids": [],
+  "control_continuous": 256,
+  "horizon": 512,
+  "bootstrap_seed": 65741,
+  "pulses": {
+    "90": {
+      "total_loss": 148,
+      "affected_sites": 4,
+      "total_recovered": 45,
+      "total_final_exact": 147349,
+      "maximum_observed_error": 5,
+      "first_error_max": 98,
+      "first_recovery_max": 122,
+      "regions": {
+        "J": {
+          "sites": 21,
+          "loss_probability": 0.0,
+          "loss_count": 0,
+          "branches": 5376,
+          "loss_ci95_seed_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "final_exact": 1.0,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0,
+          "mean_integrated_error": 0.0,
+          "mean_soft_iou": 0.9999127984046936,
+          "mean_minimum_soft_iou": 0.9998919367790222
+        },
+        "rim": {
+          "sites": 42,
+          "loss_probability": 0.013764880952380952,
+          "loss_count": 148,
+          "branches": 10752,
+          "loss_ci95_seed_bootstrap": [
+            0.011811755952380952,
+            0.015625
+          ],
+          "final_exact": 0.9900483630952381,
+          "final_at_most_two": 0.9983258928571429,
+          "mean_max_error": 0.0262276791036129,
+          "mean_integrated_error": 6.269810199737549,
+          "mean_soft_iou": 0.9993526935577393,
+          "mean_minimum_soft_iou": 0.9986481666564941
+        },
+        "middle": {
+          "sites": 273,
+          "loss_probability": 0.0,
+          "loss_count": 0,
+          "branches": 69888,
+          "loss_ci95_seed_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "final_exact": 1.0,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0,
+          "mean_integrated_error": 0.0,
+          "mean_soft_iou": 0.9999130368232727,
+          "mean_minimum_soft_iou": 0.9998927116394043
+        },
+        "far": {
+          "sites": 240,
+          "loss_probability": 0.0,
+          "loss_count": 0,
+          "branches": 61440,
+          "loss_ci95_seed_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "final_exact": 1.0,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0,
+          "mean_integrated_error": 0.0,
+          "mean_soft_iou": 0.9999130368232727,
+          "mean_minimum_soft_iou": 0.9998927712440491
+        }
+      },
+      "spearman": {
+        "all": {
+          "distance": -0.12404907754872173,
+          "omega": 0.12045111864229445,
+          "abs_omega": -0.1399513581932575,
+          "angle_dispersion": -0.14006119244863785,
+          "gradient": 0.1433286731568009,
+          "laplacian": 0.1333988734373624,
+          "angle_cos_weighted": -0.13716595887312044,
+          "angle_sin_weighted": 0.002665860147578697,
+          "relative_phase_cos_weighted": -0.1041246277786737,
+          "relative_phase_sin_weighted": 0.09037709009773447
+        },
+        "d_le_3": {
+          "distance": -0.12964566978097927,
+          "omega": 0.09909751445683249,
+          "abs_omega": -0.25054408159714464,
+          "angle_dispersion": -0.2514994765171074,
+          "gradient": 0.2768536810137757,
+          "laplacian": 0.199901561908633,
+          "angle_cos_weighted": -0.22901145678032755,
+          "angle_sin_weighted": 0.021249300806069467,
+          "relative_phase_cos_weighted": -0.027923887384844154,
+          "relative_phase_sin_weighted": 0.07662267258101763
+        },
+        "J": {
+          "distance": null,
+          "omega": null,
+          "abs_omega": null,
+          "angle_dispersion": null,
+          "gradient": null,
+          "laplacian": null,
+          "angle_cos_weighted": null,
+          "angle_sin_weighted": null,
+          "relative_phase_cos_weighted": null,
+          "relative_phase_sin_weighted": null
+        },
+        "rim": {
+          "distance": null,
+          "omega": 0.03340669059691337,
+          "abs_omega": -0.2989103411028582,
+          "angle_dispersion": -0.3051144407851421,
+          "gradient": 0.4788292318890916,
+          "laplacian": 0.4875786032359023,
+          "angle_cos_weighted": -0.3448843105433723,
+          "angle_sin_weighted": 0.09815203856331213,
+          "relative_phase_cos_weighted": -0.1934406465040317,
+          "relative_phase_sin_weighted": 0.3243630577481255
+        }
+      },
+      "response_spearman": {
+        "all": 0.13816524715246337,
+        "d_le_3": 0.23661508255713504,
+        "J": null,
+        "rim": 0.3970623796661703
+      },
+      "local_feature_quartiles": {
+        "abs_omega": [
+          {
+            "sites": 37,
+            "mean_loss": 0.015625
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          }
+        ],
+        "gradient": [
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.015625
+          }
+        ],
+        "laplacian": [
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.015625
+          }
+        ],
+        "angle_dispersion": [
+          {
+            "sites": 37,
+            "mean_loss": 0.015625
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          }
+        ]
+      },
+      "highest_loss_sites": [
+        {
+          "relative": [
+            21,
+            1
+          ],
+          "site": 505,
+          "distance": 1,
+          "loss_per_pulse": [
+            109,
+            0
+          ],
+          "neighbors": [
+            481,
+            504,
+            506,
+            529
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              52
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            43,
+            0
+          ],
+          "final_exact_per_pulse": [
+            186,
+            256
+          ],
+          "features": {
+            "omega": -9.511117241345346e-05,
+            "abs_omega": 0.0011307090753689408,
+            "angle_R": 0.9999452233314514,
+            "phase_R": 0.04458574578166008,
+            "gx": 2.0780045986175537,
+            "gy": 2.0755693912506104,
+            "gradient": 2.93721079826355,
+            "laplacian": 1.9590914249420166
+          },
+          "first_step_response_per_pulse": [
+            0.21103957295417786,
+            0.41192731261253357
+          ],
+          "example_id_per_pulse": [
+            1,
+            null
+          ]
+        },
+        {
+          "relative": [
+            2,
+            0
+          ],
+          "site": 48,
+          "distance": 1,
+          "loss_per_pulse": [
+            36,
+            0
+          ],
+          "neighbors": [
+            24,
+            49,
+            71,
+            72
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            220,
+            256
+          ],
+          "features": {
+            "omega": 8.275092841358855e-05,
+            "abs_omega": 0.0019854637794196606,
+            "angle_R": 0.9997343420982361,
+            "phase_R": 0.03870885446667671,
+            "gx": 0.49574995040893555,
+            "gy": 2.3495500087738037,
+            "gradient": 2.4015374183654785,
+            "laplacian": 1.5908221006393433
+          },
+          "first_step_response_per_pulse": [
+            0.12916819751262665,
+            0.20443309843540192
+          ],
+          "example_id_per_pulse": [
+            5,
+            null
+          ]
+        },
+        {
+          "relative": [
+            3,
+            20
+          ],
+          "site": 92,
+          "distance": 1,
+          "loss_per_pulse": [
+            2,
+            71
+          ],
+          "neighbors": [
+            68,
+            91,
+            93,
+            116
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            2,
+            71
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": -3.7934441934339702e-06,
+            "abs_omega": 0.0017889105947688222,
+            "angle_R": 0.9998550415039062,
+            "phase_R": 0.03673515096306801,
+            "gx": 2.090744733810425,
+            "gy": 2.1090357303619385,
+            "gradient": 2.9701554775238037,
+            "laplacian": 1.7374365329742432
+          },
+          "first_step_response_per_pulse": [
+            0.21186840534210205,
+            0.4579097032546997
+          ],
+          "example_id_per_pulse": [
+            1,
+            2
+          ]
+        },
+        {
+          "relative": [
+            2,
+            1
+          ],
+          "site": 49,
+          "distance": 1,
+          "loss_per_pulse": [
+            1,
+            1
+          ],
+          "neighbors": [
+            25,
+            48,
+            50,
+            73
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              36,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            1
+          ],
+          "final_exact_per_pulse": [
+            255,
+            256
+          ],
+          "features": {
+            "omega": 6.010894139762968e-06,
+            "abs_omega": 0.0006050378433428705,
+            "angle_R": 0.9999853372573853,
+            "phase_R": 0.03991635516285896,
+            "gx": 2.208373785018921,
+            "gy": 2.097576856613159,
+            "gradient": 3.0457823276519775,
+            "laplacian": 1.945448398590088
+          },
+          "first_step_response_per_pulse": [
+            0.3225388526916504,
+            0.3822576105594635
+          ],
+          "example_id_per_pulse": [
+            243,
+            243
+          ]
+        },
+        {
+          "relative": [
+            0,
+            0
+          ],
+          "site": 0,
+          "distance": 2,
+          "loss_per_pulse": [
+            0,
+            0
+          ],
+          "neighbors": [
+            1,
+            23,
+            24,
+            552
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": -1.239405173691921e-05,
+            "abs_omega": 0.013075930066406727,
+            "angle_R": 0.9905314445495605,
+            "phase_R": 0.036185335367918015,
+            "gx": 0.4318682849407196,
+            "gy": 0.8959506154060364,
+            "gradient": 0.9952988028526306,
+            "laplacian": 0.6932621002197266
+          },
+          "first_step_response_per_pulse": [
+            0.19632451236248016,
+            0.16517271101474762
+          ],
+          "example_id_per_pulse": [
+            null,
+            null
+          ]
+        },
+        {
+          "relative": [
+            0,
+            1
+          ],
+          "site": 1,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            0
+          ],
+          "neighbors": [
+            0,
+            2,
+            25,
+            553
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": 7.593516784254462e-05,
+            "abs_omega": 0.0015708217397332191,
+            "angle_R": 0.9999046325683594,
+            "phase_R": 0.03916674107313156,
+            "gx": 2.363708734512329,
+            "gy": 0.2532576024532318,
+            "gradient": 2.377250909805298,
+            "laplacian": 1.0124253034591675
+          },
+          "first_step_response_per_pulse": [
+            0.13244864344596863,
+            0.27119171619415283
+          ],
+          "example_id_per_pulse": [
+            null,
+            null
+          ]
+        },
+        {
+          "relative": [
+            0,
+            2
+          ],
+          "site": 2,
+          "distance": 0,
+          "loss_per_pulse": [
+            0,
+            0
+          ],
+          "neighbors": [
+            1,
+            3,
+            26,
+            554
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": 0.15148669481277466,
+            "abs_omega": 0.15148669481277466,
+            "angle_R": 0.026546623557806015,
+            "phase_R": 0.009349088184535503,
+            "gx": 0.04957716539502144,
+            "gy": 0.04920102283358574,
+            "gradient": 0.07180081307888031,
+            "laplacian": 2.1035268306732178
+          },
+          "first_step_response_per_pulse": [
+            0.0059632970951497555,
+            0.008260948583483696
+          ],
+          "example_id_per_pulse": [
+            null,
+            null
+          ]
+        },
+        {
+          "relative": [
+            0,
+            3
+          ],
+          "site": 3,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            0
+          ],
+          "neighbors": [
+            2,
+            4,
+            27,
+            555
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": -1.8751125026028603e-05,
+            "abs_omega": 0.001407658215612173,
+            "angle_R": 0.9999207854270935,
+            "phase_R": 0.04206293448805809,
+            "gx": 2.3014822006225586,
+            "gy": 0.07730298489332199,
+            "gradient": 2.302837371826172,
+            "laplacian": 0.9823549389839172
+          },
+          "first_step_response_per_pulse": [
+            0.11986401677131653,
+            0.24857598543167114
+          ],
+          "example_id_per_pulse": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "180": {
+      "total_loss": 1159,
+      "affected_sites": 15,
+      "total_recovered": 637,
+      "total_final_exact": 146931,
+      "maximum_observed_error": 4,
+      "first_error_max": 32,
+      "first_recovery_max": 77,
+      "regions": {
+        "J": {
+          "sites": 21,
+          "loss_probability": 0.033482142857142856,
+          "loss_count": 180,
+          "branches": 5376,
+          "loss_ci95_seed_bootstrap": [
+            0.03087797619047619,
+            0.03608630952380953
+          ],
+          "final_exact": 0.9665178571428571,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0334821417927742,
+          "mean_integrated_error": 16.432662963867188,
+          "mean_soft_iou": 0.9983845949172974,
+          "mean_minimum_soft_iou": 0.9982976317405701
+        },
+        "rim": {
+          "sites": 42,
+          "loss_probability": 0.09105282738095238,
+          "loss_count": 979,
+          "branches": 10752,
+          "loss_ci95_seed_bootstrap": [
+            0.087890625,
+            0.09440104166666666
+          ],
+          "final_exact": 0.9679129464285714,
+          "final_at_most_two": 0.9996279761904762,
+          "mean_max_error": 0.0944010391831398,
+          "mean_integrated_error": 17.431640625,
+          "mean_soft_iou": 0.9983481168746948,
+          "mean_minimum_soft_iou": 0.9946366548538208
+        },
+        "middle": {
+          "sites": 273,
+          "loss_probability": 0.0,
+          "loss_count": 0,
+          "branches": 69888,
+          "loss_ci95_seed_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "final_exact": 1.0,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0,
+          "mean_integrated_error": 0.0,
+          "mean_soft_iou": 0.9999129176139832,
+          "mean_minimum_soft_iou": 0.9998922348022461
+        },
+        "far": {
+          "sites": 240,
+          "loss_probability": 0.0,
+          "loss_count": 0,
+          "branches": 61440,
+          "loss_ci95_seed_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "final_exact": 1.0,
+          "final_at_most_two": 1.0,
+          "mean_max_error": 0.0,
+          "mean_integrated_error": 0.0,
+          "mean_soft_iou": 0.9999130368232727,
+          "mean_minimum_soft_iou": 0.9998927712440491
+        }
+      },
+      "spearman": {
+        "all": {
+          "distance": -0.24464392940731552,
+          "omega": 0.23174796232197917,
+          "abs_omega": -0.2574228292745821,
+          "angle_dispersion": -0.2566296609395308,
+          "gradient": 0.2640031099102876,
+          "laplacian": 0.24668463573125649,
+          "angle_cos_weighted": -0.018522780392724005,
+          "angle_sin_weighted": 0.012891152280988924,
+          "relative_phase_cos_weighted": -0.18936698718144643,
+          "relative_phase_sin_weighted": 0.025218049203114736
+        },
+        "d_le_3": {
+          "distance": -0.279040417905231,
+          "omega": 0.1719788088446741,
+          "abs_omega": -0.37321684580214787,
+          "angle_dispersion": -0.3660955334881858,
+          "gradient": 0.4272539997874972,
+          "laplacian": 0.2902915494573319,
+          "angle_cos_weighted": -0.03595644242295249,
+          "angle_sin_weighted": -0.008842443379420792,
+          "relative_phase_cos_weighted": 0.05475105229176136,
+          "relative_phase_sin_weighted": -0.06225405280915158
+        },
+        "J": {
+          "distance": null,
+          "omega": -0.14770978917519928,
+          "abs_omega": -0.22156468376279892,
+          "angle_dispersion": -0.14770978917519928,
+          "gradient": 0.33234702564419843,
+          "laplacian": 0.25849213105659874,
+          "angle_cos_weighted": 0.3692744729379982,
+          "angle_sin_weighted": 0.25849213105659874,
+          "relative_phase_cos_weighted": 0.29541957835039856,
+          "relative_phase_sin_weighted": -0.07385489458759964
+        },
+        "rim": {
+          "distance": null,
+          "omega": -0.21886424424120365,
+          "abs_omega": 0.13135718100972507,
+          "angle_dispersion": 0.13290255960983946,
+          "gradient": 0.19153036025168,
+          "laplacian": 0.21123393740313873,
+          "angle_cos_weighted": -0.19896749476473058,
+          "angle_sin_weighted": -0.19095084327663708,
+          "relative_phase_cos_weighted": -0.21200662670319595,
+          "relative_phase_sin_weighted": 0.05341214786645438
+        }
+      },
+      "response_spearman": {
+        "all": 0.2684509170775099,
+        "d_le_3": 0.46251774880422797,
+        "J": 0.3692744729379982,
+        "rim": 0.40063940207966137
+      },
+      "local_feature_quartiles": {
+        "abs_omega": [
+          {
+            "sites": 37,
+            "mean_loss": 0.07738597972972973
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.044974662162162164
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          }
+        ],
+        "gradient": [
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.020586993243243243
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.10177364864864864
+          }
+        ],
+        "laplacian": [
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.05373733108108108
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.06862331081081081
+          }
+        ],
+        "angle_dispersion": [
+          {
+            "sites": 37,
+            "mean_loss": 0.07801942567567567
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.044341216216216214
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          },
+          {
+            "sites": 37,
+            "mean_loss": 0.0
+          }
+        ]
+      },
+      "highest_loss_sites": [
+        {
+          "relative": [
+            21,
+            3
+          ],
+          "site": 507,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            256
+          ],
+          "neighbors": [
+            483,
+            506,
+            508,
+            531
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            256
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": 0.0001487256959080696,
+            "abs_omega": 0.0026908712461590767,
+            "angle_R": 0.9996882081031799,
+            "phase_R": 0.033116355538368225,
+            "gx": 2.157353401184082,
+            "gy": 1.9074406623840332,
+            "gradient": 2.879770517349243,
+            "laplacian": 1.7266356945037842
+          },
+          "first_step_response_per_pulse": [
+            0.17025327682495117,
+            0.41011467576026917
+          ],
+          "example_id_per_pulse": [
+            null,
+            0
+          ]
+        },
+        {
+          "relative": [
+            2,
+            19
+          ],
+          "site": 67,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            214
+          ],
+          "neighbors": [
+            43,
+            66,
+            68,
+            91
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            4
+          ],
+          "final_exact_per_pulse": [
+            256,
+            46
+          ],
+          "features": {
+            "omega": -2.331181531189941e-05,
+            "abs_omega": 0.003073807107284665,
+            "angle_R": 0.9993707537651062,
+            "phase_R": 0.03669922426342964,
+            "gx": 2.1463236808776855,
+            "gy": 0.5554136633872986,
+            "gradient": 2.21728253364563,
+            "laplacian": 0.9224820137023926
+          },
+          "first_step_response_per_pulse": [
+            0.14526993036270142,
+            0.29920700192451477
+          ],
+          "example_id_per_pulse": [
+            null,
+            0
+          ]
+        },
+        {
+          "relative": [
+            1,
+            20
+          ],
+          "site": 44,
+          "distance": 0,
+          "loss_per_pulse": [
+            0,
+            180
+          ],
+          "neighbors": [
+            20,
+            43,
+            45,
+            68
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              9,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            0
+          ],
+          "final_exact_per_pulse": [
+            256,
+            76
+          ],
+          "features": {
+            "omega": 0.007492112927138805,
+            "abs_omega": 0.008312439545989037,
+            "angle_R": 0.9196916222572327,
+            "phase_R": 0.040392111986875534,
+            "gx": 0.5759629607200623,
+            "gy": 2.0575950145721436,
+            "gradient": 2.1482858657836914,
+            "laplacian": 2.7616419792175293
+          },
+          "first_step_response_per_pulse": [
+            0.1602609008550644,
+            0.2671607732772827
+          ],
+          "example_id_per_pulse": [
+            null,
+            0
+          ]
+        },
+        {
+          "relative": [
+            4,
+            22
+          ],
+          "site": 118,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            159
+          ],
+          "neighbors": [
+            94,
+            117,
+            119,
+            142
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            114
+          ],
+          "final_exact_per_pulse": [
+            256,
+            211
+          ],
+          "features": {
+            "omega": 2.3537941160611808e-05,
+            "abs_omega": 0.00447112089022994,
+            "angle_R": 0.9987795948982239,
+            "phase_R": 0.039120033383369446,
+            "gx": 0.34002766013145447,
+            "gy": 2.284395456314087,
+            "gradient": 2.3096749782562256,
+            "laplacian": 1.0037585496902466
+          },
+          "first_step_response_per_pulse": [
+            0.12028186768293381,
+            0.2600403428077698
+          ],
+          "example_id_per_pulse": [
+            null,
+            2
+          ]
+        },
+        {
+          "relative": [
+            4,
+            0
+          ],
+          "site": 96,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            79
+          ],
+          "neighbors": [
+            72,
+            97,
+            119,
+            120
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            23
+          ],
+          "final_exact_per_pulse": [
+            256,
+            200
+          ],
+          "features": {
+            "omega": -0.0002549969940446317,
+            "abs_omega": 0.005066633690148592,
+            "angle_R": 0.9989895820617676,
+            "phase_R": 0.043372880667448044,
+            "gx": 0.4039744734764099,
+            "gy": 2.339409112930298,
+            "gradient": 2.3741462230682373,
+            "laplacian": 1.2882565259933472
+          },
+          "first_step_response_per_pulse": [
+            0.09991690516471863,
+            0.2853570580482483
+          ],
+          "example_id_per_pulse": [
+            null,
+            0
+          ]
+        },
+        {
+          "relative": [
+            3,
+            20
+          ],
+          "site": 92,
+          "distance": 1,
+          "loss_per_pulse": [
+            2,
+            71
+          ],
+          "neighbors": [
+            68,
+            91,
+            93,
+            116
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            2,
+            71
+          ],
+          "final_exact_per_pulse": [
+            256,
+            256
+          ],
+          "features": {
+            "omega": -3.7934441934339702e-06,
+            "abs_omega": 0.0017889105947688222,
+            "angle_R": 0.9998550415039062,
+            "phase_R": 0.03673515096306801,
+            "gx": 2.090744733810425,
+            "gy": 2.1090357303619385,
+            "gradient": 2.9701554775238037,
+            "laplacian": 1.7374365329742432
+          },
+          "first_step_response_per_pulse": [
+            0.21186840534210205,
+            0.4579097032546997
+          ],
+          "example_id_per_pulse": [
+            1,
+            2
+          ]
+        },
+        {
+          "relative": [
+            19,
+            21
+          ],
+          "site": 477,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            56
+          ],
+          "neighbors": [
+            453,
+            476,
+            478,
+            501
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            53
+          ],
+          "final_exact_per_pulse": [
+            256,
+            253
+          ],
+          "features": {
+            "omega": -2.4615030270069838e-05,
+            "abs_omega": 0.0031934725120663643,
+            "angle_R": 0.9996254444122314,
+            "phase_R": 0.037742264568805695,
+            "gx": 0.3842010796070099,
+            "gy": 2.2760298252105713,
+            "gradient": 2.308253526687622,
+            "laplacian": 1.0010045766830444
+          },
+          "first_step_response_per_pulse": [
+            0.09657087177038193,
+            0.29071202874183655
+          ],
+          "example_id_per_pulse": [
+            null,
+            2
+          ]
+        },
+        {
+          "relative": [
+            22,
+            1
+          ],
+          "site": 529,
+          "distance": 1,
+          "loss_per_pulse": [
+            0,
+            52
+          ],
+          "neighbors": [
+            505,
+            528,
+            530,
+            553
+          ],
+          "neighbor_losses_per_pulse": [
+            [
+              109,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "first_recovered_per_pulse": [
+            0,
+            47
+          ],
+          "final_exact_per_pulse": [
+            256,
+            251
+          ],
+          "features": {
+            "omega": -3.350169936311431e-05,
+            "abs_omega": 0.002305584028363228,
+            "angle_R": 0.9997043609619141,
+            "phase_R": 0.04304838925600052,
+            "gx": 2.2521839141845703,
+            "gy": 0.12937264144420624,
+            "gradient": 2.255915641784668,
+            "laplacian": 1.0283892154693604
+          },
+          "first_step_response_per_pulse": [
+            0.11564097553491592,
+            0.26421043276786804
+          ],
+          "example_id_per_pulse": [
+            null,
+            5
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+% BEGIN LOW-DIMENSIONAL SUPPLEMENT
+\subsection{Reduced cellular state dimensionality}
+\label{sec:low_dimensional_media}
+
+To assess whether the target morphology requires a high-dimensional
+cellular state, we trained two independently initialized networks at
+each of three reduced state dimensions ($D=4,2,1$), retaining the
+original local interaction scheme and training objective. The lattice
+remained $24\times24$ with periodic boundaries and synchronous updates.
+The perception and output dimensions were adjusted to $4D$ and $D+1$,
+respectively, while the hidden layer retained 64 ReLU neurons. The extra
+output is the disabled angle update. Including the linear phenotypic
+readout, parameter counts are 5282, 1418, 774, and 452 for $D=16,4,2,1$.
+All cells share these parameters. The organizer adds 2 to the first
+$\min(D,4)$ state components, giving impulse norm
+$2\sqrt{\min(D,4)}$. Both impulse norm and parameter count therefore
+change with state dimension; these experiments do not isolate dimension
+as the only changed quantity. Prescribed orientations remain additional
+local parameters: a scalar-state model has one dynamic state component,
+not an orientation-free cell.
+
+Each reduced network was trained from random initial weights for 10000
+optimization steps. Initial state components have Gaussian SD 0.05.
+Adam used learning rate 0.001, batch size eight, gradient clipping at
+norm one, and full 128-step backpropagation through time. The original
+early/late morphology loss, equally weighted four reference
+orientations, and static angular SD mixture $0^\circ/5^\circ/10^\circ$
+with probabilities $0.25/0.5/0.25$ were retained. Validation occurred
+every 250 steps on 32 fixed fields. Selected checkpoints were evaluated
+on 64 previously unseen initial fields per angular-disorder condition,
+including 16 in each reference orientation. Fields were paired across
+angular conditions and models within each dimensionality experiment;
+models are reported separately rather than pooled into $n=128$.
+Success required exact formation of the full 576-pixel target mask by
+update 48 and uninterrupted retention through update 256. Formation
+alone and endpoint correctness were measured separately.
+
+One scalar-state network, R1, was subsequently trained for another
+10000 steps, starting at its complete step-10000 checkpoint with restored
+Adam and random-generator states and reduced learning rate 0.0003.
+Its best validation checkpoint was step 17750, and it was evaluated on
+fresh test fields. This is a continuation of R1, not a third independent
+scalar-state model. The selected initial-run checkpoints were 9000/10000
+for 4D R1/R2, 9000/9750 for 2D R1/R2, and 9250/500 for 1D R1/R2.
+The longer training budget of the continuation is distinct from the
+original 10000-step comparisons.
+
+Both two- and four-dimensional networks achieved 64/64 strict successes
+at $0^\circ$ and $5^\circ$ angular disorder; at $10^\circ$, success
+counts ranged from 56/64 to 63/64 (Figure~\ref{fig:low_dimensional_media}).
+Neither scalar-state network succeeded in the initial tests. After
+extended training, the selected scalar-state network achieved 16/64
+strict successes at $5^\circ$ and 3/64 at $10^\circ$, but none at
+$0^\circ$. Formation counts alone were 0/64, 26/64, and 11/64;
+mean endpoint Hamming errors were 1.00, 1.02, and 4.08 cells,
+respectively. Thus, two dynamic state components per cell suffice for
+reliable morphogenesis under the tested conditions, and even a scalar
+state can support the target morphology in some realizations with
+static orientational disorder. The mechanism behind the apparent
+beneficial effect of moderate disorder remains unresolved. These
+finite tests do not establish a minimum necessary dimension or a
+universal success rate, nor comparable microscopic stability or dynamical
+diversity in the reduced models. Their fixed points, spectra, long-term
+stability, alternative attractors, and homeostasis were not examined.
+\clearpage
+% END LOW-DIMENSIONAL SUPPLEMENT
+

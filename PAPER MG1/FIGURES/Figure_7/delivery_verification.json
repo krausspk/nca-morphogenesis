@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "package_file_count": 42,
+  "figure_folder": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\PAPER MG1\\FIGURES\\Figure_7",
+  "latex_folder": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\PAPER MG1\\LATEX",
+  "delivered_sha256": {
+    "main.tex": "14e0bfcf7ff6e239d03d5cce24b127d2e9cd223490d6e1a87cd1e547257332f1",
+    "suplemental.tex": "3417bab9b6348e4e9340a48aeea9d86f80d55cdbd7b57e49209e5505a3104a84",
+    "main.pdf": "3de51748ac5c9c7dd8ceeb16c50913d05354643e1da9ff69cc7402115fdc9e81",
+    "suplemental.pdf": "22ca5daa5e9db89cf52e19d5abb0ea315f62560e900094fb4355b73a9e283e68",
+    "Fig_7.pdf": "91c6d9b64e74713c347c56224fc799566f584ba91209a7f3828a468f35b551fb",
+    "Fig_S17.pdf": "6fb51783797b718d01c4b3badffabe7895cc8dbe513cc17e72a66b4803ffd84b",
+    "Fig_S18.pdf": "d48432c1d8656d89e4004bdfda499711871df84115f5fee4695ea24c9cfe98f6",
+    "Fig_S19.pdf": "039242a1bcdfbd57c68a992d12bdb381d2a72d11f58deace2d9a89bfdac0a126"
+  },
+  "document_pages": {
+    "main.pdf": 17,
+    "suplemental.pdf": 22
+  },
+  "source_hashes_unchanged": true,
+  "previous_manuscript_bytes_preserved": "all previous text outside revised Figure7 caption",
+  "no_new_float_or_reference_errors": true,
+  "existing_Figure6_size_warning_preserved": true,
+  "new_simulations": 0,
+  "new_training": 0,
+  "caption_revision": "caption_revision.json"
+}

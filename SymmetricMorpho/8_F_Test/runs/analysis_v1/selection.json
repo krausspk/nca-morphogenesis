@@ -1,0 +1,67 @@
+{
+  "selected": "runs/formation_v1/control/best.pt",
+  "validation": {
+    "formation": {
+      "samples": 64,
+      "seed": 85830,
+      "steps": 512,
+      "turns": 0,
+      "first_exact_median": 27.0,
+      "ever_exact": 64,
+      "first_deviation_count": 0,
+      "first_deviation_median": null,
+      "first_deviation_pixel_errors_mean": null,
+      "mean_soft_iou_all": 0.9659870266914368,
+      "times": {
+        "32": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999276399612427
+        },
+        "48": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999572038650513
+        },
+        "64": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999607801437378
+        },
+        "96": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999607801437378
+        },
+        "128": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999609589576721
+        },
+        "256": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999604225158691
+        },
+        "384": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999618530273438
+        },
+        "512": {
+          "exact": 64,
+          "stable_since_32": 64,
+          "mean_errors": 0.0,
+          "mean_soft_iou": 0.9999613761901855
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "D": 1,
+    "run": "R1",
+    "continuation": false,
+    "task": "44_1D_F_Morphogenesis",
+    "checkpoint": 9250,
+    "parameters": 452,
+    "trained_updates": 10000,
+    "test_seed": 447100,
+    "n": 64,
+    "success": [
+      0,
+      0,
+      0
+    ],
+    "formation": [
+      0,
+      0,
+      0
+    ],
+    "mean_Hamming": [
+      1.0,
+      2.625,
+      5.46875
+    ]
+  },
+  {
+    "D": 1,
+    "run": "R2",
+    "continuation": false,
+    "task": "44_1D_F_Morphogenesis",
+    "checkpoint": 500,
+    "parameters": 452,
+    "trained_updates": 10000,
+    "test_seed": 447100,
+    "n": 64,
+    "success": [
+      0,
+      0,
+      0
+    ],
+    "formation": [
+      0,
+      0,
+      0
+    ],
+    "mean_Hamming": [
+      17.078125,
+      17.1875,
+      17.75
+    ]
+  },
+  {
+    "D": 1,
+    "run": "R1",
+    "continuation": true,
+    "task": "45_1D_R1_Continuation",
+    "checkpoint": 17750,
+    "parameters": 452,
+    "trained_updates": 20000,
+    "test_seed": 448100,
+    "n": 64,
+    "success": [
+      0,
+      16,
+      3
+    ],
+    "formation": [
+      0,
+      26,
+      11
+    ],
+    "mean_Hamming": [
+      1.0,
+      1.015625,
+      4.078125
+    ]
+  },
+  {
+    "D": 2,
+    "run": "R1",
+    "continuation": false,
+    "task": "43_2D_F_Morphogenesis",
+    "checkpoint": 9000,
+    "parameters": 774,
+    "trained_updates": 10000,
+    "test_seed": 437100,
+    "n": 64,
+    "success": [
+      64,
+      64,
+      56
+    ],
+    "formation": [
+      64,
+      64,
+      59
+    ],
+    "mean_Hamming": [
+      0.0,
+      0.0,
+      0.21875
+    ]
+  },
+  {
+    "D": 2,
+    "run": "R2",
+    "continuation": false,
+    "task": "43_2D_F_Morphogenesis",
+    "checkpoint": 9750,
+    "parameters": 774,
+    "trained_updates": 10000,
+    "test_seed": 437100,
+    "n": 64,
+    "success": [
+      64,
+      64,
+      63
+    ],
+    "formation": [
+      64,
+      64,
+      64
+    ],
+    "mean_Hamming": [
+      0.0,
+      0.0,
+      0.015625
+    ]
+  },
+  {
+    "D": 4,
+    "run": "R1",
+    "continuation": false,
+    "task": "42_4D_F_Morphogenesis",
+    "checkpoint": 9000,
+    "parameters": 1418,
+    "trained_updates": 10000,
+    "test_seed": 427100,
+    "n": 64,
+    "success": [
+      64,
+      64,
+      63
+    ],
+    "formation": [
+      64,
+      64,
+      64
+    ],
+    "mean_Hamming": [
+      0.0,
+      0.0,
+      0.03125
+    ]
+  },
+  {
+    "D": 4,
+    "run": "R2",
+    "continuation": false,
+    "task": "42_4D_F_Morphogenesis",
+    "checkpoint": 10000,
+    "parameters": 1418,
+    "trained_updates": 10000,
+    "test_seed": 427100,
+    "n": 64,
+    "success": [
+      64,
+      64,
+      63
+    ],
+    "formation": [
+      64,
+      64,
+      63
+    ],
+    "mean_Hamming": [
+      0.0,
+      0.0,
+      0.015625
+    ]
+  }
+]
+Validation checkpoints independently checked: 287

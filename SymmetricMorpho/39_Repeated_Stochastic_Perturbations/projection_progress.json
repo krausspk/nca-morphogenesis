@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "id": "r0368",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    },
+    {
+      "id": "r0563",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    },
+    {
+      "id": "r0625",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    }
+  ]
+}

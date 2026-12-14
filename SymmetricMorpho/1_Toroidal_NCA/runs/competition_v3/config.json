@@ -1,0 +1,32 @@
+{
+  "output": "runs/competition_v3",
+  "device": "cuda",
+  "updates": 8000,
+  "noise_updates": 6000,
+  "initialize": null,
+  "batch": 8,
+  "lr": 0.001,
+  "validate_every": 400,
+  "validation_samples": 64,
+  "test_samples": 256,
+  "test_steps": 256,
+  "test_seed": 186710,
+  "capture": true,
+  "seed_competition": true,
+  "supervision": [
+    32,
+    40,
+    48
+  ],
+  "torch": "2.5.1+cu118",
+  "train_seeds": [
+    186312,
+    186320
+  ],
+  "orientation_groups": 4,
+  "channels_per_group": 4,
+  "hidden_per_group": 8,
+  "noise_std": 0.1,
+  "seed_amplitude": 2.0,
+  "ink_weight": 8.0
+}

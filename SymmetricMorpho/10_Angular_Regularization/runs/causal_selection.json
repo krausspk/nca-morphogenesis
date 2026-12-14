@@ -1,0 +1,10 @@
+{
+  "runs": [
+    "runs/F_global_0_r2/extension",
+    "runs/F_global_1_r2/extension",
+    "runs/F_local_1_r1/extension",
+    "runs/J_global_0.001_r3",
+    "runs/J_local_0.001_r3"
+  ],
+  "rule": "For each glyph and zero/global/local group, select the robust model with the lowest mature maximum of figure and first-rim RMS."
+}

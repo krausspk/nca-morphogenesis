@@ -1,0 +1,11 @@
+{
+  "completed": 1120,
+  "total": 1120,
+  "elapsed_seconds": 131.10444893396925,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/38_Seedless_Morphogenesis_and_Attractor_Discovery",
+    "free_bytes": 1567263182848,
+    "output_bytes": 45571555,
+    "inodes_free": 98303585
+  }
+}

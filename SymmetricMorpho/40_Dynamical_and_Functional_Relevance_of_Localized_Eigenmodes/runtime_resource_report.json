@@ -1,0 +1,162 @@
+{
+  "free": {
+    "free_bytes": 434095837184,
+    "path": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\SymmetricMorpho\\40_Dynamical_and_Functional_Relevance_of_Localized_Eigenmodes",
+    "inodes_free": null
+  },
+  "output_bytes": 315341584,
+  "stages": {
+    "causal_status": {
+      "stage": "causal",
+      "status": "complete",
+      "time_unix": 1796058432.7613773,
+      "seconds": 17.52743911743164,
+      "cases": 4,
+      "arms": 40,
+      "horizon": 2048
+    },
+    "linear_maps_status": {
+      "stage": "linear_maps",
+      "status": "complete",
+      "time_unix": 1796057593.3800843,
+      "seconds": 4.961204528808594,
+      "readout_horizons": [
+        0,
+        1,
+        8,
+        32
+      ],
+      "full_cells": 576,
+      "oblique_reliability": {
+        "P11": true,
+        "P45": true
+      }
+    },
+    "natural_status": {
+      "stage": "natural",
+      "status": "complete",
+      "time_unix": 1796057586.866218,
+      "seconds": 95.86348390579224
+    },
+    "screen_status": {
+      "stage": "screen",
+      "status": "complete",
+      "time_unix": 1796058408.967175,
+      "completed": 9216,
+      "total": 9216,
+      "seconds": 804.5924682617188,
+      "extensions": 6
+    },
+    "small_signal_status": {
+      "stage": "small_signal",
+      "status": "complete",
+      "time_unix": 1796057774.2293773,
+      "cases": 8,
+      "horizon": 32
+    },
+    "spectral_status": {
+      "stage": "spectral",
+      "status": "complete",
+      "time_unix": 1796057354.375154,
+      "seconds": 13.744006156921387,
+      "primary_reliable": true,
+      "secondary_reliable": true
+    }
+  },
+  "pilot": {
+    "device": "cuda:0",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "physical_gpu1": [
+      1,
+      20,
+      0
+    ],
+    "gpu_inventory": "0, 858, 0\n1, 20, 0\n",
+    "benchmarks": [
+      {
+        "batch": 16,
+        "seconds": 0.09982185903936625,
+        "seconds_per_trial_step": 9.74822842181311e-05
+      },
+      {
+        "batch": 32,
+        "seconds": 0.15219296608120203,
+        "seconds_per_trial_step": 7.431297171933693e-05
+      },
+      {
+        "batch": 64,
+        "seconds": 0.29020727099850774,
+        "seconds_per_trial_step": 7.085138452112005e-05
+      },
+      {
+        "batch": 128,
+        "seconds": 0.566112712956965,
+        "seconds_per_trial_step": 6.910555578087951e-05
+      }
+    ],
+    "best": {
+      "batch": 128,
+      "seconds": 0.566112712956965,
+      "seconds_per_trial_step": 6.910555578087951e-05
+    },
+    "choices": [
+      {
+        "amplitudes": [
+          0.1,
+          0.5,
+          1,
+          2
+        ],
+        "directions": 8,
+        "trials": 18432,
+        "estimated_seconds": 1956.485535979271
+      },
+      {
+        "amplitudes": [
+          1,
+          2
+        ],
+        "directions": 8,
+        "trials": 9216,
+        "estimated_seconds": 978.2427679896355
+      },
+      {
+        "amplitudes": [
+          1,
+          2
+        ],
+        "directions": 4,
+        "trials": 4608,
+        "estimated_seconds": 489.12138399481773
+      }
+    ],
+    "selected": {
+      "amplitudes": [
+        1,
+        2
+      ],
+      "directions": 8,
+      "trials": 9216,
+      "estimated_seconds": 978.2427679896355
+    },
+    "resources": {
+      "free_bytes": 1566865268736,
+      "path": "/data/claus/private/SymmetricMorpho/40_Dynamical_and_Functional_Relevance_of_Localized_Eigenmodes",
+      "inodes_free": 98303313
+    },
+    "versions": {
+      "torch": "2.5.1+cu118",
+      "numpy": "2.5.4",
+      "host": "research-gpu"
+    },
+    "selection_rule": "runtime only; no perturbation outcomes read"
+  },
+  "wall_seconds_since_frozen_plan": 1796.5253522396088,
+  "actual_precision": "float64 throughout",
+  "peak_RAM_and_VRAM": "not instrumented; no measured peak claim; batch128 and compressed summaries used",
+  "total_recorded_stage_seconds": 936.6886019706726,
+  "runtime_selection": "978s safety-scaled estimate for B; actual B including extensions in screen_status.json",
+  "no_dense_eigendecomposition": true,
+  "old_tasks_changed": false,
+  "manuscript_changed": false
+}

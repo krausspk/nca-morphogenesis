@@ -1,0 +1,70 @@
+{
+  "pilot": {
+    "0.0": {
+      "early_replicas": 3,
+      "robust_replicas": 0,
+      "region_rms": {
+        "Figur": 0.16711874306201935,
+        "Rand": 0.14371630549430847,
+        "Umgebung": 0.1435956507921219,
+        "Fern": 0.14356662333011627
+      },
+      "core_score": 0.16940659284591675,
+      "recent_loss_ratio": 1.0948576438847805e-05
+    },
+    "0.001": {
+      "early_replicas": 3,
+      "robust_replicas": 1,
+      "region_rms": {
+        "Figur": 0.038702234625816345,
+        "Rand": 0.028672197833657265,
+        "Umgebung": 0.00777490483596921,
+        "Fern": 0.006148887798190117
+      },
+      "core_score": 0.04564350098371506,
+      "recent_loss_ratio": 0.00024209723832715837
+    },
+    "0.01": {
+      "early_replicas": 3,
+      "robust_replicas": 0,
+      "region_rms": {
+        "Figur": 0.015092401765286922,
+        "Rand": 0.013350159861147404,
+        "Umgebung": 0.007737071253359318,
+        "Fern": 0.012178026139736176
+      },
+      "core_score": 0.015092401765286922,
+      "recent_loss_ratio": 0.0006247802728419336
+    },
+    "0.1": {
+      "early_replicas": 3,
+      "robust_replicas": 0,
+      "region_rms": {
+        "Figur": 0.004487259313464165,
+        "Rand": 0.0024260124191641808,
+        "Umgebung": 0.001207688357681036,
+        "Fern": 0.0003707529394887388
+      },
+      "core_score": 0.004487259313464165,
+      "recent_loss_ratio": 0.02338659188120883
+    },
+    "1.0": {
+      "early_replicas": 3,
+      "robust_replicas": 0,
+      "region_rms": {
+        "Figur": 0.0018310508457943797,
+        "Rand": 0.0017655470874160528,
+        "Umgebung": 0.0009622634388506413,
+        "Fern": 0.0004269030469004065
+      },
+      "core_score": 0.0018310508457943797,
+      "recent_loss_ratio": 0.6448413164134255
+    }
+  },
+  "selected": [
+    0.001,
+    1.0
+  ],
+  "adaptive_reasons": [],
+  "rule": "Select best robust replicate count then minimum mature figure/rim RMS; add minimum core RMS among the other early-viable doses, falling back to all tested doses."
+}

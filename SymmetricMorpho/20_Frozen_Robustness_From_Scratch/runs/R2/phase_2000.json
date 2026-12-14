@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "updates": 2000,
+  "train_seconds": 159.7771562639973,
+  "stage_update_seconds": 159.7771562639973,
+  "stage_process_seconds": 162.72656090999953,
+  "selected_update": 500,
+  "resume": null
+}

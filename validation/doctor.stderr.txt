@@ -1,0 +1,2 @@
+/home/claus/projects/mg1-reproduction-build-20261214/python-extras/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(

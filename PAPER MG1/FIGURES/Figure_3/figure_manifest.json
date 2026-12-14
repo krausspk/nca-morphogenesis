@@ -1,0 +1,46 @@
+{
+  "outputs": {
+    "Fig_3.pdf": "4d3b47ae9afd55230c4ee0d4f75e086ebb24335851cc40116c7023a47227b28e",
+    "Fig_3.svg": "58c6b8a91ae79b06bccf9515e31d769495456403e397d3fe1c419f58171c3785",
+    "Fig_3.png": "d5fa6047579490ee279800c6b7e771f5202c3ef76a46ffbd90a126adc7eed25d",
+    "supplementary\\Fig_S6.pdf": "2533c0fccc618eecf56ca92a84f10a6e18a29fcd7427b327d41aa8a3d2bc8ab2",
+    "supplementary\\Fig_S6.png": "461c65c48acc6a777b6d9e1da5c4c023be9231104d5e2300f099c2483a8994cc",
+    "supplementary\\Fig_S6.svg": "d45c38755af5fe9c6d8924b1135e9f65c031063892ec1acfdd8caea5aff2416b",
+    "supplementary\\Fig_S7.pdf": "f0bcac868ab18bba2d14b4b9b26d74fcf6aa2acd4f3e16b23777d9b1b4c8bec7",
+    "supplementary\\Fig_S7.png": "d2b5da244819b09e6008c6b6a03388c502fb7e655d40b71ed41548d4978642c3",
+    "supplementary\\Fig_S7.svg": "7a4bbc3ade8883dafd443aa2e08d0fb00254d23d758f1b95e943bcc6c76a96e3",
+    "supplementary\\Fig_S8.pdf": "f9c0ff209be4810b6dc63f95537c430e55a28bdd5b42bd5d25bcab8a4bf5e3c4",
+    "supplementary\\Fig_S8.png": "8278dce0b004d43cc11aefcb42f80ba66384f243bf559524c3af000aa1b37bfb",
+    "supplementary\\Fig_S8.svg": "57a5848c22170a6f5b6dfe9b6cfee45845de40e35ea81a08ed29c55dff68e4a4"
+  },
+  "width_mm": 180,
+  "source_archive_sha256": "ee827dfa03e60a38ca711ac35f9a0b73ccefb2d8de038942358b38dc48308bc5",
+  "example_ids": [
+    0,
+    1,
+    2
+  ],
+  "order": [
+    14,
+    13,
+    15,
+    12,
+    11,
+    3,
+    5,
+    2,
+    16,
+    6,
+    17,
+    1,
+    4,
+    10,
+    18,
+    0,
+    7,
+    8,
+    9,
+    19
+  ],
+  "panels": "lowercase(a),(b),...; original cell IDs retained"
+}

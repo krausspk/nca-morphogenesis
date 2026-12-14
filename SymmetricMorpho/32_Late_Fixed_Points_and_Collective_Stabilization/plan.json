@@ -1,0 +1,175 @@
+{
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "source_hashes": {
+    "20_Frozen_Robustness_From_Scratch/runs/R1/best.pt": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+    "20_Frozen_Robustness_From_Scratch/model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "20_Frozen_Robustness_From_Scratch/selection.json": "ca90f375bc2baca12e43e2cfa72ac4d44e177f97bbcf779179880cb2390eefa9",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/checkpoints/state_0010000.npz": "e836b8de932d061ae547cbf38036fdf4904195c9c9556e82853e96d146c15494",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/organisms.json": "75156ef2c566ecd006416335a6edbcdb68edfe32f9f04dd76b33f186129b9731",
+    "31_Spontaneous_Lifetime_and_Hidden_Aging/run.json": "60899755282e57bb48fb6ec051aca974a45a684b0e30963d3ff96346574621bf",
+    "30_Collective_Stabilization_D/directions.npz": "b7a9625f0e8cfa9c61b373191a85183c6f802c723bc9e8bbf4f0be9def7ee56b",
+    "30_Collective_Stabilization_D/conditions.tsv": "5ead8faf17a455dc5c88760984eee314351bd539376239b248a988659f7d577c",
+    "30_Collective_Stabilization_D/summary.json": "2091c5e4b1439d62de32947a13425155484c58e5bd76e6854088d08dff96273a"
+  },
+  "organism_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "data_seeds": [
+    310000,
+    310001,
+    310002,
+    310003,
+    310004,
+    310005,
+    310006,
+    310007
+  ],
+  "selection": "First8 IDs0..7 of Task31, determined before any recovery result; independently initialized; different cohort from Task29/30",
+  "global_time": 10000,
+  "D": {
+    "u": -4,
+    "v": 1,
+    "row": 23,
+    "col": 20
+  },
+  "conditions": [
+    {
+      "condition": 0,
+      "name": "control",
+      "epsilon": 0.0,
+      "family": "control",
+      "sign": 0
+    },
+    {
+      "condition": 1,
+      "name": "P_0.10_plus",
+      "epsilon": 0.1,
+      "family": "P",
+      "sign": 1
+    },
+    {
+      "condition": 2,
+      "name": "P_0.10_minus",
+      "epsilon": 0.1,
+      "family": "P",
+      "sign": -1
+    },
+    {
+      "condition": 3,
+      "name": "O2_0.10_plus",
+      "epsilon": 0.1,
+      "family": "O2",
+      "sign": 1
+    },
+    {
+      "condition": 4,
+      "name": "O2_0.10_minus",
+      "epsilon": 0.1,
+      "family": "O2",
+      "sign": -1
+    },
+    {
+      "condition": 5,
+      "name": "OR_0.10_plus",
+      "epsilon": 0.1,
+      "family": "OR",
+      "sign": 1
+    },
+    {
+      "condition": 6,
+      "name": "OR_0.10_minus",
+      "epsilon": 0.1,
+      "family": "OR",
+      "sign": -1
+    },
+    {
+      "condition": 7,
+      "name": "P_0.40_plus",
+      "epsilon": 0.4,
+      "family": "P",
+      "sign": 1
+    },
+    {
+      "condition": 8,
+      "name": "P_0.40_minus",
+      "epsilon": 0.4,
+      "family": "P",
+      "sign": -1
+    },
+    {
+      "condition": 9,
+      "name": "O2_0.40_plus",
+      "epsilon": 0.4,
+      "family": "O2",
+      "sign": 1
+    },
+    {
+      "condition": 10,
+      "name": "O2_0.40_minus",
+      "epsilon": 0.4,
+      "family": "O2",
+      "sign": -1
+    },
+    {
+      "condition": 11,
+      "name": "OR_0.40_plus",
+      "epsilon": 0.4,
+      "family": "OR",
+      "sign": 1
+    },
+    {
+      "condition": 12,
+      "name": "OR_0.40_minus",
+      "epsilon": 0.4,
+      "family": "OR",
+      "sign": -1
+    }
+  ],
+  "modes": [
+    "FROZEN",
+    "REPLAY",
+    "FULL"
+  ],
+  "angles": "homogeneous0, bitwise frozen variantB",
+  "initial_states": "Unmodified Task31 t10000 full states; original float32 initial pulses copied identically across modes",
+  "pulse": "Task30 directions copied bytewise; apply sign*epsilon*direction in float32 once, archive actual difference; float64 validation starts from these identical float32 state bytes promoted to64",
+  "controls": "one control per organism and mode; Replay independently evolves control with neighbors from Full control input-time; verify entire-series agreement; paired within each mode",
+  "primary_precision": "float32 GPU1 original model.step",
+  "precision_validation": "Repeat exactly same8x12 cases and matched controls in float64 at identical horizons; same actual pulse, no clipping or model changes",
+  "base_horizon": 256,
+  "extension_candidates": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "extension_max": 1024,
+  "settled": "All last32 central step L2<=1e-6; FULL additionally all last32 whole-tissue per-component step RMS<=1e-7. Replay/Frozen center free. Applies separately to every pulse.",
+  "extension": "At256, if ANY organism or mode fails settled for a candidate condition, extend all8 and3 modes for that condition to1024. Controls also continue. No low-dose extensions; disclose unresolved low-dose cases. Selection uses primaryfloat32 only, shared by float64 validation.",
+  "initial_rate": "g=-ln(R16)/16, positive=initial decay; if R16<1e-12 mark numerical floor instead of infinite rate; also R1,R16",
+  "R": "D paired16D L2 / actual applied pulse norm; absolute distances retained; actual norms computed float64",
+  "synchronization": "All R<.01 in final64 steps at each reported horizon; also Task30 criterion49..64 for descriptive comparison",
+  "numerical_proximity": "All final32 D-pair distances<=1e-5; FULL same-microscopic-state proximity additionally whole per-component paired RMS<=1e-6 in all final32",
+  "monotonicity": "any R increase>1e-5; report maxima and late absolute state-step norms; nonmonotonicity not equated to oscillation",
+  "oscillations": "late distance local extrema with prominence>1e-5 in R; report as oscillatory-distance descriptor, not proof of periodic vector orbit",
+  "whole_grid": "L2 over9216 components and RMS=L2/96, per-cell pair distances; all576 visible pixels every update in all3 modes, Frozen exterior static and Replay exterior Full control",
+  "residuals": "Original full tissue and D one-step residual float32 and float64; max per-cell L2 and whole-component RMS; correct signed logit margin",
+  "Jacobian": "Exact autograd16x16 D local map with eight initial neighbors fixed, float32 andfloat64; all eigenvalues,rho,sigmaMax, near-unit abs(rho-1)<1e-4, ReLU kink minabs preactivation<1e-8",
+  "refinement": "Local-only float64 damped Newton for fD(h)-h, original neighbor values fixed, max40 Newton steps,10 halvings, residualL2<1e-10 and distance from originalD<1e-3; no root substituted into primary experiments. Not a full-tissue root or mathematical proof.",
+  "endpoint": "All mode endpoints: state-step residual. Optional endpoint local spectra not used to select cases; no new horizons beyond1024.",
+  "storage": "All central16D series and logits, full576-pixel packed masks, all-time whole-grid and per-cell distances, full-tissue snapshots0,1,16,64,255,256 plus512,1023,1024 when extended; endpoints and actual pulses archived",
+  "inference": "n=8 independent organisms;12 paired conditions; descriptive counts/means/ranges, no96-independent-sample inference; early vs late different cohorts, not paired age effect",
+  "no_training": true,
+  "no_new_PCA": true,
+  "no_changes_old_data": true,
+  "stop_after_task": true
+}

@@ -1,0 +1,31 @@
+{
+  "output": "runs/continued_v2",
+  "device": "cuda",
+  "updates": 12000,
+  "noise_updates": 6000,
+  "initialize": "runs/baseline_v1/seed/best.pt",
+  "batch": 8,
+  "lr": 0.001,
+  "validate_every": 400,
+  "validation_samples": 64,
+  "test_samples": 256,
+  "test_steps": 256,
+  "test_seed": 186610,
+  "capture": true,
+  "supervision": [
+    32,
+    40,
+    48
+  ],
+  "torch": "2.5.1+cu118",
+  "train_seeds": [
+    186311,
+    186320
+  ],
+  "orientation_groups": 4,
+  "channels_per_group": 4,
+  "hidden_per_group": 8,
+  "noise_std": 0.1,
+  "seed_amplitude": 2.0,
+  "ink_weight": 8.0
+}

@@ -1,0 +1,5 @@
+{
+  "request": "Bitte teste in 21_Frozen_Robustness_J, analog zu 20_Frozen_Robustness_From_Scratch, ob wir auch den schwierigeren Buchstaben J ähnlich stabil bis t=256, in allen 4 Orientierungen und mit der gleichen Winkelunordnung erzeugen können.",
+  "sha256_utf8": "c56c43a7c1e24fc760ccea298f33549aae8de41d5651a7c117a5a64a66a9ac81",
+  "protocol": "Task20, target glyph only changed to J; matched initial weights and data seeds for controlled F/J comparison."
+}

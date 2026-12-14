@@ -1,0 +1,93 @@
+{
+  "samples": 256,
+  "seed": 22741,
+  "mode": "individual",
+  "global_turns": 0,
+  "stochastic": false,
+  "seeded": true,
+  "steps": 256,
+  "ever_exact": 9,
+  "median_first_exact": 44.0,
+  "mean_soft_iou_32_48": 0.7549593448638916,
+  "exact_rotations_48": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "unique_seed_positions": 209,
+  "exact_seed_positions_48": 1,
+  "times": {
+    "32": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 9.0,
+      "soft_iou": 0.5844830274581909
+    },
+    "48": {
+      "exact": 1,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 2.0,
+      "soft_iou": 0.8479788303375244
+    },
+    "64": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 10.0,
+      "soft_iou": 0.5945581197738647
+    },
+    "96": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 22.0,
+      "soft_iou": 0.31518274545669556
+    },
+    "128": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 20.0,
+      "soft_iou": 0.3127235770225525
+    },
+    "256": {
+      "exact": 0,
+      "exact_fixed_pose_since_32": 0,
+      "median_errors": 22.5,
+      "soft_iou": 0.2846503257751465
+    }
+  },
+  "angle_statistics": {
+    "0": {
+      "coherence": 0.00090081209782511,
+      "resultant": 0.03631747514009476
+    },
+    "16": {
+      "coherence": 0.04419424757361412,
+      "resultant": 0.03620043396949768
+    },
+    "32": {
+      "coherence": 0.1199347972869873,
+      "resultant": 0.03463689237833023
+    },
+    "48": {
+      "coherence": 0.0894479900598526,
+      "resultant": 0.034043487161397934
+    },
+    "96": {
+      "coherence": 0.08956202119588852,
+      "resultant": 0.03615403547883034
+    },
+    "128": {
+      "coherence": 0.08628121018409729,
+      "resultant": 0.03550758957862854
+    },
+    "256": {
+      "coherence": 0.07927079498767853,
+      "resultant": 0.03567730262875557
+    }
+  },
+  "exact48_foreground_relative_orientation": {
+    "foreground_resultant": 0.3421996235847473,
+    "foreground_relative_cos": -0.2872884273529053,
+    "foreground_relative_sin": 0.9578441381454468
+  }
+}

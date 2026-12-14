@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "basis_sha256": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+  "raw_sha256": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+  "model_source_sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+  "plan_sha256": "baa1901fb238fb4298c4d6edaebc17f5c0e3796b72c8d8421f9d3b340c2e4975",
+  "source_all32_exact48": true,
+  "source_test8_exact48": true,
+  "canonical_no_extra_shift": true,
+  "original_source_theta0_from_audit": true,
+  "theta_array_not_present_in_source": true,
+  "positions_match_saved_mask": true,
+  "first_local_vs_full_step_max_abs": 0.0,
+  "reference_full_step_count": 8,
+  "north_reads_row_minus1": true,
+  "diagonal_neighbors_used": false,
+  "torch": "2.5.1+cu118",
+  "device": "cpu",
+  "torch_threads": 2
+}

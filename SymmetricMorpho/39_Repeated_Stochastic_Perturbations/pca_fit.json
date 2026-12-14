@@ -1,0 +1,46 @@
+{
+  "global_explained": [
+    0.8983820129575105,
+    0.03259911482524689
+  ],
+  "local_explained": [
+    0.0906901926646982,
+    0.08950549168948375
+  ],
+  "sample_count": 259,
+  "per_run_total_weights": {
+    "r0625": 0.9999999999999998,
+    "r0368": 0.9999999999999999,
+    "r0563": 1.0
+  },
+  "reference_weight_each": 0.011363636363636364,
+  "fit_center": "weightedmean",
+  "plot_center": "subtractprojectedF0",
+  "no_channel_standardization": true,
+  "no_translation_alignment": true,
+  "local_fit": "selectedfixedF0returnruns plusF0reference, Wexcluded",
+  "checks": [
+    {
+      "id": "r0368",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    },
+    {
+      "id": "r0563",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    },
+    {
+      "id": "r0625",
+      "all_scalars_bitwise": true,
+      "max_scalar_error": 0.0,
+      "all_Hamming_exact": true,
+      "final_field_bitwise": true
+    }
+  ],
+  "archive_sha256": "ddcab6517563e4909fd217b9898f29e8646320dd29d6d9bf8626b11aa9aa8e05"
+}

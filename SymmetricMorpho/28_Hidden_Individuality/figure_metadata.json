@@ -1,0 +1,23 @@
+{
+  "time_RMS_log_limits": [
+    0.010388205766591146,
+    0.8987181443617208
+  ],
+  "fixed_pair_h_log_limits": [
+    0.01028820770575849,
+    1.3285884948062636
+  ],
+  "fixed_pair_logit_symlog_max": 2.015690803527832,
+  "symlog_linthresh": 1e-06,
+  "fixed_examples": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fixed_pair": [
+    0,
+    1
+  ],
+  "smoothing": false
+}

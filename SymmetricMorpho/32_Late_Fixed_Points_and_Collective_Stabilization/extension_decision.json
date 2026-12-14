@@ -1,0 +1,33 @@
+{
+  "candidate_conditions": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "extended_condition_ids": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "rule": "At256, if ANY organism or mode fails settled for a candidate condition, extend all8 and3 modes for that condition to1024. Controls also continue. No low-dose extensions; disclose unresolved low-dose cases. Selection uses primaryfloat32 only, shared by float64 validation.",
+  "all_conditions_settled_by256": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

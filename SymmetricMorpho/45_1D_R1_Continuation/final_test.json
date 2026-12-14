@@ -1,0 +1,91 @@
+{
+  "R1": {
+    "0": {
+      "n": 64,
+      "formed48": 0,
+      "ever": 0,
+      "continuous128": 0,
+      "continuous256": 0,
+      "exact128": 0,
+      "exact256": 0,
+      "mean_errors256": 1.0,
+      "soft_IoU256": 0.8490843772888184,
+      "per_orientation": {
+        "0": {
+          "n": 16,
+          "continuous256": 0
+        },
+        "90": {
+          "n": 16,
+          "continuous256": 0
+        },
+        "180": {
+          "n": 16,
+          "continuous256": 0
+        },
+        "270": {
+          "n": 16,
+          "continuous256": 0
+        }
+      }
+    },
+    "5": {
+      "n": 64,
+      "formed48": 26,
+      "ever": 26,
+      "continuous128": 16,
+      "continuous256": 16,
+      "exact128": 19,
+      "exact256": 18,
+      "mean_errors256": 1.015625,
+      "soft_IoU256": 0.8419468402862549,
+      "per_orientation": {
+        "0": {
+          "n": 16,
+          "continuous256": 5
+        },
+        "90": {
+          "n": 16,
+          "continuous256": 5
+        },
+        "180": {
+          "n": 16,
+          "continuous256": 4
+        },
+        "270": {
+          "n": 16,
+          "continuous256": 2
+        }
+      }
+    },
+    "10": {
+      "n": 64,
+      "formed48": 11,
+      "ever": 12,
+      "continuous128": 3,
+      "continuous256": 3,
+      "exact128": 4,
+      "exact256": 3,
+      "mean_errors256": 4.078125,
+      "soft_IoU256": 0.7597248554229736,
+      "per_orientation": {
+        "0": {
+          "n": 16,
+          "continuous256": 1
+        },
+        "90": {
+          "n": 16,
+          "continuous256": 0
+        },
+        "180": {
+          "n": 16,
+          "continuous256": 1
+        },
+        "270": {
+          "n": 16,
+          "continuous256": 1
+        }
+      }
+    }
+  }
+}

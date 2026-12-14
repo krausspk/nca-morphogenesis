@@ -1,0 +1,18 @@
+{
+  "audit_seconds": 2.4981711499858648,
+  "dry_updates": 3,
+  "dry_seconds": 0.2326084589585662,
+  "seconds_per_dry_update": 0.07753615298618872,
+  "peak_allocated_mib": 402.52587890625,
+  "total_regular_updates": 8000,
+  "total_update_wall_seconds": 637.9194288441795,
+  "total_training_process_seconds": 650.779158536985,
+  "final_test_seconds": 3.3227745720068924,
+  "test_timing_excludes_shared_cohort_creation": true,
+  "final_trajectories": 512,
+  "validation_trajectories": 1728,
+  "sequential": true,
+  "gpu": "physical GPU1 GTX TITAN X",
+  "torch_training": "2.5.1+cu118",
+  "numpy_training": "2.5.4"
+}

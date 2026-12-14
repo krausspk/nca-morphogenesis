@@ -1,0 +1,38 @@
+{
+  "completed": true,
+  "selected_ids": [
+    "x0_06",
+    "x1_04"
+  ],
+  "alpha": [
+    0.390078125,
+    0.6434375000000001
+  ],
+  "outcomes": [
+    "W",
+    "F0"
+  ],
+  "horizon": 1722,
+  "snapshot_times": [
+    0,
+    287,
+    574,
+    861,
+    1148,
+    1435,
+    1722
+  ],
+  "snapshot_selection_initial_divergence": 0,
+  "first_mask_divergence": 0,
+  "first_micro_growth": null,
+  "separation_rms": 0.24504844624121766,
+  "delta_alpha": 0.2533593750000001,
+  "root_separation_rms": 0.9671970742792428,
+  "predicted_separation_rms": 0.24504844624121766,
+  "separation_abs_discrepancy": 0.0,
+  "initial_different_pixels": 19,
+  "initial_logit_difference_max": 7.242767059884168,
+  "robustness_attempt": 0,
+  "precision_sensitive_refined_pair": false,
+  "figure_data_sha256": "22b50abbb6004ea9fb0b892ad155fc2c779ff3c1fa10e3513839050121f844f2"
+}

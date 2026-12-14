@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "figure_folder": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\PAPER MG1\\FIGURES\\Figure_6",
+  "latex_folder": "C:\\Dropbox\\RECENT\\RESEARCH\\Neural Cellular Automata\\PAPER MG1\\LATEX",
+  "source_hashes_unchanged": true,
+  "previous_manuscript_bytes_preserved": true,
+  "package_file_matches": {
+    "all_endpoints.csv": true,
+    "assemble_documents.py": true,
+    "atlas.json": true,
+    "captions.json": true,
+    "captions.tex": true,
+    "coarse_points.csv": true,
+    "document_inputs.json": true,
+    "figure_data.npz": true,
+    "Fig_6.pdf": true,
+    "Fig_6.png": true,
+    "Fig_6.svg": true,
+    "Fig_S15.pdf": true,
+    "Fig_S15.png": true,
+    "Fig_S15.svg": true,
+    "Fig_S16.pdf": true,
+    "Fig_S16.png": true,
+    "Fig_S16.svg": true,
+    "plot_figures.py": true,
+    "prepare_data.py": true,
+    "provenance.json": true,
+    "publish.py": true,
+    "README.md": true,
+    "refined_points.csv": true,
+    "verification.json": true,
+    "verify_data.py": true
+  },
+  "delivered_sha256": {
+    "Fig_6.pdf": "29e80fc51cfb568e6ee513fbf88a695609971e37eead09d42deaf6470ed95e50",
+    "Fig_S15.pdf": "1dda99b7736f298f2c6648815ffc1ac321d9ae8bf53bb287f33f26ed7730f95c",
+    "Fig_S16.pdf": "b12356a5ceade2173f988d148b9b24078490d630c2309f863e663bf5c7ab428d",
+    "main.tex": "aa48e02742160256bdd418fffba62489a332c4fb6fe165917e6cce0c870bfa60",
+    "suplemental.tex": "d720b03aac40f756aeda2e07da26fab3beffc2511d54685f2ac626cdb7067496",
+    "main.pdf": "57715d70ca622b7d1af7d8c40cb15aa879ee5cb5dc1281812d4d1a2c5030828f",
+    "suplemental.pdf": "72cd397dc72d1bd16ae83100baf6b89229d11f11c680fb9cb1b37f1f23a8ef1e"
+  },
+  "main_pages": 16,
+  "supplement_pages": 16,
+  "new_figures": [
+    "6",
+    "S15",
+    "S16"
+  ],
+  "new_simulations": 0,
+  "new_training": 0
+}

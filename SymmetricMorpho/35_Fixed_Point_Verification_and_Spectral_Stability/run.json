@@ -1,0 +1,29 @@
+{
+  "completed": true,
+  "code_hashes": {
+    "spectral.py": "ed1d5d8a5f5929e6b035d69b2e507433c07f345a072441b92ef7d5cbd538dbb1",
+    "common.py": "e2a4111b489fb02ffbd261eb952e5f026e84224c69d2265caa6d1a63c17350b5",
+    "eigen_worker.py": "12a9352118139c4c92c53b1f1be2dadf03a1e91a66994254a73666238c04670c",
+    "relaxation.py": "9118e033ac32bfeac2953db91eb240c92cbefd7bdfe00c3ab5e2f19f22aabf4f",
+    "resume.py": "41550f4446274627442ffd602a31de15ba63611ad66457eba26f2a071e1b29b2",
+    "storage_recovery.py": "c8617ed9a0400303ca85caf154acf1da8fae10fc69bcde7ab42826478978781d"
+  },
+  "plan_sha256": "c8f9c378b5540ed48370fe4fef6357b804cb462a77b99616199188f3f76f6352",
+  "npz_hashes": {
+    "F0_arnoldi128.npz": "ffa419529c9626f0ead7b7350981b5a2e3e08adce801b3dd5220fb5c6aa45f0e",
+    "F0_arnoldi32.npz": "7106e54edf71d6a1e7ed93881834a6c3ad4fa852d45cc5a870da287f7dc2a81a",
+    "F0_arnoldi64.npz": "e9c884e5714ff564ecfa396b1b7cd520c5f031f7e09d7b564d58a81d0f92f4e5",
+    "F0_blocks.npz": "4a24b655bc006e659dd72bfaba91183eb0867c7df1fc7fe8b6e3a16b78ba9156",
+    "F0_dense.npz": "d148af407a622fed7a225bdca0a5a2e73a3d581914719dc89443e2b29b8bde07",
+    "F0_jacobian.npz": "cb725e8dfc7c12e65852b18552f41a8c241d45fea6b6bec14a8554e9b62033e3",
+    "F0_relaxation.npz": "03b86fec5f68b345bcd5940f3bf25f273b7ca1627814afadc322178fb962dc7f",
+    "W_blocks.npz": "1a635154eb0c7a207754dff222ed54038b66f4b5fcb52152da66d0e5b2f5ed4a",
+    "W_fourier.npz": "6e5c28a8282afede6b4765e346cc0aa5fda5597415d182927e92710d3e107a64",
+    "W_jacobian.npz": "3ffe10afae84b38ccc52eeebea51a60c2286c3651b24b4cebab34534f6ee91bf",
+    "W_relaxation.npz": "3f7eadfac671698afcfb775fa4405968c881bc7553a0ef867b84794f0e439470",
+    "roots.npz": "8b1605c1393434ef2bd21db256e865e83be62f895f36c9b056f7d81a4efd4ed9",
+    "target.npz": "8be4407caf38a8eb60381a81b4cd328663600a465e56ab336a14ef69bed3a7bb"
+  },
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "explicit_recovery": "RECOVERY.json and STORAGE_RECOVERY.json; F repeated once because its archive write failed"
+}

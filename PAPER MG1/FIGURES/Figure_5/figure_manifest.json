@@ -1,0 +1,32 @@
+{
+  "outputs": {
+    "Fig_5.pdf": "8d55c42b51c66f7d5b707d7b598102a9cae61d31aca8c3e42029b11575ed93bf",
+    "Fig_5.svg": "edc24c679599dfa9c45a1680ecaac64a197712e63e7ba54836cb391551bc9595",
+    "Fig_5.png": "65eff2705905313f4e403b15cb1d896e15b2b5a7645367e5b2b6fbed4713e38f",
+    "supplementary\\Fig_S11.pdf": "983ba560207e69b21c34cdeeb0803c1ff95121fdbd1ef0216a29a49fe312bcd9",
+    "supplementary\\Fig_S11.png": "4fd8d5d2188fdab58a7d215e93025b4e63e55dfc7782e47c5838261aef1a2793",
+    "supplementary\\Fig_S11.svg": "69f1232b5799e0ed3221b84896a0ecbc9a33baf3b04bc3d49ad6e8e41200f39c",
+    "supplementary\\Fig_S12.pdf": "40d9a3fa7ece82ca7e5e6220105f98cd3853533f1f3df4326df1ddfc28c9165d",
+    "supplementary\\Fig_S12.png": "01e0b74190e827ab2872233fb1c96e5912fd2782ce859143ee9c5fcd5378825f",
+    "supplementary\\Fig_S12.svg": "3eb5eedf9a43fa9d88ace1146d8836097bbc1b3ae8f089df05c4a9716bb20ea6",
+    "supplementary\\Fig_S13.pdf": "d845979940c518bb957337ba1546c7d04e177bfb03b849ef1a3040ef8bbe6983",
+    "supplementary\\Fig_S13.png": "8a8a917fda85ab0c8de6324767e3e67d8195a9e24224c192db1cdc7859f04fc2",
+    "supplementary\\Fig_S13.svg": "175d682b13977a85b6f5017a2f5643cc03bbfa4aca3b8c9bfc77aef084fdcd51",
+    "supplementary\\Fig_S14.pdf": "739468e10293391de4c53196879c775adb83f537eeefb99ed2022bc37227f5fb",
+    "supplementary\\Fig_S14.png": "4e85b5a36918731d84e62e50f3ccd53fe8f4811bb08b1f07300bf4424d4a70c3",
+    "supplementary\\Fig_S14.svg": "ea58e410d09ee02367e4fee4d439307d23abed0aab2aab91721261307ef77c64"
+  },
+  "width_mm": 180,
+  "panels": 7,
+  "panel_order": [
+    "fixed points",
+    "two stabilization scales",
+    "original PCA",
+    "residual PCA",
+    "V(t)",
+    "complete spectra",
+    "nonlinear return"
+  ],
+  "height_mm": 232,
+  "residual_source_sha256": "c66aab072de9771663ca2b37d210ec8c58b9bb17e5f2ef7d22d6a25d1a9311e6"
+}

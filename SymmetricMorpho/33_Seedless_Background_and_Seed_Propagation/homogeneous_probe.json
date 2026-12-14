@@ -1,0 +1,326 @@
+{
+  "applicable": true,
+  "scope": "Uniform16D mode only, not spatial stability",
+  "records": [
+    {
+      "organism": 0,
+      "uniform_mode_residual64": 1.6237753035752365e-07,
+      "uniform_mode_rho": 0.9552511811507141
+    },
+    {
+      "organism": 1,
+      "uniform_mode_residual64": 1.6214186292256282e-07,
+      "uniform_mode_rho": 0.9552511825697301
+    },
+    {
+      "organism": 2,
+      "uniform_mode_residual64": 1.5989969467039248e-07,
+      "uniform_mode_rho": 0.9552511814656217
+    },
+    {
+      "organism": 3,
+      "uniform_mode_residual64": 1.6291014681441069e-07,
+      "uniform_mode_rho": 0.9552511792926184
+    },
+    {
+      "organism": 4,
+      "uniform_mode_residual64": 1.6119136247794852e-07,
+      "uniform_mode_rho": 0.9552511810409594
+    },
+    {
+      "organism": 5,
+      "uniform_mode_residual64": 1.6096226764027027e-07,
+      "uniform_mode_rho": 0.9552511798565966
+    },
+    {
+      "organism": 6,
+      "uniform_mode_residual64": 1.6163027109544346e-07,
+      "uniform_mode_rho": 0.9552511812361849
+    },
+    {
+      "organism": 7,
+      "uniform_mode_residual64": 1.606154565730985e-07,
+      "uniform_mode_rho": 0.9552511800363236
+    },
+    {
+      "organism": 8,
+      "uniform_mode_residual64": 1.5995381545910583e-07,
+      "uniform_mode_rho": 0.9552511808635725
+    },
+    {
+      "organism": 9,
+      "uniform_mode_residual64": 1.6201452766315156e-07,
+      "uniform_mode_rho": 0.9552511801859351
+    },
+    {
+      "organism": 10,
+      "uniform_mode_residual64": 1.596433533511491e-07,
+      "uniform_mode_rho": 0.9552511812787207
+    },
+    {
+      "organism": 11,
+      "uniform_mode_residual64": 1.588719007035595e-07,
+      "uniform_mode_rho": 0.9552511795310216
+    },
+    {
+      "organism": 12,
+      "uniform_mode_residual64": 1.626067311025187e-07,
+      "uniform_mode_rho": 0.9552511805960799
+    },
+    {
+      "organism": 13,
+      "uniform_mode_residual64": 1.625990251557327e-07,
+      "uniform_mode_rho": 0.955251180819933
+    },
+    {
+      "organism": 14,
+      "uniform_mode_residual64": 1.634922951119653e-07,
+      "uniform_mode_rho": 0.9552511803309818
+    },
+    {
+      "organism": 15,
+      "uniform_mode_residual64": 1.6087285019315115e-07,
+      "uniform_mode_rho": 0.9552511799734826
+    },
+    {
+      "organism": 16,
+      "uniform_mode_residual64": 1.6222708485313177e-07,
+      "uniform_mode_rho": 0.9552511808660338
+    },
+    {
+      "organism": 17,
+      "uniform_mode_residual64": 1.6289248251209415e-07,
+      "uniform_mode_rho": 0.9552511796919365
+    },
+    {
+      "organism": 18,
+      "uniform_mode_residual64": 1.6240612066559438e-07,
+      "uniform_mode_rho": 0.9552511809987622
+    },
+    {
+      "organism": 19,
+      "uniform_mode_residual64": 1.606654535619658e-07,
+      "uniform_mode_rho": 0.9552511809609243
+    },
+    {
+      "organism": 20,
+      "uniform_mode_residual64": 1.6280571437803152e-07,
+      "uniform_mode_rho": 0.9552511808276846
+    },
+    {
+      "organism": 21,
+      "uniform_mode_residual64": 1.6279123364913902e-07,
+      "uniform_mode_rho": 0.9552511805530481
+    },
+    {
+      "organism": 22,
+      "uniform_mode_residual64": 1.631598519605916e-07,
+      "uniform_mode_rho": 0.9552511813174495
+    },
+    {
+      "organism": 23,
+      "uniform_mode_residual64": 1.6196771618191024e-07,
+      "uniform_mode_rho": 0.9552511812876243
+    },
+    {
+      "organism": 24,
+      "uniform_mode_residual64": 1.618670096054427e-07,
+      "uniform_mode_rho": 0.9552511804734662
+    },
+    {
+      "organism": 25,
+      "uniform_mode_residual64": 1.6384456762015246e-07,
+      "uniform_mode_rho": 0.9552511800499668
+    },
+    {
+      "organism": 26,
+      "uniform_mode_residual64": 1.6079279397439472e-07,
+      "uniform_mode_rho": 0.9552511814447224
+    },
+    {
+      "organism": 27,
+      "uniform_mode_residual64": 1.6193083906936823e-07,
+      "uniform_mode_rho": 0.9552511799208712
+    },
+    {
+      "organism": 28,
+      "uniform_mode_residual64": 1.6291476033737706e-07,
+      "uniform_mode_rho": 0.9552511796712418
+    },
+    {
+      "organism": 29,
+      "uniform_mode_residual64": 1.6182030022706953e-07,
+      "uniform_mode_rho": 0.9552511802139432
+    },
+    {
+      "organism": 30,
+      "uniform_mode_residual64": 1.5941607872270722e-07,
+      "uniform_mode_rho": 0.9552511808648624
+    },
+    {
+      "organism": 31,
+      "uniform_mode_residual64": 1.5993911707607967e-07,
+      "uniform_mode_rho": 0.9552511799348368
+    },
+    {
+      "organism": 32,
+      "uniform_mode_residual64": 1.6197643429084828e-07,
+      "uniform_mode_rho": 0.9552511799638733
+    },
+    {
+      "organism": 33,
+      "uniform_mode_residual64": 1.6042466855464442e-07,
+      "uniform_mode_rho": 0.9552511802462166
+    },
+    {
+      "organism": 34,
+      "uniform_mode_residual64": 1.6154040639570168e-07,
+      "uniform_mode_rho": 0.955251180559546
+    },
+    {
+      "organism": 35,
+      "uniform_mode_residual64": 1.6220530552205543e-07,
+      "uniform_mode_rho": 0.9552511813939732
+    },
+    {
+      "organism": 36,
+      "uniform_mode_residual64": 1.6019776217545988e-07,
+      "uniform_mode_rho": 0.9552511804664585
+    },
+    {
+      "organism": 37,
+      "uniform_mode_residual64": 1.6143608525974166e-07,
+      "uniform_mode_rho": 0.955251181919412
+    },
+    {
+      "organism": 38,
+      "uniform_mode_residual64": 1.6273618728086477e-07,
+      "uniform_mode_rho": 0.9552511800686584
+    },
+    {
+      "organism": 39,
+      "uniform_mode_residual64": 1.6152109711548578e-07,
+      "uniform_mode_rho": 0.9552511806012884
+    },
+    {
+      "organism": 40,
+      "uniform_mode_residual64": 1.607069217334299e-07,
+      "uniform_mode_rho": 0.9552511818452817
+    },
+    {
+      "organism": 41,
+      "uniform_mode_residual64": 1.6017605235600127e-07,
+      "uniform_mode_rho": 0.9552511803183983
+    },
+    {
+      "organism": 42,
+      "uniform_mode_residual64": 1.6149428373089597e-07,
+      "uniform_mode_rho": 0.9552511805529652
+    },
+    {
+      "organism": 43,
+      "uniform_mode_residual64": 1.6221428042126e-07,
+      "uniform_mode_rho": 0.9552511802500434
+    },
+    {
+      "organism": 44,
+      "uniform_mode_residual64": 1.6018753882883648e-07,
+      "uniform_mode_rho": 0.9552511805856636
+    },
+    {
+      "organism": 45,
+      "uniform_mode_residual64": 1.6033868044993783e-07,
+      "uniform_mode_rho": 0.955251180989138
+    },
+    {
+      "organism": 46,
+      "uniform_mode_residual64": 1.6192734063870435e-07,
+      "uniform_mode_rho": 0.9552511806783559
+    },
+    {
+      "organism": 47,
+      "uniform_mode_residual64": 1.6105961176461887e-07,
+      "uniform_mode_rho": 0.9552511813880121
+    },
+    {
+      "organism": 48,
+      "uniform_mode_residual64": 1.62354908964165e-07,
+      "uniform_mode_rho": 0.9552511796574467
+    },
+    {
+      "organism": 49,
+      "uniform_mode_residual64": 1.6146965293571302e-07,
+      "uniform_mode_rho": 0.9552511812258685
+    },
+    {
+      "organism": 50,
+      "uniform_mode_residual64": 1.6358196961416086e-07,
+      "uniform_mode_rho": 0.955251180297537
+    },
+    {
+      "organism": 51,
+      "uniform_mode_residual64": 1.608142372900616e-07,
+      "uniform_mode_rho": 0.9552511814796523
+    },
+    {
+      "organism": 52,
+      "uniform_mode_residual64": 1.6006310812922762e-07,
+      "uniform_mode_rho": 0.9552511804446044
+    },
+    {
+      "organism": 53,
+      "uniform_mode_residual64": 1.6054412768880047e-07,
+      "uniform_mode_rho": 0.955251181169201
+    },
+    {
+      "organism": 54,
+      "uniform_mode_residual64": 1.6204196069804054e-07,
+      "uniform_mode_rho": 0.9552511802200202
+    },
+    {
+      "organism": 55,
+      "uniform_mode_residual64": 1.6399366216384026e-07,
+      "uniform_mode_rho": 0.955251179909604
+    },
+    {
+      "organism": 56,
+      "uniform_mode_residual64": 1.6435056015322557e-07,
+      "uniform_mode_rho": 0.9552511804035029
+    },
+    {
+      "organism": 57,
+      "uniform_mode_residual64": 1.6046209437804628e-07,
+      "uniform_mode_rho": 0.9552511801460264
+    },
+    {
+      "organism": 58,
+      "uniform_mode_residual64": 1.6015849848318156e-07,
+      "uniform_mode_rho": 0.9552511803653307
+    },
+    {
+      "organism": 59,
+      "uniform_mode_residual64": 1.6317870778384413e-07,
+      "uniform_mode_rho": 0.955251180757384
+    },
+    {
+      "organism": 60,
+      "uniform_mode_residual64": 1.6270987812284195e-07,
+      "uniform_mode_rho": 0.9552511799635374
+    },
+    {
+      "organism": 61,
+      "uniform_mode_residual64": 1.643518824990252e-07,
+      "uniform_mode_rho": 0.9552511801064705
+    },
+    {
+      "organism": 62,
+      "uniform_mode_residual64": 1.6264611444934984e-07,
+      "uniform_mode_rho": 0.9552511810433422
+    },
+    {
+      "organism": 63,
+      "uniform_mode_residual64": 1.6139795275917124e-07,
+      "uniform_mode_rho": 0.9552511808215527
+    }
+  ]
+}

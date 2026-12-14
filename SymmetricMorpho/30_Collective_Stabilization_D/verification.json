@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "full_stored_transitions_checked": 6656,
+  "replay_stored_transitions_checked": 6656,
+  "independently_evaluated_full_cell_transitions": 3833856,
+  "full_numpy_transition_max_abs": 4.0393016886852706e-07,
+  "replay_numpy_transition_max_abs": 3.2363294222292893e-07,
+  "readout_max_abs": 2.7461614600099438e-06,
+  "replay_readout_max_abs": 1.7860696246430052e-06,
+  "replay_control_all65_max_abs": 0.0,
+  "Task29_Frozen_R_byte_identical": true,
+  "Task29_impulses_byte_identical": true,
+  "full_initial_only_D_changed": true,
+  "temporal_neighbor_indices_checked": true,
+  "all_masks_all_times_checked": true,
+  "paired_metrics_and_tables_pass": true,
+  "no_new_rollouts": true,
+  "no_training": true,
+  "source_hashes_pass": true,
+  "approved_restart_disclosed": true
+}

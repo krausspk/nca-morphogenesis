@@ -1,0 +1,149 @@
+TASK 23 — Zeitliche Entstehung und räumliche Verteilung seedrelativer Positionsinformation
+=======================================================================================
+
+ZIEL
+----
+Kurze, rein diagnostische Fortsetzung von Task22. Wir wissen: Ein gemeinsames
+MLP, auf h(t=32,48,128) trainiert, dekodiert (u,v) bei t=128 deutlich besser
+als Ridge; seine schlechte Rückwärts-Generalisierung nach t=16 beantwortet
+NICHT, ob damals schon Ortsinformation kodiert war. Beantworte daher:
+(1) Wann werden (u,v) durch einen EIGENS FÜR DEN JEWEILIGEN ZEITPUNKT
+    TRAINierten Decoder aus den 16 h-Kanälen auslesbar?
+(2) Existiert Ortsinformation außerhalb der Ziel-F-Zellen, auch wenn die Probe
+    AUSSCHLIESSLICH auf Hintergrundzellen trainiert wird?
+(3) Wo liegen die räumlichen Fehler — nur grobe Seed-Richtung, regionale
+    Zustandsdomänen oder kontinuierlich abgestufte Position?
+KEIN NCA-Training, KEINE Zustandsintervention, keine Architekturänderung.
+
+Neuer, separater Ordner:
+  /home/claus/projects/SymmetricMorpho/23_Position_Probe_Followup
+Tasks 1–22 und ihre gespeicherten Resultate nicht modifizieren.
+
+QUELLE / REPRODUKTION
+--------------------
+- NCA: exakt Task20 F-R1 best.pt, SHA256
+  09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc
+  als SteerableNCA('B'). 24x24 Torus, 16D h, bitgenau eingefrorene θ.
+- Lies Task22 README.md, pilot.py, protocol.py und die vorhandenen
+  cohort_sigma{0,10}_{train,validation,test}.npz. Nutze deren h-Snapshots bei
+  t=16,32,48,128 sowie unveränderte Organismus-Splits und seedrelative Labels.
+- Lokale Zielkoordinaten: u nach rechts, v nach oben, Seed=(0,0),
+  u,v in [-6,6] mit 169 Zellen. C4-Transform und canonical_indices aus
+  Task22/Task20 unverändert. Ziel-F: 20 Zellen, Hintergrund: 149 Zellen.
+- Eingabe der Probes AUSSCHLIESSLICH die 16 h-Werte einer Zelle; niemals θ,
+  Zeitindex, andere Zellen, globale Pose, Maske, Seedkoordinate oder Logits.
+- Frühzeit-Snapshots nur für t=8 und t=24 NEU erheben. Verwende möglichst
+  EXAKT die 96 Task22-Organismen mit den protokollierten Seeds/Generatoren,
+  aber führe sie dafür nur bis t=24 weiter, ohne Gradienten. Wenn der
+  ursprüngliche CPU/GPU-RNG-Datenstrom nicht bitgleich reproduzierbar ist,
+  NICHT unbemerkt neue Starts mit alten Splits vermischen: erst Reproduktion
+  gegen gespeichertes h(t=16) und Position/Pose prüfen. Wenn keine exakte
+  Reproduktion möglich ist, verwende für die Zeitreihe eine neue, sauber
+  getrennte und konsistente Kohorte (gleiche Splitgrößen und feste Seeds),
+  dokumentiere sie als neue Kohorte und behandle historische Werte ausschließlich
+  als externen Vergleich. Keine Teststarts für Probe-Auswahl verwenden.
+- Zeitpunkte für vollständige Analyse: t=8,16,24,32,48,128.
+- σθ={0°,10°}; je σ 24 Train, 8 Validation, 16 Test, je Split balancierte
+  4 globale Posen. Alle h/Seed/θ-Werte und Organismus-IDs je Split konsistent
+  halten, nie Zellbeobachtungen desselben Organismus über Splits aufteilen.
+
+TEIL A — ZEITPUNKTSPEZIFISCHE DEKODIERUNG
+---------------------------------------
+- Für jeden der sechs Zeitpunkte und jedes σ ein SEPARATES lineares Ridge-
+  Modell und ein SEPARATES MLP 16→32→32→2. Also maximal 12 Ridge und
+  12 kleine MLP-Probes. Pro Probe ausschließlich h(t) der 24 Train-Organismen;
+  Validierung nur auf deren 8 unabhängigen Val-Organismen; finaler Test
+  nur auf 16 unabhängigen Testorganismen.
+- Standardisierung der 16 h-Komponenten jeweils ausschließlich auf dem
+  zugehörigen TRAIN-Split der jeweiligen Probe fitten.
+- Ridge mit freiem Interzept, α aus {0.01, 1, 100} nur durch Val-MSE.
+- MLP wie Task22: ReLU, Adam LR=0.001, Batch512, MSE für (u,v), max.
+  100 Epochen, Patience10, Seed vorab festlegen; bester Val-Checkpoint.
+  Kein Nachjustieren nach Test, keine LR-/Architektursuche. Optional
+  einziges vorab festgelegtes höheres Limit von 150 Epochen für ALLE
+  Probes, falls der bisherige 100er-Grenzwert die Vergleichbarkeit
+  beeinflusst; falls gewählt VOR Start festhalten und einheitlich nutzen.
+  Besser default 100 für Kostenvergleich mit Task22.
+- Immer konstante Koordinatenmittelwert-Baseline (0,0), R²_u/v, MAE_u/v,
+  mittlere euklidische Distanz; zuerst pro Organismus, danach Mittel und SD
+  über die 16 Testorganismen.
+- Wichtig: Resultat bei t=16 explizit mit dem alten, dort nur
+  rückwärts angewandten Decoder vergleichen. Nicht aus schlechter
+  Cross-Time-Generalisation auf fehlende Information schließen.
+- Optional nur ohne neue Trainingskosten: zeitpunktspezifische MLPs auch auf
+  anderen Zeitpunkten testen und die Cross-Time-Fehlermatrix berichten.
+
+TEIL B — HINTERGRUND-ONLY-KONTROLLE
+----------------------------------
+- Zusätzlich für t=32 und t=128 bei beiden σ jeweils EIN separates
+  Hintergrund-MLP (insgesamt vier), gleiche Architektur/Trainingsregeln.
+  Train/Val ausschließlich mit h von Zellen AUSSERHALB der vorgeschriebenen
+  20 F-Zielpixel im [-6,6]^2-Fenster, nicht anhand vorhergesagter Aktivität.
+  Dabei pro Organismus 149 Hintergrundzellen. Test primär ebenfalls nur
+  auf Hintergrundzellen NEUER Testorganismen, daneben rein diagnostisch
+  auf F-Zellen (Verteilungsverschiebung offen ausweisen).
+- Vergleiche (i) Hintergrund-only MLP mit (ii) dem auf ALLEN Zellen des
+  identischen Zeitpunkts trainierten MLP aus Teil A sowie (iii) der
+  konstanten Nullbaseline. Zusätzliche Ridge-Hintergrundmodelle sind
+  nicht nötig. Einheitliche Region/Target-Verteilung in jedem Vergleich,
+  damit der triviale Unterschied von F- und Hintergrund-Koordinaten nicht
+  als Informationseffekt fehlinterpretiert wird.
+- Ggf. zusätzlich Fehler nach Abstand vom Seed gruppieren (z.B.
+  0–2, 3–4, 5–6 in maximaler Koordinatennorm), jeweils auf tatsächlich
+  vorhandenen Hintergrundzellen und mit angegebenen Nennern.
+
+TEIL C — RÄUMLICHE KARTEN
+------------------------
+- Für einen VORAB festgelegten Testorganismus (ID 0, Pose 0°) pro σ,
+  zu t=16,32,128: Gitterkarten von wahrem u/v, vorhergesagtem u/v,
+  Fehlerbetrag ||(û,v̂)−(u,v)|| und optional kleine Pfeile von wahr zu
+  vorhergesagt. Bei t=16 die neu trainierte Zeitprobe benutzen.
+- Gleiche Farbskalen zwischen Zeitpunkten und σ; Ziel-F lediglich
+  als Kontur, NIEMALS als Input. Keine nachträgliche Auswahl eines
+  besonders gut rekonstruierten Beispiels.
+- Zusätzlich gemittelte 13×13-Fehlerkarten über die 16 TESTORGANISMEN
+  je σ/t (in kanonischen Seed-Koordinaten) ausweisen. So kann man
+  räumliche Fehlerstruktur statt nur mittlerer Scores erkennen.
+- Maximal 2 kompakte Figuren insgesamt: (1) zeitliche Fehlerkurven mit
+  Baseline/Ridge/MLP und Hintergrund-only-Kontrast, (2) repräsentative
+  Positions- und gemittelte Fehlerkarten. Zahlen zusätzlich als TSV.
+
+KONTROLLEN / INTERPRETATION
+--------------------------
+- Prüfe bei allen Startdaten: NCA-Gewichte unverändert, bitgleiches θ in
+  jedem NCA-Schritt, seed-/pose-richtige Koordinaten auf Torus, keine
+  Zielmasken-/Zeit-/Winkel-Leakage in Probes. Test nicht zur Auswahl.
+- Shuffle-Kontrolle aus Task22 mit etwa trivialer Leistung ist schon
+  vorhanden; keine zusätzliche große Shuffle-Serie nötig. Falls
+  neue zeitpunktspezifische Probe außergewöhnlich gut wird, maximal
+  EINE kleine zusätzliche Shuffle-Ridge-Kontrolle am betreffenden t/σ.
+- Trenne explizit: (a) tatsächliche Dekodierbarkeit zum Zeitpunkt,
+  (b) Generalisation zwischen Zeitpunkten, (c) gute Hintergrund-Only-
+  Dekodierung, (d) Nachweis einer kausal genutzten Positionskarte.
+  (d) lässt sich aus Probes ALLEIN NICHT schließen.
+- Prüfe, ob die F-Form zu t=48 und128 tatsächlich korrekt ist, ohne
+  daraus durchgehende Erhaltung zu behaupten.
+
+BUDGET / STOPP
+-------------
+- Keine neuen vollständigen 128er NCA-Rollouts, wenn die bestehenden
+  Task22-Snapshots nutzbar sind. Höchstens 96 neue kurze Rollouts
+  bis t=24 für t=8/24; bei reproduzierbarer Task22-Kohorte dieselben
+  Organismen, nicht eine neue zusätzliche Testpopulation.
+- Maximal 12 kleine Zeit-MLPs + 4 Hintergrund-MLPs, plus lineare Ridge.
+  Keine Hyperparametersuche und kein NCA-Training. Falls Laufzeit hoch:
+  zuerst σ=0 vollständig, dann 10; bestehende Zwischenergebnisse sichern
+  und eine Teilbilanz statt unautorisierter Budgetausweitung liefern.
+- In Ordner 23: README.md, audit.json, seeds/split-Protokoll,
+  metrics_time.tsv, metrics_background.tsv, spatial_error_maps.npz,
+  maximal zwei Grafiken, ERGEBNISSE.md und optional JSON/Manifest.
+- Im Bericht knapp beantworten:
+  1. Lässt sich t=16 mit einer eigens dafür trainierten Probe dekodieren?
+  2. Wann tritt erste über der Nullbaseline liegende Information auf?
+  3. Hält sich der Effekt bei 10° Winkelunordnung?
+  4. Kann eine ausschließlich auf Hintergrundzellen trainierte Probe
+     relative Positionen außerhalb des F dekodieren?
+  5. Ist der räumliche Fehler eher homogen, radial oder an bestimmte
+     Formabschnitte gekoppelt?
+- Danach vollständig STOPP. Keine automatische Intervention, keine neue
+  Trainingsrunde und keine Folgeaufgabe.

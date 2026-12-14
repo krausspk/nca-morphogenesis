@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "sources": [
+    {
+      "folder": "20_Frozen_Robustness_From_Scratch",
+      "entries": 73,
+      "manifest_sha256": "62a597fdea35dee77457143b5df04d5bdd4112c8f208e6421729ce2db84ab1f7"
+    },
+    {
+      "folder": "25_Hidden_Morphogenetic_Fields",
+      "entries": 43,
+      "manifest_sha256": "cfb4cff8a1fd86bac15c41097e9861c0068fea4b128409ac5cf8a16e02aa91d5"
+    },
+    {
+      "folder": "29_Local_Cell_Attractors",
+      "entries": 34,
+      "manifest_sha256": "693a855b02043b07109328c16b5c2693ba3caa6da2d6b10dc2b0d4d8a88db182"
+    }
+  ],
+  "source_files_modified": false
+}

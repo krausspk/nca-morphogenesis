@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "models": 18,
+  "total_runs": 288,
+  "primary_untrained": 256,
+  "trained": 16,
+  "R1_initial_extra": 16,
+  "horizon": 4096,
+  "seconds": 287.4164396249689,
+  "original_weights_unchanged": true,
+  "optimization_steps": 0,
+  "free_bytes": 1473138724864,
+  "peak_cuda_allocated_bytes": 562541568
+}

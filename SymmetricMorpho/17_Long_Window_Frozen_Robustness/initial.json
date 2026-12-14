@@ -1,0 +1,6 @@
+{
+  "source_sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf",
+  "weights_sha256": "a93cee98acae940b1a5eb35cf71fecd305226d4c485179f57e469f66df37bc41",
+  "optimizer_step": 0,
+  "optimizer_moments_zero": true
+}

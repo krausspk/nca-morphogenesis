@@ -1,0 +1,16 @@
+[
+  {
+    "t": 10000,
+    "formed": 64,
+    "events": 0,
+    "extend": true,
+    "projected_million_seconds": 1820.4010655987076
+  },
+  {
+    "t": 100000,
+    "formed": 64,
+    "events": 0,
+    "extend": false,
+    "projected_million_seconds": 1529.058726329822
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "main.tex": {
+    "original_sha256": "c2b926b7d2e72f964b3a12aa1cf72e3351808570e7e2c60b71601bedd6a36090",
+    "updated_sha256": "aa48e02742160256bdd418fffba62489a332c4fb6fe165917e6cce0c870bfa60",
+    "change": "insert new figure blocks immediately before end document; original bytes preserved"
+  },
+  "suplemental.tex": {
+    "original_sha256": "daa91f2e952fc4da965adce5234db046ee6836558eb8d024ce39b0fe92b54d6e",
+    "updated_sha256": "d720b03aac40f756aeda2e07da26fab3beffc2511d54685f2ac626cdb7067496",
+    "change": "insert new figure blocks immediately before end document; original bytes preserved"
+  }
+}

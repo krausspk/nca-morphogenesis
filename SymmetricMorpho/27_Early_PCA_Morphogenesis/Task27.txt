@@ -1,0 +1,239 @@
+TASK 27 — Frühe Morphogenese im PCA-Raum (t = 0..6)
+===================================================
+
+ZIEL
+----
+Wir möchten die ersten 5–6 Zeitschritte der F-Morphogenese mechanistisch besser
+verstehen, indem wir die zeitveränderlichen ersten drei PCA-Felder in direkter
+Beziehung zur entstehenden Figur analysieren.
+
+Im Mittelpunkt stehen die Fragen:
+1. Wie entwickeln sich PC1, PC2 und PC3 räumlich in den allerersten Schritten?
+2. Welche frühen Strukturen in diesen verborgenen Feldern kündigen die spätere
+   Figur an?
+3. Wie hängen diese Felder mit der ersten sichtbaren Schwärzung der Zelle
+   (0,+1) bei t=2 zusammen?
+4. Kann man den Beginn des mittleren Querbalkens als eine gerichtete,
+   räumlich-zeitliche Entwicklung einiger weniger verborgener Felder beschreiben?
+
+WICHTIG: Dies ist zunächst eine BEOBACHTENDE Analyse. Kein neues NCA-Training,
+keine neuen PCA-Interventionsscans. Wir wollen die frühen Felder sichtbar und
+verständlich machen.
+
+AUSGANGSMODELL
+--------------
+Verwende das robuste Frozen-Polarity-F-Modell R1 aus:
+  C:\Dropbox\RECENT\RESEARCH\Neural Cellular Automata\SymmetricMorpho\20_Frozen_Robustness_From_Scratch
+
+Verwende außerdem die PCA-Basis aus Task 25 als Standardreferenz, falls diese
+sauber geladen werden kann. Falls dies technisch unpraktisch ist, darf eine
+neue PCA berechnet werden, aber dann klar trennen:
+  A. "globale PCA" wie in Task 25 (Vergleichbarkeit)
+  B. optional eine zusätzliche "Frühzeit-PCA" nur über t=0..6,
+     falls sie die ersten Prozesse deutlich anschaulicher macht.
+
+Wenn beide PCA-Varianten betrachtet werden, bitte die globale PCA als primäre
+Berichtsversion verwenden und die Frühzeit-PCA nur ergänzend diskutieren.
+
+BEDINGUNGEN
+-----------
+- Nur kanonische F-Orientierung (0°).
+- Zunächst ohne Winkelrauschen (σ=0°).
+- Optional kleine Kontrollanalyse mit σ=10°, aber nur wenn der Rechenaufwand
+  überschaubar bleibt. Die Hauptanalyse ist σ=0°.
+- Kein Retraining, keine Gewichtsänderung.
+- Python mit zwei Leerzeichen einrücken.
+
+DATENSATZGRÖSSE
+---------------
+Bitte den Aufwand moderat, aber nicht zu klein wählen:
+- Hauptanalyse: 32 unabhängige Organismen, simuliert von t=0 bis t=6.
+- Optional für Robustheitskontrolle: weitere 16 Organismen bei σ=10°.
+- Falls die Abbildungen bei 32 Organismen zu verrauscht erscheinen, darf für
+  Mittelwertkarten auf 64 Organismen erhöht werden. Das ist erlaubt, muss aber
+  im Bericht klar angegeben werden.
+
+GRUNDIDEE DER ANALYSE
+---------------------
+Wir betrachten jede PCA-Komponente als zeitabhängiges "verborgenes morphogenetisches
+Feld":
+  z1(x,y,t), z2(x,y,t), z3(x,y,t).
+
+Diese drei Felder sollen in Beziehung gesetzt werden zu:
+- der späteren F-Maske,
+- der tatsächlichen Aktivierungszeit jeder F-Zelle aus Task 24,
+- der momentanen sichtbaren Schwarz/Weiß-Ausgabe,
+- und speziell zur ersten schwarzen Zelle A=(0,+1).
+
+KONKRETE TEILAUFGABEN
+---------------------
+
+TEIL A — Frühe PCA-Feldkarten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Für PC1, PC2 und PC3:
+1. Berechne für jeden Organismus und jeden Zeitpunkt t=0,1,2,3,4,5,6 die
+   Felder z1, z2, z3 auf dem Gitter.
+2. Erstelle gemittelte Karten über alle Organismen.
+3. Erstelle zusätzlich Streuungskarten (z.B. Standardabweichung), damit man
+   sieht, welche Strukturen robust und welche variabel sind.
+4. Stelle die drei Felder zu allen Zeitpunkten in einer konsistenten Farbskala dar.
+5. Lege auf Wunsch die Seedposition und die spätere F-Zielmaske als dünne
+   Kontur über die Karten, damit die räumliche Beziehung sichtbar wird.
+6. Markiere in den Karten explizit:
+   - den Seed (0,0),
+   - die erste schwarze Zelle A=(0,+1),
+   - die Zellen des mittleren Querbalkens,
+   - die Zelle (-1,+4), die in Task 26 empfindlich war.
+
+Wichtig: Bitte sowohl rohe Karten als auch differenzielle Karten betrachten,
+insbesondere
+  Δz_k(x,y,t) = z_k(x,y,t+1) - z_k(x,y,t)
+für k=1,2,3 und t=0..5.
+Gerade diese Änderungsfelder könnten mechanistisch aussagekräftiger sein als die
+absoluten Werte.
+
+TEIL B — Beziehung zur entstehenden Figur
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Für jede der 20 F-Zellen:
+1. Verwende die in Task 24 bestimmte mediane erste Aktivierungszeit.
+2. Untersuche, wie z1, z2, z3 an dieser Zelle in den Schritten vor, während und
+   nach ihrer ersten Schwärzung verlaufen.
+3. Erstelle eine Tabelle oder ein kompaktes Diagramm, das für jede F-Zelle zeigt:
+   - Aktivierungszeit t_on,
+   - z1, z2, z3 bei t_on-1,
+   - z1, z2, z3 bei t_on,
+   - Δz1, Δz2, Δz3 von t_on-1 nach t_on.
+4. Prüfe, ob es typische Schwellenmuster gibt, z.B. "PC1 steigt fast immer stark
+   vor der Schwärzung an" oder "PC2 ändert sein Vorzeichen".
+5. Prüfe zusätzlich, ob dieselben Muster auch an Hintergrundzellen auftreten,
+   die nie dauerhaft schwarz werden. Damit vermeiden wir überzogene Schlüsse.
+
+TEIL C — Fokus auf die ersten 5–6 Schritte der Balkenbildung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Bitte konzentriere dich besonders auf den mittleren Querbalken (v=+1).
+
+1. Für die Zellen des mittleren Balkens, insbesondere
+   (0,+1), (-1,+1), (-2,+1), (-3,+1), (1,+1),
+   zeichne die Zeitverläufe von z1, z2, z3 und des Readout-Logits ℓ(t)
+   für t=0..6.
+2. Zeige Mittelwert ± Streuung über Organismen.
+3. Untersuche, ob die Aktivierung entlang des Balkens als propagierende Front in
+   einem oder mehreren PCA-Feldern erscheint.
+4. Prüfe insbesondere:
+   - Erreicht PC1 sein Maximum nacheinander entlang des Balkens?
+   - Gibt es in PC2/PC3 Vorläufersignale, die der sichtbaren Schwärzung vorausgehen?
+   - Zeigen Δz1, Δz2 oder Δz3 eine gerichtete Wellenbewegung vom Seed zur linken
+     Ausbreitungsrichtung?
+5. Vergleiche die Zelle links vom ersten Aktivierungsort (-1,+1) mit der Zelle
+   rechts davon (1,+1), weil ihre Aktivierungszeiten verschieden sind.
+
+TEIL D — Readout-Beiträge in den frühen Schritten
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Wie in Task 25 gilt
+  ℓ(x,y,t) = b_eff + sum_alpha a_alpha z_alpha(x,y,t).
+
+Bitte betrachte für die ersten drei PCs die Beiträge
+  c_k(x,y,t) = a_k z_k(x,y,t),  k=1,2,3.
+
+1. Erstelle Karten der Beiträge c1, c2, c3 für t=0..6.
+2. Untersuche für die Zelle A=(0,+1), warum sie bei t=2 die Schwelle überschreitet.
+3. Zerlege die Logitänderung
+   Δℓ = ℓ(t+1)-ℓ(t)
+   in die drei Hauptbeiträge Δc1, Δc2, Δc3 und den Rest.
+4. Mache dasselbe für die folgenden Balkenzellen, sobald sie schwarz werden.
+5. Prüfe, ob es ein gemeinsames Muster entlang des mittleren Balkens gibt.
+
+TEIL E — Frühe räumliche Asymmetrie
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Wir möchten verstehen, warum ausgerechnet die obere Seednachbarzelle zuerst
+schwarz wird.
+
+1. Vergleiche für die vier unmittelbaren Seednachbarn
+   (0,+1), (0,-1), (-1,0), (1,0)
+   die Werte von z1, z2, z3 und ℓ in t=0,1,2.
+2. Vergleiche zusätzlich die Änderungen Δz1, Δz2, Δz3 und Δℓ zwischen
+   t=0->1 und t=1->2.
+3. Erstelle eine kleine übersichtliche Tabelle, aus der hervorgeht,
+   welche Komponente die obere Zelle bereits früh von den anderen trennt.
+4. Wenn möglich, gib eine knappe verbale Interpretation:
+   z.B. "PC1 baut oberhalb des Seeds früher eine positive Auslenkung auf,
+   während PC2 links/rechts zunächst hemmend wirkt".
+
+TEIL F — Einfache Prädiktoren für frühe Aktivierung
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ohne eine große maschinelle Lernanalyse zu machen, bitte eine kleine,
+interpretierbare Vorhersageprüfung:
+
+1. Verwende alle Zellen in einem 9x9- oder 13x13-Fenster um den Seed.
+2. Frage für t=1:
+   Welche einfachen Größen sagen am besten voraus, ob eine Zelle bei t=2
+   schwarz wird?
+3. Teste wenige einfache Modelle:
+   - nur z1,
+   - z1+z2,
+   - z1+z2+z3,
+   - nur c1,c2,c3,
+   - ggf. logistische Regression mit diesen Größen.
+4. Ziel ist NICHT maximale Prädiktion, sondern Anschaulichkeit:
+   Welche niedrige Dimension genügt schon, um die erste Aktivierungswelle grob zu erfassen?
+
+TEIL G — Optionale Frühzeit-PCA (nur wenn nützlich)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Falls die globale PCA aus Task 25 frühe Prozesse schlecht auflöst, darf ergänzend
+noch eine PCA nur über t=0..6 gerechnet werden.
+
+Dann bitte explizit vergleichen:
+- Sind die resultierenden Früh-Komponenten anschaulicher?
+- Ist PC1 der Frühzeit-PCA räumlich stärker mit der frühen Balkenbildung verknüpft?
+- Ändert sich die Interpretation wesentlich?
+
+Diese Frühzeit-PCA ist aber nur ein Zusatz. Die Hauptanalyse soll an die globale
+PCA aus Task 25 anschließen.
+
+WAS WIR NICHT WOLLEN
+--------------------
+- Kein neues NCA-Training.
+- Keine neuen großen Interventionsscans.
+- Keine unübersichtliche Menge an Plots ohne Interpretation.
+- Keine bloße Wiederholung von Task 25, sondern klare Fokussierung auf t=0..6.
+- Nicht versuchen, bereits eine vollständige Theorie der ganzen F-Morphogenese
+  zu liefern. Es geht um den Anfang und insbesondere um die ersten sichtbaren
+  Schritte.
+
+ERWÜNSCHTE HAUPTERGEBNISSE
+--------------------------
+Am Ende möchte ich möglichst drei Dinge klar sehen:
+1. Welche frühen räumlich-zeitlichen Muster die ersten drei verborgenen PCA-Felder
+   aufbauen.
+2. Wie diese Muster mit der Reihenfolge der ersten Schwarzfärbungen zusammenhängen.
+3. Ob sich die Bildung des mittleren Balkens anschaulich als gerichtete Entwicklung
+   weniger verborgener Felder beschreiben lässt.
+
+LIEFERUMFANG
+------------
+Bitte alles in einem neuen Ordner speichern:
+  27_Early_PCA_Morphogenesis
+
+Dort mindestens:
+- README.md
+- ERGEBNISSE.md
+- kompakte Rohdaten / Tabellen / JSON-Dateien
+- die wichtigsten Abbildungen
+
+Bitte die Berichterstattung knapp, aber substanziell halten.
+Besonders willkommen wären 3–5 wirklich gute, interpretierbare Hauptfiguren,
+zum Beispiel:
+1. Zeitkarten von PC1–PC3 (t=0..6),
+2. Zeitverläufe entlang des mittleren Balkens,
+3. Beiträge der PCs zum Logit und zur ersten Aktivierungswelle,
+4. Vergleich der vier Seednachbarn.
+
+INTERPRETATION
+--------------
+Bitte am Ende ausdrücklich zwischen drei Ebenen unterscheiden:
+A. Beobachtete Feldmuster,
+B. exakte algebraische Readout-Zerlegung,
+C. mechanistische Hypothesen über den tatsächlichen Update-Prozess.
+
+Wir wollen anschauliches Verständnis gewinnen, aber nicht mehr behaupten, als die
+Daten hergeben.

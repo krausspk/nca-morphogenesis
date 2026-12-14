@@ -1,0 +1,838 @@
+% ***************************************************
+% HEADER
+% ***************************************************
+
+% Document class
+\documentclass[12pt]{article}
+
+% Page layout
+\linespread{1}
+\usepackage[a4paper,total={18cm,27cm}]{geometry}
+
+% Fonts and math
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+
+% Graphics and tables
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+
+% Colors and highlighting
+\usepackage{xcolor}
+\colorlet{shadecolor}{yellow!20}
+\newcommand{\edit}[1]{{\color{blue}#1}}
+\newcommand{\todo}[1]{{\color{red}#1}}
+
+% Authors and affiliations
+\usepackage{authblk}
+
+% URLs and references
+\usepackage{xr-hyper}
+\usepackage{hyperref}
+
+% Commented-out or unused packages
+\usepackage{comment}   
+
+% Custom spacing and formatting
+\newcommand{\NI}{\vspace{0.2cm}\noindent}
+\newcommand{\cpar}[1]{\vspace{-0.3cm}\paragraph*{#1:}}
+\newcommand{\is}{\!=\!}
+
+% Line numbers
+%\usepackage[left]{lineno}
+
+\externaldocument[supp-]{suplemental}
+
+\begin{document}
+%\linenumbers
+
+
+% **************************************************
+% TITLE
+% **************************************************
+
+\title{Morphogenesis as Attractor Dynamics\\ in a Learned Cellular Medium}
+
+% **************************************************
+% AUTORS
+% **************************************************
+
+\author[1]{Claus Metzner}
+\author[2,3,4]{Achim Schilling}
+\author[1]{Andreas Maier}
+\author[2,4]{Thomas Kinfe}
+\author[1,2,3,4]{Patrick Krauss}
+
+\affil[1]{Cognitive Computational Neuroscience Group, Pattern Recognition Lab, Friedrich-Alexander-University Erlangen-Nürnberg (FAU), Germany}
+\affil[2]{Neuromodulation and Neuroprosthetics, University Hospital Mannheim, University Heidelberg, Germany}
+\affil[3]{Neuroscience Lab, University Hospital Erlangen, Germany}
+\affil[4]{BGU Ludwigshafen, Germany}
+
+
+\maketitle
+
+% ***************************************************
+% ABSTRACT
+% ***************************************************
+
+\begin{abstract}
+
+\NI Morphogenesis in biological systems involves the emergence of reproducible spatial structures from local cellular interactions without centralized control. Here, we investigate induced morphogenesis using a neural cellular automaton (NCA) in which intrinsically polarized cells with multidimensional internal states constitute a pre-existing, dynamically active tissue. A localized perturbation acts as a morphogenetic organizer, initiating the formation of a prescribed binary target pattern. Rather than explicitly designing developmental mechanisms, we train the system to generate and maintain the target morphology and subsequently investigate its emergent dynamics. The organizer induces an anisotropically propagating response extending far beyond the visibly differentiated region. Despite random initial conditions, cells acquire their phenotypic identities in a highly reproducible temporal order. The responsiveness of the tissue to the organizer depends critically on its internal dynamical state, resembling biological developmental competence. Numerical fixed-point and full-spectrum linear stability analyses reveal the coexistence of homogeneous and spatially organized, locally asymptotically stable fixed points. Phenotypic stabilization substantially precedes microscopic convergence, with individual microscopic differences being transiently amplified before eventually disappearing. In contrast to the trained medium, none of 16 independently initialized untrained networks reaches numerical stationarity under the tested conditions, suggesting that morphogenetic training fundamentally reorganizes the underlying dynamics. Exploration of the state space reveals additional stationary morphologies not prescribed during training. In the absence of an organizer, sufficiently strong initial fluctuations induce diverse spatial patterns, including persistent nonstationary structures. Under repeated external perturbations, the organized tissue can preserve its morphological identity despite continuous microscopic fluctuations and spontaneously repair temporary phenotypic damage. These findings demonstrate how optimization for a single target morphology gives rise to a cellular medium with rich emergent spatial, temporal, and dynamical organization. Neural cellular automata thus provide a framework for investigating morphogenesis, morphological diversity, and phenotypic homeostasis from the perspective of nonlinear dynamical systems.
+
+\end{abstract}
+
+
+% *******************************************************
+\newpage
+
+% *******************************************************
+\section{Introduction}
+% *******************************************************
+
+\NI A fundamental principle of biological morphogenesis is the ability of a spatially restricted group of cells to influence the development of a pre-existing tissue. This phenomenon, known as embryonic induction, was demonstrated particularly impressively in the classical transplantation experiments of Spemann and Mangold \cite{spemann1924induktion}. By transplanting a small group of cells into an amphibian embryo, they induced the formation of a secondary embryonic axis. Remarkably, substantial parts of the newly formed structures originated not from the transplanted cells themselves, but from the surrounding host tissue. The transplanted cells thus acted as a morphogenetic organizer. This observation illustrates that the capacity to generate complex spatial structures resides not exclusively in the organizer, but also in the developmental competence of the responding tissue \cite{dawid2004organizing}.
+
+\NI An important mechanism underlying the spatial organization of biological tissues is intercellular communication through morphogens. These signaling molecules establish spatially and temporally varying concentration fields that influence cellular differentiation. The theoretical significance of such fields was recognized in the pioneering work of Turing on reaction--diffusion systems \cite{turing1952chemical} and in Wolpert's concept of positional information \cite{wolpert1969positional}. During embryonic development, several signaling systems, including Sonic Hedgehog (Shh), Wnt, bone morphogenetic proteins (BMPs), and fibroblast growth factors (FGFs), may act simultaneously. Cells integrate these signals through complex, nonlinear intracellular regulatory networks. Their responses depend not only on the signals received, but also on their current regulatory state and developmental history \cite{briscoe2015morphogen,dawid2004organizing}.
+
+\NI Under certain conditions, biological cells can sense not only the local concentration of a signaling molecule but also its spatial gradient. This capacity has been extensively studied in the context of chemotaxis, where spatially distributed receptors and intracellular signal-processing mechanisms allow cells to detect small concentration differences across their surfaces \cite{parent1999direction}. Another mechanism of local intercellular communication is provided by gap junctions, which enable the direct exchange of ions, metabolites, and small signaling molecules between neighboring cells \cite{laird2006connexins}.
+
+\NI A further characteristic of biological cells is their intrinsic polarity. In particular, cells in epithelial tissues possess spatially organized molecular structures that establish intracellular orientation axes. Through a process known as planar cell polarity (PCP), these orientations can become coordinated across a tissue through intercellular interactions \cite{goodrich2011principles}. An intrinsically polarized cell can therefore process spatially asymmetric signals relative to its own local reference frame, without requiring access to an explicit global coordinate system.
+
+\NI In addition to biochemical signaling, endogenous bioelectric fields contribute to biological morphogenesis. Spatial patterns of membrane potentials, generated by ion channels, pumps, and electrical coupling between cells, can influence cellular differentiation, tissue organization, and regenerative processes \cite{levin2014endogenous}. Of particular interest is the reciprocal relationship between the regulatory states of individual cells and the collective signaling fields generated by these cells. Such interactions establish feedback loops in which local cellular dynamics is both a cause and a consequence of tissue-level organization. Morphogenesis can thus be understood as a collective dynamical process rather than merely as the cellular interpretation of externally specified spatial signals.
+
+\NI Cellular automata provide a natural computational framework for investigating such distributed self-organization. Their collective behavior emerges from the repeated application of local interaction rules on a spatial lattice. When the internal states of the cells are continuous rather than discrete, these systems are closely related to coupled map lattices, which have been extensively studied in the theory of nonlinear spatiotemporal dynamics \cite{kaneko1992overview}. However, a fundamental difficulty in constructing morphogenetic cellular systems is the identification of local interaction rules that give rise to a desired macroscopic organization.
+
+\NI Machine learning offers an alternative to the explicit construction of such rules. Early approaches used evolutionary optimization of neural networks to generate local cellular rules capable of producing and replicating prescribed spatial patterns \cite{nichele2018caneat}. A particularly influential approach was introduced by Mordvintsev and colleagues \cite{mordvintsev2020growing}, who demonstrated that differentiable neural cellular automata (NCAs) can be trained by gradient-based optimization to grow, maintain, and regenerate complex target patterns. Subsequent work extended this framework to cellular systems with adjustable intrinsic orientations, allowing cells to process spatial information relative to their own reference frames \cite{randazzo2023steerable}.
+
+\NI The ability to optimize local interaction rules for a prescribed macroscopic morphology raises a fundamental question: What kind of collective dynamics emerges when the optimization procedure specifies only the desired phenotype, but not the mechanism by which it is generated and maintained? In particular, does such optimization merely produce a mechanism for pattern formation, or does it establish a more general dynamical organization of the cellular medium, including properties not explicitly prescribed during training?
+
+\NI In the present work, we address these questions by training an NCA to perform induced morphogenesis and subsequently reverse-engineering its learned collective dynamics. The cells of our model possess multidimensional continuous internal states, intrinsic orientation axes, local gradient-sensing capabilities, and nonlinear regulatory networks. A localized perturbation of a single cell acts as a morphogenetic organizer, initiating the self-organization of a pre-existing, dynamically active cellular medium. The spatial signaling fields are not externally prescribed but emerge from the collective dynamics of the cells themselves.
+
+\NI Rather than regarding the trained NCA merely as a computational mechanism for generating a target pattern, we investigate it as a high-dimensional nonlinear dynamical system. Our analysis addresses the spatial propagation of organizer-induced signals, the temporal order of cellular differentiation, the state dependence of developmental competence, and the microscopic attractor structure underlying the observable morphology. We furthermore explore alternative forms of spatial organization that emerge without explicit supervision, as well as the ability of the organized medium to maintain and restore its morphological identity under repeated external perturbations.
+
+\NI Our model is not intended to reproduce specific molecular or cellular mechanisms of biological development. In particular, the accessibility of all internal state components of neighboring cells represents a substantial idealization. Moreover, in the present implementation, cellular polarity is prescribed rather than generated through self-organization. Instead, our aim is to identify general dynamical principles of induced morphogenesis, morphological stability, and phenotypic homeostasis that may be largely independent of their specific biological implementation.
+ 
+% *******************************************************
+\section{Methods}
+% *******************************************************
+
+\subsection{Architecture of the Neural Cellular Automaton}
+
+\NI We consider a neural cellular automaton (NCA) consisting of a two-dimensional square lattice of $L \times L$ cells with $L=24$ and periodic boundary conditions. Each cell interacts exclusively with its four nearest neighbors, forming a von Neumann neighborhood. All cells are governed by the same local update rule, without any explicit dependence on their absolute position within the lattice. An overview of the cellular medium, local dynamics, and training setup is shown in Fig.~\ref{Fig_1}.
+
+\NI Each cell $i$ is characterized by a continuous $D$-dimensional internal state vector $\mathbf{h}_i(t) \in \mathbb{R}^D$, with $D=16$. In addition, each cell possesses an intrinsic orientation, represented by a two-dimensional unit vector
+\begin{equation}
+    \mathbf{n}_i =
+    \begin{pmatrix}
+        \cos\theta_i \\
+        \sin\theta_i
+    \end{pmatrix}.
+\end{equation}
+The orientation defines a local reference frame with respect to which spatial information from neighboring cells is interpreted. Throughout this study, cellular orientations are fixed in time. During training, they may exhibit static spatial disorder; subsequent dynamical analyses use spatially uniform orientations unless stated otherwise.
+
+\NI Time is discrete, and all cells update their internal states synchronously according to a shared deterministic update function $G$,
+\begin{equation}
+    \mathbf{h}_i(t+1) =
+    G\left(
+        \mathbf{h}_i(t),
+        \{\mathbf{h}_j(t)\}_{j \in \mathcal{N}_i},
+        \mathbf{n}_i
+    \right),
+\end{equation}
+where $\mathcal{N}_i$ denotes the set of four nearest neighbors of cell $i$. All cells participate in the dynamics at all times, irrespective of their internal states.
+
+\NI The collective state of the cellular medium is thus described by the global state vector
+\begin{equation}
+    \mathbf{H}(t) =
+    \left(
+        \mathbf{h}_1(t), \ldots, \mathbf{h}_N(t)
+    \right)
+    \in \mathbb{R}^{ND},
+\end{equation}
+where $N=L^2=576$ is the total number of cells. For fixed cellular orientations, the system constitutes an autonomous discrete-time dynamical system with a 9216-dimensional state space.
+
+\NI From a dynamical systems perspective, this architecture can be regarded as a generalized coupled map lattice with high-dimensional local state variables. In contrast to conventional coupled map lattices, in which the local maps and their interactions are typically prescribed analytically, the local update function of the present system is parameterized by a neural network and determined through training. The resulting architecture provides a general framework for studying the emergence of collective spatiotemporal organization from learned local interactions.
+
+
+\subsection{Local Dynamics and Phenotypic Readout}
+
+\NI The local update function $G$ consists of three successive processing stages: the extraction of local spatial information, the nonlinear processing of this information by a neural network, and the modification of the internal cellular state.
+
+\NI To characterize the local environment of a cell $i$, we denote the internal state vectors of its four nearest neighbors by $\mathbf{h}_E$, $\mathbf{h}_W$, $\mathbf{h}_N$, and $\mathbf{h}_S$, corresponding to the east, west, north, and south directions, respectively. From these states, we compute a discrete Laplacian-like term
+\begin{equation}
+    \mathbf{l}_i =
+    \frac{1}{4}
+    \left(
+        \mathbf{h}_E + \mathbf{h}_W +
+        \mathbf{h}_N + \mathbf{h}_S
+    \right)
+    - \mathbf{h}_i,
+\end{equation}
+as well as two discrete spatial gradients
+\begin{align}
+    \mathbf{g}_{x,i} &=
+    \frac{1}{2}
+    \left(\mathbf{h}_E - \mathbf{h}_W\right), \\
+    \mathbf{g}_{y,i} &=
+    \frac{1}{2}
+    \left(\mathbf{h}_N - \mathbf{h}_S\right).
+\end{align}
+While the Laplacian-like term characterizes the deviation of the cellular state from its local neighborhood average, the gradient terms encode directional differences in the internal states of neighboring cells.
+
+\NI The spatial gradients are subsequently expressed relative to the intrinsic orientation of the cell, yielding gradient components parallel and perpendicular to its orientation vector,
+\begin{align}
+    \mathbf{g}_{\parallel,i} &=
+    \cos\theta_i\,\mathbf{g}_{x,i}
+    + \sin\theta_i\,\mathbf{g}_{y,i}, \\
+    \mathbf{g}_{\perp,i} &=
+    -\sin\theta_i\,\mathbf{g}_{x,i}
+    + \cos\theta_i\,\mathbf{g}_{y,i}.
+\end{align}
+In this way, each cell perceives directional information about its local environment relative to its own intrinsic reference frame.
+
+\NI The internal state of the cell and the three spatial information terms are concatenated into a $4D$-dimensional perception vector
+\begin{equation}
+    \mathbf{q}_i =
+    \begin{pmatrix}
+        \mathbf{h}_i \\
+        \mathbf{l}_i \\
+        \mathbf{g}_{\parallel,i} \\
+        \mathbf{g}_{\perp,i}
+    \end{pmatrix}
+    \in \mathbb{R}^{4D}.
+\end{equation}
+For $D=16$, this results in a 64-dimensional representation of the local cellular environment.
+
+\NI The perception vector is processed by a multilayer perceptron (MLP) with a single hidden layer consisting of 64 neurons with rectified linear activation functions (ReLU). The state-modification vector is computed as
+\begin{equation}
+    \Delta\mathbf{h}_i =
+    \mathbf{W}_2\,
+    \mathrm{ReLU}
+    \left(
+        \mathbf{W}_1\mathbf{q}_i + \mathbf{b}_1
+    \right)
+    + \mathbf{b}_2,
+\end{equation}
+where $\mathbf{W}_1 \in \mathbb{R}^{64 \times 64}$, $\mathbf{W}_2 \in \mathbb{R}^{16 \times 64}$, and the corresponding bias vectors constitute the trainable parameters of the effective local update function. These parameters are shared by all cells.
+
+\NI The internal cellular state is updated according to
+\begin{equation}
+    \mathbf{h}_i(t+1) =
+    h_{\mathrm{max}}\,
+    \tanh\left(
+        \frac{
+            \mathbf{h}_i(t)
+            + \eta\,\Delta\mathbf{h}_i(t)
+        }{
+            h_{\mathrm{max}}
+        }
+    \right),
+\end{equation}
+where $\eta=0.2$ determines the scaling of the state-modification term and $h_{\mathrm{max}}=4$ sets the maximum absolute value of each state component. The hyperbolic tangent is applied element-wise, ensuring that the internal states remain bounded during the dynamics.
+
+\NI In addition to its internal state, each cell is assigned a binary observable state, which we refer to as its phenotypic state. This state is obtained by an affine projection of the internal state vector onto a scalar readout variable,
+\begin{equation}
+    s_i(t) =
+    \mathbf{w}_{\mathrm{out}}^{\top}\mathbf{h}_i(t)
+    + b_{\mathrm{out}},
+\end{equation}
+followed by a threshold operation,
+\begin{equation}
+    p_i(t) =
+    \begin{cases}
+        1, & s_i(t)>0, \\
+        0, & s_i(t)\leq 0.
+    \end{cases}
+\end{equation}
+The two phenotypic states are visualized as black ($p_i=1$) and white ($p_i=0$) cells, respectively. The readout weights $\mathbf{w}_{\mathrm{out}}$ and the bias $b_{\mathrm{out}}$ are shared by all cells and are optimized during training.
+
+\NI Importantly, the phenotypic state does not enter the local update function and therefore has no direct influence on the dynamics of the cellular medium. The observable morphology of the system is entirely determined by its underlying internal configuration. Consequently, distinct microscopic states may give rise to identical macroscopic morphologies, and the internal cellular dynamics may continue even when the observable morphology remains unchanged.
+
+\subsection{Morphogenetic Objective and Training Procedure}
+
+\NI The neural cellular automaton was trained to develop and maintain a prescribed spatial morphology in response to a localized perturbation of an initially disordered cellular medium. As a target morphology, we chose the capital letter F, a geometrically asymmetric structure that allows us to distinguish different spatial orientations of the same morphology. The target consists of 20 black cells arranged within an $8 \times 8$ region of the lattice, while all remaining cells are required to adopt the white phenotypic state.
+
+\NI At the beginning of each training trajectory, the components of the internal state vectors of all cells are drawn independently from a Gaussian distribution with zero mean and standard deviation $\sigma_h=0.05$. A single cell $i_0$ is then selected uniformly at random from the entire lattice and its internal state is modified according to
+\begin{equation}
+    \mathbf{h}_{i_0}(0)
+    \longrightarrow
+    \mathbf{h}_{i_0}(0) + \mathbf{a},
+\end{equation}
+where the perturbation vector is given by
+\begin{equation}
+    a_k =
+    \begin{cases}
+        2, & k=1,\ldots,4, \\
+        0, & k=5,\ldots,D.
+    \end{cases}
+\end{equation}
+This localized perturbation acts as a morphogenetic organizer, specifying the position relative to which the target morphology is to develop. Apart from this initial perturbation, the organizer cell is dynamically indistinguishable from all other cells.
+
+\NI For each training trajectory, a global reference orientation $\phi$ is selected from the four possible orientations
+\begin{equation}
+    \phi \in
+    \left\{
+        0,\frac{\pi}{2},\pi,\frac{3\pi}{2}
+    \right\}.
+\end{equation}
+The individual cellular orientations are initialized according to
+\begin{equation}
+    \theta_i =
+    \left(\phi + \sigma_\theta z_i\right)
+    \bmod 2\pi,
+    \qquad
+    z_i \sim \mathcal{N}(0,1),
+\end{equation}
+where the $z_i$ are statistically independent. The angular standard deviation $\sigma_\theta$ is randomly selected for each trajectory from $0^\circ$, $5^\circ$, and $10^\circ$, with probabilities of $0.25$, $0.5$, and $0.25$, respectively. The resulting cellular orientations remain fixed throughout the entire trajectory. This procedure was introduced to promote robustness with respect to local variations in cellular polarity.
+
+\NI The binary target pattern is obtained by rotating the reference F morphology through the angle $\phi$ and translating it to the position specified by the organizer cell. Both operations are performed consistently with the periodic boundary conditions of the lattice. Thus, the target morphology is determined by two independent aspects of the initial configuration: the position of the localized organizer and the reference orientation of the cellular medium. Neither the organizer position nor the target orientation is explicitly provided to the local update function.
+
+\NI During training, the continuous readout variable $s_i(t)$ is transformed into a differentiable phenotypic output by means of the logistic function,
+\begin{equation}
+    \hat{p}_i(t) =
+    \frac{1}{1+\exp[-s_i(t)]}.
+\end{equation}
+The discrepancy between the resulting morphology and the prescribed binary target pattern $p_i^* \in \{0,1\}$ is quantified by a weighted binary cross-entropy loss,
+\begin{equation}
+    \mathcal{E}(t) =
+    -\frac{1}{N}
+    \sum_{i=1}^{N}
+    \left[
+        \lambda p_i^* \log \hat{p}_i(t)
+        +
+        (1-p_i^*)\log(1-\hat{p}_i(t))
+    \right].
+\end{equation}
+The weighting factor $\lambda=4$ assigns a higher importance to incorrectly classified foreground cells, partially compensating for the imbalance between black and white cells in the target pattern.
+
+\NI To promote both the formation and the subsequent maintenance of the target morphology, the cellular dynamics is unfolded over $T=128$ synchronous update steps. The morphological loss is evaluated at two sets of observation times,
+\begin{align}
+    \mathcal{T}_{\mathrm{early}}
+    &= \{32,36,40,44,48\}, \\
+    \mathcal{T}_{\mathrm{late}}
+    &= \{64,80,96,112,128\}.
+\end{align}
+The total loss assigned to an individual training trajectory is given by
+\begin{equation}
+    \mathcal{L} =
+    \frac{1}{2|\mathcal{T}_{\mathrm{early}}|}
+    \sum_{t \in \mathcal{T}_{\mathrm{early}}}
+    \mathcal{E}(t)
+    +
+    \frac{1}{2|\mathcal{T}_{\mathrm{late}}|}
+    \sum_{t \in \mathcal{T}_{\mathrm{late}}}
+    \mathcal{E}(t).
+\end{equation}
+Both time windows contribute equally to the optimization objective.
+
+\NI The parameters of the local neural network and the phenotypic readout are jointly optimized using backpropagation through time (BPTT). Gradients are propagated through the entire sequence of 128 cellular update steps, without truncation. Optimization is performed using the Adam optimizer with a learning rate of $10^{-3}$ and a batch size of eight independently initialized cellular media. The four reference orientations are represented equally within each training batch. The global norm of the parameter gradients is clipped to a maximum value of one.
+
+\NI Two independent models were trained from randomly initialized network parameters, each for 4000 optimization steps. Model checkpoints were evaluated at intervals of 500 optimization steps using a separate validation set. The selection criterion required the reliable formation and continuous maintenance of the target morphology under spatially uniform cellular orientations, while additionally favoring robustness against angular disorder. The checkpoint selected for the subsequent dynamical investigations was obtained after 2500 optimization steps of the first independent training run.
+
+\NI Importantly, the optimization objective constrains only the observable morphology at the specified observation times. No particular developmental sequence, intracellular organization, spatial signaling mechanism, or microscopic attractor structure is explicitly prescribed. In particular, the maintenance of the target morphology is not enforced by requiring the underlying internal state vectors to become stationary.
+
+\NI Once training is completed, all network parameters are kept fixed. Unless otherwise specified, subsequent dynamical investigations are performed with spatially uniform cellular orientations, $\theta_i=0$. The trained cellular medium is thus studied as an autonomous nonlinear dynamical system whose collective properties emerge from its learned local interactions.
+
+% BEGIN ADDED ANALYSIS METHODS
+\subsection{State Comparisons and Developmental Measurements}
+\label{sec:analysis_measurements}
+
+\NI All post-training experiments use the selected F model with unchanged weights and readout. We write $\mathcal{G}$ for the synchronous update of the entire tissue, to distinguish it from the local rule $G$. For two tissue states, microscopic distance is measured by the component root-mean-square (RMS) difference,
+\begin{equation}
+ d_{\mathrm{RMS}}(H,H')=\frac{\|H-H'\|_2}{\sqrt{ND}},
+ \qquad \sqrt{ND}=96.
+\end{equation}
+We additionally use the maximum absolute component difference and the cellwise Euclidean difference $d_i=\|h_i-h_i'\|_2$. Phenotypic error is the Hamming distance between complete binary masks, including all 576 cells. Thus an exact F requires both the correct foreground and a white background. Microscopic identity and phenotypic identity are assessed separately throughout.
+
+\NI Organizer propagation was measured in 64 paired trajectories that share their Gaussian initial field; only one member receives the standard organizer pulse (Fig.~\ref{Fig_2}). Distances use periodic lattice geometry. Nearest-neighbor coupling restricts an influence initiated at the organizer to toroidal Manhattan distance at most $t$ after $t$ updates. Mature spatial organization is also compared directly between the verified white and F fixed points. No state-dependent spatial alignment is used for these comparisons.
+
+\NI Differentiation times were extracted from every binary sample through $t=128$ in 128 independent starts with uniform polarity and 64 with $10^\circ$ angular disorder (Fig.~\ref{Fig_3}). First activation is the earliest black sample. Persistent activation is the earliest sample after which the cell stays black through the observed endpoint. Pairwise ordering includes simultaneous activation rather than forcing a total ranking. For developmental competence, the same 64 unseeded backgrounds were stimulated at different ages $T$, and then observed for 1024 updates (Fig.~\ref{Fig_4}). Formation denotes at least one exact F mask within this interval. The paired response energy is $S(\tau)=\sum_i\|h_i^{\mathrm{pulse}}(\tau) -h_i^{\mathrm{control}}(\tau)\|_2^2$, where $\tau=0$ is immediately after intervention. Detailed spatial, temporal, and intervention protocols are given in the Supplementary Methods.
+
+\subsection{Decoding Position from Cellular States}
+\label{sec:position_decoding_methods}
+
+\NI To test whether single-cell states contain spatial information, we trained separate Ridge-regression and small multilayer-perceptron decoders to predict organizer-relative coordinates from a cell's 16 internal components (Supplementary Figures~\ref{supp-Fig_S1}--\ref{supp-Fig_S3}). The decoders receive no neighboring states, coordinates, or orientation as additional inputs. All observations of a given organism remain in the same training, validation, or test split. Feature standardization, hyperparameter selection, and early stopping use training or validation data only. We compare pooled-time, time-specific, and background-only probes with constant and shuffled-label controls. Prediction errors are summarized over held-out organisms, rather than treating cells as independent replicates. These probes are diagnostic readouts and do not alter the NCA; successful decoding alone does not demonstrate a causally used positional representation. Architectures and fitting details are provided in the Supplementary Methods.
+
+\subsection{Fixed Points and Linear Stability}
+\label{sec:fixed_point_methods}
+
+\NI Candidate fixed points were obtained from long autonomous trajectories and checked against the unchanged update by evaluating $\mathcal{G}(H^*)-H^*$. Root acceptance required component RMS at most $10^{-12}$ and maximum component at most $10^{-10}$. The homogeneous white state $W$ was additionally checked in the spatially uniform 16-dimensional subspace. The eight F candidates obtained from independent starts were compared in the same coordinates, without translation optimization. Their already sufficiently small residuals made further root refinement unnecessary.
+
+\NI Linear stability was assessed using the full update Jacobian $J=D\mathcal{G}(H^*)$, including the residual connection and all nonlinear derivatives, with orientations held fixed. The five local $16\times16$ derivative blocks per cell were assembled into a sparse $9216\times9216$ matrix. Jacobian actions were checked against automatic differentiation and central finite differences. At $W$, translation invariance permits an exact discrete Fourier decomposition into 576 $16\times16$ symbols. At the spatially organized F state, a complete dense eigenvalue calculation was checked against leading eigenpairs computed by Arnoldi iteration. Stability is assessed by the discrete-time criterion $\rho(J)=\max_j|\lambda_j|<1$; the slowest eigenmode's relaxation time is $-1/\log\rho(J)$, in updates. This is a finite-lattice numerical analysis, rather than a certified interval bound.
+
+\NI Nonlinear return tests perturbed each root along eight Gaussian directions and selected eigenmode directions, normalized to unit component RMS. Initial RMS amplitudes were $10^{-7}$, $10^{-5}$, and $10^{-3}$. The original autonomous dynamics was then compared with $\delta H(t)=J^t\delta H(0)$. A microscopic return required 32 consecutive states within RMS $10^{-10}$ and maximum-component $10^{-8}$ of the original root. A stationary candidate instead satisfies these bounds for its outgoing update difference $\mathcal{G}(H)-H$ over the final 32 states. The latter criterion alone does not establish local stability. Solver checks, perturbation construction, observation horizons, and precision controls are specified in the Supplementary Methods.
+
+\subsection{Shared Development and Microscopic Individuality}
+\label{sec:pca_methods}
+
+\NI Principal component analysis (PCA) in Fig.~\ref{Fig_5} uses eight complete tissue trajectories at 14 archived times. Each state is flattened into 9216 features in identical organizer-relative coordinates. A single PCA is fitted to all 112 organism--time samples after joint feature centering, without feature standardization. Every archived sample has equal weight; this weights recorded times equally rather than weighting by elapsed time. All trajectories are projected into this common basis.
+
+\NI To separate individual deviations from shared development, we define $\overline H(t)=K^{-1}\sum_kH_k(t)$ and $\delta H_k(t)=H_k(t)-\overline H(t)$, with $K=8$. A separate common PCA is fitted to the residual vectors. Individuality is also quantified without dimensional reduction by
+\begin{equation}
+ V(t)=\frac{1}{KND}\sum_{k=1}^K\|\delta H_k(t)\|_2^2.
+\end{equation}
+No Bessel correction or time-dependent amplitude normalization is applied. Residual PCA coordinates are deviations from a moving ensemble mean; they are not distances to a fixed point. Near rounding precision, dispersion is evaluated using reference-centered differences and checked by an independent pairwise-distance identity.
+
+\subsection{Exploration of Alternative Morphologies}
+\label{sec:morphology_search}
+
+\NI To explore states between the known roots, we initialized the full microscopic field at $H(\alpha)=(1-\alpha)W+\alpha F^*$ for 101 equally spaced $\alpha\in[0,1]$ and evolved it autonomously (Fig.~\ref{Fig_6}). This interpolates every state component, not the binary phenotype or a separately maintained organizer. Additional sampled transitions were refined by midpoint subdivision. Known-root return and numerical stationarity were evaluated separately.
+
+\NI Organizer-free exploration used random initial fields of several distributions and amplitudes, retaining the prescribed uniform polarity (Fig.~\ref{Fig_7}). A float32 screening campaign was followed by longer float64 replays of a deliberately selected subset. Binary morphologies were catalogued modulo toroidal translations; rotations and reflections remained distinct. Phenotype classes were kept separate from microscopic state comparisons. Initialization families, screening thresholds, and replay selection are detailed in the Supplementary Methods. The selected replays illustrate possible outcomes and are not an unbiased sample for estimating their frequencies.
+
+\subsection{Repeated Perturbations and Recovery}
+\label{sec:homeostasis_methods}
+
+\NI Homeostasis experiments start at the verified F fixed point (Fig.~\ref{Fig_8}). At each of 4096 driven updates, an independent Bernoulli event with probability $P$ determines whether one uniformly selected cell receives a 16-component Gaussian increment of component standard deviation $\sigma$, immediately before the autonomous update. No clipping is applied. Orientations and readout remain unchanged. The 42 parameter combinations each contain 16 replicates, with random schedules paired across conditions. All runs are then observed for 4096 unforced updates; only unresolved cases receive longer observation, reported separately.
+
+\NI We distinguish ordinary states $H(t)$, instantaneous perturbed states $H^+(t)$, and subsequent states $H(t+1)=\mathcal{G}(H^+(t))$. The driven microscopic summary is the per-run mean RMS distance from $F^*$ over ordinary states $H(1),\ldots,H(4096)$; condition maps show its median across replicates. Phenotypic retention is the fraction of these states with an exact F mask, averaged across replicates. Damage episodes are consecutive ordinary states with nonzero Hamming error. Microscopic return uses the 32-state criterion above and is distinct from shape recovery. Episodes and returns not completed within an observation window are treated as censored, not as evidence of irreversible escape.
+
+\subsection{Statistical and Numerical Reporting}
+\label{sec:statistics_methods}
+
+\NI Independent initial fields, or independent pulse schedules for fixed-root experiments, are the units of replication. Cells and time samples are not treated as independent experimental replicates. Figures identify whether variation is shown as sample SD, empirical quantiles, or a confidence interval. Binomial proportions use pointwise Wilson
+95\% intervals. Bootstrap intervals resample complete organisms or
+schedules, preserving the pairing across compared conditions.
+
+\NI Training, early developmental surveys, and organizer-free screening used float32; root verification, spectra, PCA trajectories, and the repeated-perturbation experiments used float64, with precision controls as detailed in the supplement. Stored initial values were promoted without redrawing them for paired precision comparisons. Display floors on logarithmic axes do not change the underlying measurements or event definitions. Conclusions about persistence, return, and nonreturn refer to the stated finite observation windows.
+% END ADDED ANALYSIS METHODS
+
+% *******************************************************
+\section{Results}
+% *******************************************************
+
+\subsection{Biological Process of Interest}
+
+\NI We aim to develop a highly simplified model of induced morphogenesis in a planar sheet of biological cells. Each cell is intrinsically polarized, establishing a local reference frame relative to which spatial gradients of chemical or electrical signals from neighboring cells can be sensed. For simplicity, we assume that all cells are initially polarized approximately along a common direction. This collective polarity breaks the rotational symmetry of the tissue and provides a global directional cue for morphogenesis.
+
+\NI Although all cells share the same genetic information, each cell possesses an individual, high-dimensional internal state reflecting its biochemical, regulatory, and epigenetic conditions. This state evolves according to a common set of genetically encoded rules. Importantly, through intercellular communication, the dynamics of each cell also depends on the internal states of its immediate neighbors, giving rise to the possibility of collective self-organization. The instantaneous internal state of each cell determines its observable phenotype.
+
+\NI Initially, the internal states of the cells are assumed to be randomly distributed and spatially uncorrelated. At a particular point in time, the internal state of a single, randomly selected cell is externally modified in a prescribed manner, turning this cell into a morphogenetic organizer. This localized intervention is intended to initiate a gradual reorganization of the surrounding tissue, ultimately giving rise to a prescribed, spatially structured pattern of cellular phenotypes. Once established, this morphology should persist autonomously and exhibit a certain degree of robustness against external perturbations.
+
+\NI The desired morphogenetic process should be largely independent of the position of the organizer and robust with respect to variations in the random initial conditions. Moreover, the orientation of the emerging morphology should be determined by the collective polarity of the tissue. Thus, both the position and the orientation of the target morphology can be controlled through two independent features of the initial tissue configuration: the location of the organizer and the prevailing direction of cellular polarization.
+
+\subsection{Modeling Decisions}
+
+\NI We model the biological system described above using an NCA consisting of a regular square lattice of $24\times24$ cells with periodic boundary conditions in both spatial directions (Fig.~\ref{Fig_1}a). The square lattice introduces two preferred spatial axes, defined by its rows and columns, and thus reduces continuous rotational symmetry to a discrete fourfold symmetry. Accordingly, we restrict the global reference orientation of cellular polarization to the four cardinal directions $+x$, $-x$, $+y$, and $-y$, while allowing for small random deviations in the orientations of individual cells.
+
+\NI To enable individual cells to make use of this collective directional cue, the spatial gradients of neighboring cellular states are expressed in the local coordinate system of each cell, rather than in that of the lattice. Each cell thus perceives gradient components parallel and perpendicular to its own polarization vector. In this way, the same local update rule can give rise to differently oriented target patterns (Fig.~\ref{Fig_1}c), depending on the prevailing polarization of the tissue, without any cell having explicit knowledge of the global reference direction.
+
+\NI The internal state of each cell is represented by a 16-dimensional vector (Fig.~\ref{Fig_1}c). Such a relatively high dimensionality is not necessary for induced morphogenesis itself. Indeed, as demonstrated in the Supplementary Material, robust formation and maintenance of the target morphology can be achieved with only two internal state components per cell. However, the larger number of internal degrees of freedom provides a flexible framework for exploring additional cellular and collective capabilities in future studies.
+
+\NI For simplicity, we do not distinguish between internal cellular states and intercellular communication signals. Instead, we assume that the entire state vector of each cell is accessible to its immediate neighbors. The 16 state components can thus be regarded as 16 coupled morphogenetic fields extending across the tissue and evolving through local cellular interactions.
+
+\NI For each of these fields, a cell senses the longitudinal and transverse gradients relative to its intrinsic reference frame, as defined by its polarization vector. In addition, it computes a discrete Laplacian-like term measuring the difference between the average field value of its immediate neighbors and its own value. Together, these quantities characterize the local spatial environment of the cell (Fig.~\ref{Fig_1}b).
+
+\NI Each cell integrates this information with its own internal state by means of a small trainable neural network, which receives the resulting 64-dimensional perception vector and produces a 16-dimensional state-modification vector (Fig.~\ref{Fig_1}b). This vector, scaled by a constant update factor, is added to the current internal state. A smooth saturation function prevents the state components from growing without bound. All cells share the same neural network parameters and update their states synchronously. The collective dynamics of the tissue thus emerges entirely from repeated local interactions governed by a common set of trainable rules. The observable phenotype of each cell (black or white) is determined by a trainable affine projection of its internal state vector onto a scalar value, followed by a threshold operation at zero, and does not directly influence the cellular dynamics.
+
+\NI As a target morphology, we choose the capital letter F, whose geometric asymmetry allows us to distinguish between different spatial orientations (Fig.~\ref{Fig_1}c). At the beginning of each training trajectory, all internal state components are initialized with small random values. A randomly selected cell is then turned into a morphogenetic organizer by adding a constant value of 2 to the first four components of its state vector. The position of this seed cell and the prevailing polarization of the tissue determine the desired position and orientation of the target pattern. The training objective is defined exclusively at the phenotypic level: the tissue is required not only to develop the prescribed pattern within a given time window but also to maintain it during subsequent updates. No constraints are imposed on the underlying microscopic configuration or its temporal evolution. The parameters of the cellular update network and the phenotypic readout are jointly optimized by backpropagation through time (BPTT) over developmental trajectories of 128 updates.
+
+\subsection{Induced and Spontaneous Morphogenesis}
+
+\NI After training, the NCA reliably performs the desired induced morphogenesis. In an independent test comprising 64 randomly initialized tissues with varying organizer positions and all four global polarization directions, the prescribed F morphology was formed within 48 updates and subsequently maintained without any phenotypic error until the end of the observation period at 256 updates. Remarkably, the same success rate was obtained in the presence of moderate angular disorder ($\sigma_\theta=5^\circ$). Even with substantially larger deviations from the global reference orientation ($\sigma_\theta=10^\circ$), all 64 tissues successfully developed the target morphology, and 59 maintained it throughout the entire subsequent observation period. Thus, the learned morphogenetic process is highly robust with respect to variations in the initial cellular states, the position of the organizer, and local deviations in cellular polarity.
+
+\NI Depending on its initial configuration, the same trained cellular medium can exhibit remarkably different developmental behaviors. In the absence of an organizer, weak initial fluctuations ($\sigma_h=0.05$) gradually decay, and the tissue relaxes toward a spatially homogeneous white state (Fig.~\ref{Fig_1}d). Introducing an organizer into an otherwise identically initialized tissue fundamentally changes its developmental trajectory, giving rise to the prescribed F morphology (Fig.~\ref{Fig_1}e). Interestingly, when the initial fluctuations are sufficiently strong ($\sigma_h=2$), the tissue can spontaneously develop alternative spatial patterns even in the absence of an organizer (Fig.~\ref{Fig_1}f). Thus, although the cellular medium has been trained exclusively to generate and maintain a particular target morphology, its learned local interaction rules support a considerably broader repertoire of collective self-organization. In the following, we investigate the dynamical mechanisms underlying these different developmental outcomes.
+
+\subsection{Reorganization of the Cellular Medium}
+
+\NI How does the initial modification of a single cell bring about the coordinated differentiation of an entire group of cells? To address this question, we first investigate how the influence of the organizer spreads through the cellular medium. Since the internal dynamics of the tissue is not necessarily reflected in its visible phenotype, we compare the full internal states of two initially identical tissues, only one of which receives the organizer perturbation. For each cell, we measure the Euclidean distance between its two internal state vectors as a function of time. This allows us to visualize the spatial extent and magnitude of the organizer-induced reorganization independently of any visible cellular differentiation (Fig.~\ref{Fig_2}a).
+
+\NI Initially, the difference between the two tissues is confined to the organizer cell itself. After a single update, however, its four immediate neighbors already exhibit substantial changes in their internal states. Interestingly, the magnitude of these changes differs considerably between the four spatial directions (Fig.~\ref{Fig_2}b). Thus, even before the first cell visibly differentiates, the organizer induces an anisotropic response in the surrounding medium. This directional asymmetry emerges from the learned local interaction rules operating within the polarized tissue.
+
+\NI We next investigate how rapidly the influence of the organizer propagates to more distant cells. Since each cell interacts exclusively with its immediate neighbors, the perturbation can advance by at most one lattice step per update. Within this geometrically defined causal boundary, however, the magnitude of the response is determined by the learned cellular dynamics. As shown in Fig.~\ref{Fig_2}c, the initially localized perturbation rapidly develops into a spatially extended reorganization of the medium, reaching regions far beyond those that will eventually become visibly differentiated.
+
+\NI This observation raises the question of whether the surrounding tissue merely participates transiently in the formation of the F or whether its internal organization is permanently altered by the morphogenetic process. To investigate this, we compare the internal states of a fully developed F-bearing tissue with those of the relaxed, homogeneous tissue that develops in the absence of an organizer (Fig.~\ref{Fig_2}d). Although the visible F consists of only 20 black cells, substantial differences in internal states are also found in the surrounding white tissue. In fact, 375 of the 556 phenotypically white cells exhibit a state-vector difference of at least $10^{-3}$. Nevertheless, approximately 95.8\% of the total squared state difference is concentrated within the F and its immediate neighborhood.
+
+\NI The visible morphology thus represents only a small part of a much more extensive microscopic organization of the cellular medium. Even cells that do not visibly differentiate participate in this reorganization and retain an altered internal state after morphogenesis is complete. These findings motivate us to examine whether the emergence of the visible morphology itself follows a similarly organized temporal process.
+
+\subsection{Developmental Sequence}
+
+\NI During training, the cellular medium is rewarded for producing and maintaining the correct target morphology, but no particular sequence of cellular differentiation is prescribed. This raises an interesting question: Does each tissue find its own developmental pathway toward the target morphology, or does the learned dynamics give rise to a characteristic developmental sequence that is largely independent of the random initial conditions?
+
+\NI To obtain a first impression of the variability of the developmental process, we compare the emerging morphologies of three independently initialized tissues at different points in time (Fig.~\ref{Fig_3}a). Despite their different microscopic initial configurations, the three tissues follow remarkably similar developmental pathways. Interestingly, the organizer itself remains phenotypically white, while the cell immediately above it is the first to turn black. From there, the middle horizontal bar of the F begins to develop, followed by the remaining parts of the letter. During this process, transient morphological structures can appear and subsequently disappear before the final target pattern is established.
+
+\NI To characterize this developmental sequence more systematically, we determine for each of the 20 target cells the time at which it first adopts the black phenotype. The spatial distribution of the median differentiation times across 128 independently initialized tissues reveals a characteristic temporal organization of morphogenesis (Fig.~\ref{Fig_3}b). Rather than progressing through a simple outward expansion of the differentiated region, the development proceeds in a spatially nontrivial manner, with different parts of the target morphology emerging at different times.
+
+\NI We next investigate how reproducible the differentiation times of individual cells are across different realizations and to what extent they are affected by local deviations in cellular polarity (Fig.~\ref{Fig_3}c). For uniformly polarized tissues, the variability in differentiation times is remarkably small. Even in the presence of substantial angular disorder ($\sigma_\theta=10^\circ$), the characteristic temporal organization of the developmental process is largely preserved, although some cells exhibit considerably greater variability in their differentiation times.
+
+\NI Finally, we examine whether this reproducibility extends to the relative temporal order in which different cells differentiate. For each of the 190 possible pairs of target cells, we determine how frequently one cell differentiates before, after, or simultaneously with the other (Fig.~\ref{Fig_3}d). In uniformly polarized tissues, 153 of these pairwise temporal relations remain identical across all realizations. Even with angular disorder, 131 invariant relations are found. Thus, although there is no unique, strictly sequential order of cellular differentiation, the learned dynamics establishes a highly reproducible partial temporal order.
+
+\NI Taken together, these observations demonstrate that training a cellular medium to generate a particular spatial organization can simultaneously give rise to a characteristic temporal organization of its developmental process. The tissue appears to have acquired an implicit developmental program, even though no such program was explicitly specified during training. This raises the further question of whether the ability to execute this program is a permanent property of the learned medium or depends on its current internal dynamical state.
+
+\subsection{Developmental Competence}
+
+\NI In the experiments described so far, the organizer was introduced at the very beginning of the developmental process, when the internal cellular states were still close to their random initial values. However, as in biological tissues, the ability of the cellular medium to respond to an organizer may depend on its current developmental state. To investigate this possibility, we allow the tissue to evolve autonomously for a certain number of updates before introducing the organizer. Importantly, the tissue remains phenotypically white throughout this initial period, so that any changes in its responsiveness must originate from changes in its hidden internal organization.
+
+\NI Figure~\ref{Fig_4}a illustrates the striking difference between the responses of a freshly initialized tissue and a tissue that has already evolved for 16 updates. While the organizer readily induces the formation of the F in the former case, the same localized perturbation fails to initiate any visible morphogenesis in the latter. Thus, despite their identical appearance, the two tissues differ fundamentally in their capacity to respond to the organizer.
+
+\NI To determine how rapidly this developmental competence is lost, we systematically vary the time at which the organizer is introduced (Fig.~\ref{Fig_4}b). Surprisingly, the temporal window during which the tissue is responsive to the organizer is extremely narrow. All 64 independently initialized tissues successfully develop the target morphology when the organizer is introduced at $T=0$ or $T=1$. In contrast, none of the tissues develops the F at any of the tested tissue ages $T\geq4$, even when observed for 1024 subsequent updates.
+
+\NI What happens inside the tissue during this brief period that makes it unresponsive to the organizer? To obtain a first indication of the underlying processes, we examine the temporal evolution of the spatially averaged internal state vector in the absence of an organizer (Fig.~\ref{Fig_4}c). Although the tissue remains visibly unchanged, its internal state undergoes a substantial reorganization, gradually approaching a homogeneous stationary configuration. Interestingly, developmental competence is already lost at a very early stage of this relaxation process, long before the stationary state is reached.
+
+\NI To further elucidate the dynamical nature of developmental competence, we compare the propagation of the organizer-induced perturbation in a freshly initialized tissue and in a fully relaxed tissue. As before, we quantify the response by comparing the internal states of otherwise identical tissues with and without the organizer. Figure~\ref{Fig_4}d reveals two fundamentally different behaviors. In the freshly initialized tissue, the initially localized perturbation is strongly amplified, eventually giving rise to a persistent reorganization of the cellular medium. In the relaxed tissue, by contrast, the perturbation evokes only a transient response that gradually decays, leaving the original microscopic configuration essentially unchanged.
+
+\NI These findings suggest that developmental competence is not simply encoded in the learned cellular interaction rules but is an emergent property of the current dynamical state of the tissue. The same cellular medium, governed by exactly the same local rules, can either amplify an organizer signal into a persistent spatial organization or suppress it through relaxation. This observation motivates a closer investigation of the attractor structure underlying the different developmental outcomes of the learned cellular medium.
+
+\subsection{Morphogenetic Attractors, Microscopic Individuality, and Stability}
+
+\NI The preceding observations suggest that the different developmental outcomes of the cellular medium may be understood in terms of its underlying attractor structure. We therefore investigate whether the homogeneous white tissue and the fully developed F morphology correspond to stationary configurations not only at the phenotypic but also at the microscopic level. To this end, we allow the cellular medium to evolve autonomously over extended periods of time, both with and without an initial organizer. In both cases, the internal dynamics gradually comes to rest, giving rise to two fundamentally different fixed points of the same dynamical system (Fig.~\ref{Fig_5}a). While all cells adopt the same internal state in the homogeneous white configuration $W$, the organized configuration $F^*$ exhibits a characteristic spatial distribution of internal cellular states.
+
+\NI Interestingly, the establishment of a stationary morphology and the convergence toward a microscopic fixed point occur on very different time scales. As illustrated in Fig.~\ref{Fig_5}b, the visible F morphology is already fully established after approximately 30 updates. Beneath this apparently stationary phenotype, however, the internal states of the cells continue to evolve over hundreds of additional updates. Thus, although training rewards the maintenance of a stationary phenotype, the learned dynamics goes considerably further by establishing a stationary microscopic organization.
+
+\NI This observation raises the question of whether independently initialized tissues merely converge to the same microscopic fixed point or whether they also follow similar trajectories through the high-dimensional state space. To visualize these trajectories, we perform a principal component analysis (PCA) of the complete tissue states recorded during eight independent realizations of induced morphogenesis (Fig.~\ref{Fig_5}c). Remarkably, the first two principal components account for 99.27\% of the total state variation. Within this low-dimensional projection, the eight trajectories are almost indistinguishable, suggesting that the collective dynamics is largely dominated by a common developmental process.
+
+\NI However, this dominant collective process may conceal interesting differences in the microscopic development of individual tissues. To reveal these differences, we subtract the instantaneous ensemble-average state from each individual tissue state and perform a separate PCA on the resulting residual vectors (Fig.~\ref{Fig_5}d). This representation reveals distinct individual trajectories that are barely discernible in the original projection. Although all tissues develop the same morphology, each realization thus possesses a certain degree of microscopic individuality during its development.
+
+\NI One might expect these individual differences to decrease continuously as the tissues approach their common attractor. Surprisingly, however, this is not what we observe. Quantifying microscopic individuality by the dispersion of the tissue states around their instantaneous ensemble average, we find that the differences between individual realizations are initially amplified rather than suppressed (Fig.~\ref{Fig_5}e). At $t=16$, the recorded dispersion exceeds its initial value by approximately 81\%. Only during the subsequent development does microscopic individuality gradually disappear, eventually reaching the level of numerical precision. The emergence of a reproducible morphology is therefore compatible with a transient increase in microscopic diversity.
+
+\NI Having identified two microscopic fixed points of the learned cellular medium, we next investigate their dynamical stability. For this purpose, we linearize the collective dynamics around each fixed point and compute the complete eigenvalue spectrum of the corresponding $9216\times9216$ Jacobian matrix (Fig.~\ref{Fig_5}f). In both cases, all eigenvalues lie strictly within the unit circle, indicating local asymptotic stability. Interestingly, the spatially organized fixed point exhibits substantially slower relaxation dynamics than the homogeneous fixed point, with characteristic relaxation times of approximately 92 and 22 updates, respectively, associated with their slowest eigenmodes.
+
+\NI To complement this linear stability analysis, we directly perturb the microscopic configurations of both fixed points and subsequently observe their autonomous relaxation (Fig.~\ref{Fig_5}g). In all tested cases, the cellular medium returns to its original microscopic fixed point, rather than merely recovering its original phenotype. These experiments confirm that both configurations are locally attracting states of the learned nonlinear dynamics.
+
+\NI Taken together, these findings demonstrate that training a cellular medium to generate and maintain a prescribed phenotype can give rise to a well-defined microscopic attractor structure, even though no such structure is explicitly imposed during training. Moreover, the resulting developmental dynamics combines a highly reproducible collective trajectory with transient microscopic individuality. Having established the coexistence of two stable fixed points, we are naturally led to ask whether these represent the only stationary forms of spatial organization supported by the learned cellular medium, or whether the training process has inadvertently created a much richer repertoire of morphogenetic attractors.
+
+\subsection{Alternative Stationary Morphologies}
+
+\NI So far, we have identified two stable microscopic configurations of the learned cellular medium: the homogeneous white state $W$ and the spatially organized state $F^*$. However, there is no obvious reason why the learned dynamics should support only these two forms of organization. To explore the possibility of additional stationary morphologies, we systematically investigate the region of the high-dimensional state space connecting the two known fixed points.
+
+\NI Starting from the homogeneous white configuration, we gradually modify the internal states of all cells toward those of the fully developed F. More specifically, we construct a series of initial tissue configurations by linearly interpolating between the two microscopic fixed points, using an interpolation parameter $\alpha$ ranging from 0 to 1 (Fig.~\ref{Fig_6}a). Importantly, this interpolation is performed in the full 9216-dimensional state space rather than at the level of the visible morphology. Each of the 101 resulting initial configurations is then allowed to evolve autonomously under the unchanged cellular interaction rules.
+
+\NI If the cellular medium supported only the two previously identified attractors, one might expect a relatively simple outcome: initial configurations sufficiently close to the homogeneous state would relax toward $W$, whereas those sufficiently close to the organized state would converge toward $F^*$. Surprisingly, however, the transition between these two regimes is considerably more complex. As shown in Fig.~\ref{Fig_6}b, a broad intermediate range of initial configurations gives rise to neither of the two known fixed points. Instead, the tissue settles into alternative stationary configurations, with the number of differentiated cells increasing in discrete steps as the interpolation parameter is varied.
+
+\NI To obtain a more intuitive impression of these intermediate states, we visualize their final phenotypic configurations (Fig.~\ref{Fig_6}c). In addition to the two familiar morphologies, we identify nine distinct spatial patterns, containing between 7 and 19 black cells. Although these patterns share certain structural features with the original F morphology, they represent alternative forms of spatial organization that were never explicitly prescribed during training. Moreover, their internal states satisfy our numerical stationarity criterion after 10000 updates, indicating that these morphologies are associated with additional microscopic fixed-point candidates. Their local dynamical stability, however, has not been investigated systematically.
+
+\NI These findings reveal an unexpected property of the learned cellular medium. Training for a single target morphology does not merely establish an attractor corresponding to that particular spatial pattern. Rather, it gives rise to a much richer dynamical organization capable of supporting a variety of stationary morphologies. It is particularly remarkable that this diversity already becomes apparent when exploring only a single straight line through the high-dimensional state space.
+
+\NI Since the initial configurations in this experiment already contain microscopic features of the fully developed F, one might argue that the emergence of alternative morphologies still relies on some degree of pre-existing spatial organization. We are therefore naturally led to ask whether the same cellular medium can also generate structured morphologies spontaneously, starting from entirely random and spatially uncorrelated cellular states, without any organizer or prescribed spatial template.
+
+\subsection{Spontaneous Morphologies From Random Initializations}
+
+\NI The preceding experiment demonstrates that the learned cellular medium supports a variety of stationary morphologies in addition to the target pattern. However, the initial configurations in that experiment already contained elements of the microscopic organization underlying the fully developed F. We now investigate whether the cellular medium is also capable of generating structured morphologies spontaneously, starting from entirely random and spatially uncorrelated internal states, without any organizer.
+
+\NI Figure~\ref{Fig_7}a illustrates three qualitatively different developmental outcomes of such randomly initialized tissues. While weak initial fluctuations decay and the tissue eventually reaches the homogeneous white state, larger fluctuations can give rise to spontaneous spatial organization. Interestingly, the resulting patterns do not necessarily become stationary. While some tissues settle into persistent spatial configurations, others exhibit ongoing morphological changes even after thousands of updates. Thus, the learned cellular medium supports not only spontaneous pattern formation but also persistent spatiotemporal dynamics.
+
+\NI To investigate how the developmental outcome depends on the initial degree of disorder, we systematically vary the amplitude of the Gaussian fluctuations in the initial cellular states (Fig.~\ref{Fig_7}b). While small fluctuations around the origin of the cellular state space almost invariably lead to the homogeneous white configuration, larger fluctuations predominantly give rise to alternative spatial organizations. Interestingly, when fluctuations of comparable magnitude are introduced around the homogeneous white fixed point rather than around the origin, the tissue reliably returns to the homogeneous configuration. Hence, the ability of the medium to spontaneously generate spatial patterns depends not only on the magnitude of the initial fluctuations but also on the region of state space in which these fluctuations occur.
+
+\NI Given the apparent diversity of these developmental outcomes, we next examine the repertoire of spontaneously emerging morphologies more systematically. Across 1120 randomly initialized tissues, we identify 109 distinct binary patterns after accounting for periodic spatial translations (Fig.~\ref{Fig_7}c). Interestingly, this repertoire is far from evenly populated. A particular striped morphology emerges in approximately 69\% of all realizations, whereas many other patterns occur only rarely. Despite the considerable morphological diversity, the isolated F morphology is never recovered exactly at the end of these organizer-free experiments. The organizer therefore appears to play an important role in directing the self-organizing dynamics toward the particular spatial configuration prescribed during training.
+
+\NI Finally, we investigate whether the spontaneously emerging morphologies are associated with stationary microscopic configurations or whether their internal dynamics remains active. To this end, we monitor the magnitude of the microscopic state changes between successive updates over extended periods of time (Fig.~\ref{Fig_7}d). While some configurations exhibit a gradual decay of microscopic activity toward numerical stationarity, others retain substantial activity and continue to change their visible morphology throughout the observation period of 10000 updates. These observations reveal that the dynamical repertoire of the learned medium extends beyond the formation of stationary patterns.
+
+\NI Taken together, these findings suggest that morphogenetic training establishes a cellular medium with an intrinsic tendency toward spatial self-organization, while the organizer directs this tendency toward a particular target morphology. The existence of numerous alternative developmental outcomes raises an important question concerning the robustness of the induced morphology: Once the F has been established, can the tissue maintain its morphological identity in a continually changing and potentially disruptive environment, or do external perturbations readily drive the system toward alternative forms of organization?
+
+\subsection{Morphological Homeostasis}
+
+\NI Once a biological tissue has developed its characteristic morphology, it faces the additional challenge of maintaining this morphology despite internal fluctuations and external disturbances. Given the considerable repertoire of alternative dynamical states supported by our learned cellular medium, it is not obvious how robust the induced F morphology will be against such disturbances. Although we have already established the local stability of the underlying microscopic fixed point, we now investigate the ability of the tissue to maintain its morphological identity under repeated and potentially much stronger perturbations.
+
+\NI To this end, we initialize the tissue in the fully relaxed microscopic configuration $F^*$ and expose it to a continuous sequence of random localized perturbations (Fig.~\ref{Fig_8}a). At each update, with probability $P$, a randomly selected cell receives an additive perturbation of its internal state vector, with independently drawn Gaussian components of standard deviation $\sigma$. After 4096 updates, we discontinue these external perturbations and allow the tissue to evolve autonomously for another 4096 updates. This experimental protocol allows us to investigate both the ability of the tissue to maintain its morphology under continuously disturbing conditions and its ability to recover its original microscopic configuration once the disturbances cease.
+
+\NI Depending on the frequency and strength of the perturbations, we observe three qualitatively different types of behavior, illustrated by the examples in Fig.~\ref{Fig_8}b. In the first example, the tissue is exposed to a random perturbation at every single update ($P=1$, $\sigma=1$). Despite the resulting persistent fluctuations of its internal cellular states, the visible F morphology remains entirely intact. Once the perturbations cease, the internal states gradually relax toward their original microscopic configuration. Thus, a stationary morphology can be maintained even in a tissue whose internal dynamics is far from stationary.
+
+\NI In the second example, stronger but less frequent perturbations occasionally cause visible damage to the morphology. Interestingly, the tissue can spontaneously repair such damage within a few updates, even while the sequence of external perturbations continues. This behavior represents a form of regenerative homeostasis that emerges without explicit training for damage repair. In the third example, however, repeated strong perturbations lead to persistent morphological changes, and the tissue does not recover its original microscopic configuration within the subsequent observation period.
+
+\NI To characterize the robustness of the cellular medium more systematically, we vary both the probability and the amplitude of the perturbations and investigate 16 independent realizations for each parameter combination (Fig.~\ref{Fig_8}c). As expected, the average microscopic deviation from the original fixed point generally increases with both perturbation frequency and amplitude. However, the parameter region in which the tissue maintains its visible morphology extends well into the regime of substantial microscopic fluctuations. Moreover, for a broad range of perturbation conditions, the tissue eventually recovers its original microscopic configuration after the external disturbances are discontinued.
+
+\NI These observations suggest that the microscopic deviation from the original fixed point is not necessarily a good indicator of morphological integrity. To examine this relationship more directly, we compare the fraction of time during which the target morphology is perfectly maintained with the average microscopic deviation from $F^*$ across the different perturbation conditions (Fig.~\ref{Fig_8}d). The results reveal a considerable tolerance of the visible morphology toward deviations in its underlying microscopic organization. Phenotypic homeostasis therefore does not require microscopic stationarity but can instead be realized through continuously evolving internal cellular states.
+
+\NI Taken together, these findings demonstrate that the learned cellular medium possesses not only the ability to generate a prescribed morphology but also a remarkable capacity to preserve and restore its morphological identity under disturbing environmental conditions. From a dynamical systems perspective, this capacity involves two complementary properties: the tolerance of the phenotypic readout toward microscopic state variations and the tendency of the collective cellular dynamics to return toward an organized attractor. Neither an explicit mechanism of morphological error correction nor a specific microscopic attractor structure was prescribed during training. Both properties emerge from the optimization of local cellular interaction rules for the formation and maintenance of a single target morphology.
+
+
+
+
+\section{Discussion}
+% *******************************************************
+
+\subsection{Vision}
+
+\NI Over the past several years, our research group has extensively investigated recurrent neural networks (RNNs) as a particularly fascinating class of computational systems at the intersection of machine learning, theoretical neuroscience, dynamical systems theory, and information theory \cite{metzner2024quantifying,metzner2025nonlinear,metzner2025organizational}. Much of our interest in these systems stems from the fact that their computational capabilities are inseparably linked to the richness of their internal nonlinear dynamics. Rather than merely using RNNs as tools for solving computational tasks, we seek to understand how their computational capabilities emerge from the collective dynamics of their interacting components.
+
+\NI Neural cellular automata represent a natural extension of this research direction. Like RNNs, they constitute recurrent, trainable dynamical systems. However, their explicitly spatial organization, local interactions, and shared cellular update rules open up a new research perspective at the intersection of dynamical systems theory, complexity science, and self-organization. A particularly promising field in this context is biological morphogenesis, which in recent years has received stimulating conceptual and experimental contributions, notably from Michael Levin and colleagues. Their work on developmental bioelectricity, collective cellular information processing, and anatomical homeostasis has opened new perspectives on the ability of cell collectives to establish and maintain large-scale spatial organization \cite{Levin2019,Levin2021,Levin2023}.
+
+\NI With our research on morphogenetic NCAs, we aim to explore a complementary approach to the theoretical investigation of such phenomena. The central idea is to proceed in two stages. First, we train a cellular system to acquire certain biologically inspired capabilities, without explicitly prescribing the microscopic mechanisms by which these capabilities are to be realized. Subsequently, we subject the resulting system to extensive reverse engineering, attempting to uncover the principles underlying its collective behavior. Related approaches have already proven fruitful in the analysis of recurrent neural networks, both in our own research \cite{Metzner2026Illuminating,Metzner2026CorticalMicrocircuits} and in the work of others \cite{SussilloBarak2013,maheswaranathan2019universality}.
+
+\NI A decisive advantage of working with simulated cellular systems is that we have complete access to their microscopic organization and dynamics. Every internal state variable, every interaction, and every developmental trajectory can be recorded and analyzed. Perhaps even more importantly, all of these quantities can be selectively manipulated, allowing us to move beyond purely observational analyses toward causal investigations. An ultimate goal of this approach would be to develop a mechanistic explanation of morphogenesis that is comprehensible to humans: a coherent account of how initially unstructured cellular states give rise to spatial signaling fields, how individual cells interpret these fields, how the resulting cellular responses feed back into the collective dynamics, and how this interplay ultimately establishes and stabilizes a particular morphology.
+
+\NI Beyond investigating the formation of spatial structures, simulated cellular media could serve as virtual experimental systems in which classical experiments from developmental biology can be reproduced in an idealized form. Such experiments might include the transplantation of cells or entire tissue regions, the selective removal of cellular structures, the modification of intercellular communication pathways, or the introduction of competing morphogenetic organizers. By systematically comparing the responses of different learned cellular systems, we hope to identify general principles of developmental competence, regeneration, and morphological homeostasis that transcend specific molecular implementations. While such computational experiments cannot substitute for biological experiments, they may provide mechanistic hypotheses and suggest new experimental directions.
+
+\NI In the longer term, an especially intriguing question is how far the functional repertoire of such artificial multicellular systems can be extended beyond morphogenesis itself. Can a cellular medium be trained not only to develop and maintain a particular morphology but also to propagate excitation signals, respond selectively to external stimuli, retain information about previous events, or coordinate spatially distributed responses? Can different functional regions emerge within the same cellular system, and can these regions cooperate without compromising its morphological integrity? Ultimately, such investigations may help bridge the conceptual gap between morphogenetic self-organization and the emergence of information-processing and adaptive behavior in multicellular systems \cite{Levin2023}.
+
+\NI Our broader vision is therefore to use machine learning not primarily as a means of constructing artificial organisms with increasingly sophisticated capabilities, but as a scientific tool for discovering and understanding the dynamical principles that make such capabilities possible.
+
+\subsection{Summary}
+
+\NI The present study was motivated by the question of what kind of collective dynamical organization emerges when a cellular medium is trained to perform a relatively simple morphogenetic task. Rather than focusing on the complexity of the target morphology itself, we deliberately chose a simple spatial pattern and investigated the dynamical properties that emerged during training. In the following, we highlight the main conceptual findings of this investigation.
+
+\paragraph{Morphogenesis as a collective property of a cellular medium.}
+
+\NI In our model, the target morphology does not grow out of a seed cell through successive cell divisions. Instead, it emerges through the collective reorganization of a pre-existing, dynamically active cellular medium. The morphogenetic capability resides in the tissue as a whole, while the organizer merely provides a localized initial perturbation that initiates and spatially directs the developmental process. Similarly, the orientation of the emerging morphology is determined by a collective property of the tissue, namely its prevailing cellular polarity. The position and orientation of the target morphology can thus be controlled independently without explicitly providing this information to the individual cells.
+
+\paragraph{Hidden spatial organization.}
+
+\NI The visible morphology represents only a fraction of the spatial organization that emerges during morphogenesis. The initially localized influence of the organizer propagates anisotropically through the cellular medium and induces changes in the internal states of cells far beyond the visibly differentiated region. Even after morphogenesis is complete, many phenotypically unchanged cells retain internal states that differ from those of the homogeneous tissue. From this perspective, the visible morphology can be regarded as a particular projection of a much richer microscopic spatial organization.
+
+\paragraph{Emergence of a developmental program.}
+
+\NI Although the training objective specifies only the desired spatial pattern and its subsequent maintenance, the learned cellular medium exhibits a highly reproducible temporal sequence of cellular differentiation. Different realizations of morphogenesis follow remarkably similar developmental pathways, including the formation and disappearance of transient morphological structures. Thus, the optimization of a spatial organization has also given rise to a temporal organization of the underlying developmental process. In this functional sense, the cellular medium has acquired an implicit developmental program without being explicitly trained on one.
+
+\paragraph{Developmental competence as a dynamical property.}
+
+\NI A particularly interesting finding from a biological perspective is the emergence of a limited window of developmental competence. The ability of the cellular medium to respond to a morphogenetic organizer depends critically on its current microscopic state. Despite identical phenotypes and identical local interaction rules, tissues at different stages of their internal development can respond fundamentally differently to the same external stimulus. While a freshly initialized tissue amplifies the organizer-induced perturbation into a persistent spatial organization, a sufficiently mature tissue suppresses this perturbation through relaxation. Developmental competence can thus be understood as a collective dynamical property of the responding tissue rather than as an intrinsic property of the organizer.
+
+\paragraph{Emergence of microscopic attractors and transient individuality.}
+
+\NI One of the central findings of this study is that optimization for phenotypic stability can give rise to microscopic attractors. Although no constraints were imposed on the temporal evolution of the internal cellular states, the learned dynamics supports two locally asymptotically stable fixed points corresponding to the homogeneous and the spatially organized tissue. Interestingly, phenotypic stabilization occurs considerably earlier than microscopic convergence, demonstrating that these two processes involve substantially different time scales.
+
+\NI Moreover, the convergence toward a common microscopic configuration is not accompanied by a monotonous loss of individual differences. Instead, the initially small microscopic differences between independently initialized tissues are transiently amplified during development, before eventually disappearing. Thus, a highly reproducible morphogenetic process can coexist with a temporary increase in microscopic individuality.
+
+\NI The emergence of microscopic stationarity is particularly noteworthy in view of our investigations of untrained cellular media, none of which reached numerical stationarity under the tested conditions. This comparison suggests that the emergence of stationary microscopic configurations is not merely an intrinsic property of the cellular architecture but is associated with a substantial reorganization of its collective dynamics through morphogenetic training.
+
+\paragraph{Emergence of an untrained morphological repertoire.}
+
+\NI The learned cellular medium supports a considerably broader repertoire of spatial organizations than the single morphology prescribed during training. Even the exploration of a single straight line connecting the two known fixed points in the high-dimensional state space reveals numerous alternative stationary morphologies. Furthermore, sufficiently strong random initial fluctuations can induce spontaneous spatial organization without any morphogenetic organizer. The resulting structures include both stationary configurations and persistent spatiotemporal dynamics. These findings suggest that training for a specific morphogenetic capability can establish a more general potential for spatial self-organization, whose manifestations depend on the initial microscopic configuration of the tissue.
+
+\paragraph{Morphological homeostasis beyond microscopic stationarity.}
+
+\NI The learned cellular medium exhibits a remarkable capacity to maintain its morphological identity despite persistent disturbances of its microscopic organization. Even when the internal cellular states are continually perturbed, the visible morphology can remain entirely unchanged. Moreover, under suitable perturbation conditions, the collective dynamics spontaneously repairs temporary morphological damage, despite the absence of explicit training for regeneration.
+
+\NI Our findings point toward two complementary dynamical foundations of morphological homeostasis. First, the same phenotype can be realized by a multitude of different microscopic configurations, providing a certain tolerance toward internal state variations. Second, the collective dynamics can actively reduce deviations from an organized attractor and thereby restore the original morphology. Morphological homeostasis can thus be understood not simply as the preservation of a particular microscopic configuration, but as the preservation of a macroscopic identity through an underlying dynamical process.
+
+\paragraph{Beyond the training objective.}
+
+\NI Perhaps the most remarkable result of the present study is not that a cellular medium can be trained to generate and maintain a prescribed morphology, but how much additional dynamical organization emerges in the process of acquiring this seemingly simple capability. Spatial signaling structures, reproducible developmental sequences, state-dependent developmental competence, microscopic attractors, transient individuality, alternative morphologies, and regenerative behavior all emerge without being explicitly prescribed as part of the training objective.
+
+\NI From a methodological perspective, these findings illustrate the potential of the research strategy outlined above: training a complex dynamical system to acquire a particular capability and subsequently reverse-engineering the mechanisms and emergent properties of the resulting system. Indeed, some of the scientifically most interesting properties of such a system may be precisely those that were never explicitly intended during its construction.
+
+\subsection{Open Questions and Outlook}
+
+\NI The present study represents a first step toward a more systematic investigation of learned morphogenetic systems. While our results reveal a surprisingly rich dynamical organization emerging from a relatively simple training objective, they also raise numerous questions concerning the underlying mechanisms, the generality of the observed phenomena, and the possibility of extending the functional capabilities of such cellular media.
+
+\paragraph{Toward a mechanistic understanding of morphogenesis.}
+
+\NI Although we have characterized several collective properties of the learned cellular medium, we are still far from a complete mechanistic understanding of the morphogenetic process. In particular, it remains unclear how the individual cellular state components contribute to the formation of the target morphology. Do different components encode different aspects of spatial information, or is this information distributed across the entire internal state vector? Do certain combinations of state components act as effective morphogens? How do the cells integrate the available spatial information to determine their own phenotypic identity, and how do their individual responses contribute to the generation of the collective signaling fields?
+
+\NI Addressing these questions will require a combination of observational and intervention-based analyses. For example, one could selectively modify individual state components, suppress particular contributions to the local update function, or temporarily interrupt communication between specific groups of cells. The ultimate challenge is to transform our numerical understanding of the collective dynamics into an intuitive, causal explanation of how the target morphology is generated.
+
+\paragraph{Minimal requirements for morphogenesis.}
+
+\NI A promising route toward such a mechanistic understanding may be to reduce the complexity of the cellular system itself. Our preliminary investigations suggest that reliable induced morphogenesis can already be achieved with only two internal state components per cell. It would be particularly interesting to reverse-engineer the dynamics of such minimal systems, in which the internal cellular states and their spatial distributions can be visualized more directly.
+
+\NI More generally, one may ask which of the architectural elements introduced in the present model are actually required for morphogenesis. How important are the different types of spatial information available to each cell? Could simpler intracellular regulatory networks achieve comparable results? Identifying minimal sets of sufficient cellular capabilities might help reveal fundamental mechanisms of morphogenesis that are otherwise obscured by the complexity of high-dimensional systems.
+
+\paragraph{Generality of the observed dynamical principles.}
+
+\NI Most of the detailed dynamical investigations presented here concern a single learned cellular medium. An important next step will therefore be to distinguish general properties of morphogenetic systems from the specific properties of this particular realization. Independently trained systems may acquire the same morphogenetic capability through substantially different microscopic mechanisms.
+
+\NI It would be especially interesting to determine whether the emergence of microscopic fixed points, reproducible developmental sequences, transient microscopic individuality, and alternative stationary morphologies constitutes a typical consequence of morphogenetic training. Similar questions arise when considering different target morphologies, lattice sizes, cellular architectures, and training procedures. Systematic comparisons across ensembles of learned cellular media could reveal universal dynamical principles as well as alternative strategies for solving the same morphogenetic problem.
+
+\paragraph{Self-organized cellular polarity.}
+
+\NI In the present model, the intrinsic orientations of the cells are prescribed externally and remain fixed throughout the dynamics. Although this provides a simple mechanism for establishing a common directional reference, it represents a substantial biological idealization. A natural extension would be to allow the cellular orientations themselves to evolve according to trainable local interaction rules.
+
+\NI This would introduce an additional level of self-organization, in which the collective polarity of the tissue and its morphogenetic signaling fields could mutually influence each other. Could an initially unpolarized tissue spontaneously establish a coherent orientation? Could different regions of the same tissue develop distinct local polarities? And could the tissue restore its collective polarity after substantial external disturbances? Such investigations might provide insights into the dynamical interplay between symmetry breaking, tissue polarization, and morphogenesis.
+
+\paragraph{The organization of the morphogenetic state space.}
+
+\NI Our exploration of the high-dimensional state space has revealed a multitude of stationary and persistently evolving configurations that were not explicitly prescribed during training. However, the overall organization of this state space remains largely unknown. How many different attractors does the learned cellular medium support? How are their basins of attraction organized, and what determines the accessibility of particular morphologies from different initial conditions?
+
+\NI Of particular interest is the possibility of inducing controlled transitions between different morphological states through appropriately designed local perturbations. Rather than merely initiating morphogenesis in an initially disordered tissue, a morphogenetic organizer might also redirect an already developed tissue toward another spatial configuration. Such a capability would establish an interesting connection between morphogenetic attractor dynamics and the experimental reprogramming of biological tissues.
+
+\paragraph{Virtual experiments in developmental biology.}
+
+\NI The learned cellular media provide an opportunity to reproduce, in a highly idealized setting, a variety of classical experiments from developmental biology. For example, one could transplant cells from a fully developed tissue into an initially undifferentiated medium, exchange tissue regions between independently developed organisms, introduce multiple competing organizers, or selectively remove parts of an established morphology.
+
+\NI Such experiments could help clarify to what extent morphogenetic information resides in individual cells, in particular groups of cells, or in the collective organization of the tissue as a whole. They might also reveal how cells change their functional roles when placed in a new spatial or dynamical context. By comparing the responses of different learned cellular systems, one could investigate which principles of developmental plasticity emerge spontaneously and which require additional training objectives.
+
+\paragraph{From morphological homeostasis to functional homeostasis.}
+
+\NI In the present work, the identity of the developed tissue is defined exclusively by its spatial pattern of binary cellular phenotypes. Biological organisms, however, must maintain not only their morphological structures but also their functional capabilities. An important extension of our approach would therefore be to investigate whether cellular media can acquire and preserve specific dynamical functions despite microscopic variability and external disturbances.
+
+\NI For example, a tissue could be trained to propagate excitation signals along particular pathways, to generate coordinated oscillations, or to respond to external stimuli in a reproducible manner. Of particular interest would be systems that can recover these functional capabilities after localized damage, even if the recovered microscopic configuration differs from the original one. This would extend the concept of homeostasis from the preservation of spatial patterns to the preservation of dynamical and computational functions.
+
+\paragraph{The integration of multiple cellular capabilities.}
+
+\NI Ultimately, we are interested in how far the repertoire of capabilities of a single learned cellular medium can be extended. Rather than training separate systems for morphogenesis, regeneration, signal propagation, information storage, and stimulus-dependent responses, one could attempt to integrate these capabilities within the same artificial multicellular organism.
+
+\NI This raises fundamental questions concerning the compatibility of different collective functions. Can additional capabilities be acquired without interfering with previously established ones? Can different regions of a tissue spontaneously specialize in different functional roles while remaining dynamically integrated into the organism as a whole? Does the acquisition of increasingly diverse capabilities require a corresponding increase in the dimensionality of the internal cellular states, or can multiple functions be realized through shared dynamical mechanisms?
+
+\NI One possible long-term perspective is the gradual construction of artificial multicellular systems whose organization increasingly resembles that of biological organisms, not necessarily in their structural details, but in the integration of morphological, dynamical, and information-processing capabilities.
+
+\NI From a scientific perspective, however, increasing the complexity of these systems is not an end in itself. Ideally, each newly acquired capability should be followed by a detailed reverse-engineering investigation, allowing us to understand how it is realized and how it interacts with the capabilities already present. In this way, the systematic construction and analysis of increasingly versatile cellular media may provide a complementary route toward understanding the general principles underlying the organization of living systems.
+
+\subsection{Relation to Other Work}
+
+\paragraph{From growing cellular automata to morphogenetic media.}
+
+\NI The pioneering work on growing neural cellular automata by Mordvintsev and colleagues demonstrated that shared, trainable local interaction rules can give rise to the formation, maintenance, and regeneration of remarkably complex spatial structures \cite{mordvintsev2020growing}. Our work builds directly on this powerful approach but shifts the perspective from the growth of a structure originating from a seed cell toward the induced morphogenesis of a pre-existing, dynamically active cellular medium. This perspective is conceptually closer to the classical experiments on embryonic induction, in which a morphogenetic organizer initiates the reorganization of surrounding host tissue.
+
+\NI In our model, all cells participate in the dynamics at all times, irrespective of their visible phenotype. This allows us to investigate the role of the apparently undifferentiated tissue in the formation and maintenance of the target morphology. Moreover, the organizer is not a permanent source of morphogenetic signals but a transient modification of the internal state of a single cell. The subsequent generation and interpretation of spatial signaling fields are entirely accomplished by the collective dynamics of the medium. While previous work has impressively demonstrated what morphologies NCAs can generate, our primary interest lies in understanding the dynamical organization that makes such morphogenesis possible.
+
+\paragraph{Cellular polarity and spatial symmetry.}
+
+\NI An important conceptual extension of growing NCAs was introduced by Randazzo and colleagues with the development of steerable neural cellular automata, in which cells perceive their local environment relative to individual orientation axes \cite{randazzo2023steerable}. This approach provides a natural way of incorporating an important biological property into cellular automata: the intrinsic polarity of individual cells.
+
+\NI In the present work, we use intrinsic cellular polarity to separate two fundamental aspects of spatial organization. While the organizer determines where a morphology develops, the collective polarity of the surrounding tissue determines its orientation. The same learned local interaction rules can thus generate differently positioned and oriented morphologies without requiring access to absolute spatial coordinates. Unlike steerable NCAs with dynamically adjustable orientations, our present model treats cellular polarity as a prescribed property of the medium. This deliberate simplification allows us to study the process of induced morphogenesis separately from the additional problem of collective polarization. Ultimately, combining these two processes within a single dynamical framework would constitute an interesting extension toward more biologically realistic morphogenetic systems.
+
+\paragraph{Pattern formation and positional information.}
+
+\NI Two fundamental concepts in the theoretical understanding of biological morphogenesis are the spontaneous generation of spatial patterns through local interactions, as pioneered by Turing, and the interpretation of positional information by individual cells, as formulated by Wolpert \cite{turing1952chemical,wolpert1969positional}. In our learned cellular medium, these two aspects of morphogenesis are intimately connected. The internal states of individual cells simultaneously contribute to the generation of spatial signaling fields and determine how the cells respond to these fields. Positional information can thus emerge from the collective dynamics rather than being supplied through an externally prescribed morphogen gradient.
+
+\NI Our results also reveal an interesting distinction from the classical mechanism of Turing pattern formation. Whereas a Turing instability involves the destabilization of a spatially homogeneous equilibrium by small spatial perturbations, the mature homogeneous state in our system is itself a locally asymptotically stable fixed point. The spatially organized state represents another stable fixed point of the same dynamical system. Induced morphogenesis in our model can therefore be understood from the perspective of multistability and the accessibility of different attractors from different initial conditions, rather than simply as the destabilization of a homogeneous equilibrium.
+
+\NI This perspective also provides a natural connection to the biological concept of developmental competence. The ability of an organizer to initiate morphogenesis depends on the internal dynamical state of the responding tissue. The same localized stimulus may induce a persistent spatial organization at one developmental stage and evoke only a rapidly decaying response at another. The morphogenetic effect of a signal is thus determined not only by the properties of the signal itself but also by the dynamical organization of the medium in which it acts.
+
+\paragraph{Reverse engineering learned dynamical systems.}
+
+\NI From a methodological perspective, our work is closely related to investigations of the internal dynamics of trained recurrent neural networks. In particular, the identification of fixed points and the analysis of their local dynamics have proven valuable for understanding how computational capabilities emerge in high-dimensional recurrent systems \cite{SussilloBarak2013,maheswaranathan2019universality}. The central idea underlying these investigations is that the successful acquisition of a computational capability constitutes the starting point, rather than the endpoint, of scientific analysis.
+
+\NI We transfer this perspective to a spatially extended recurrent system in which the computational task consists of generating and maintaining a morphological structure. In addition to identifying microscopic fixed points and characterizing their stability, we investigate the developmental trajectories leading toward these attractors, the transient amplification of individual differences, and the response of the medium to external interventions. The explicit spatial organization of NCAs adds an interesting dimension to this approach, since the collective dynamics can be investigated both in the abstract state space of the entire system and in terms of spatially localized processes within the cellular medium.
+
+\paragraph{Morphological identity and microscopic attractors.}
+
+\NI An important distinction between the stability of a visible morphology and the stability of its underlying dynamics was recently investigated by Kvalsund and Stovold in the context of neural cellular automata trained to generate a gecko morphology \cite{kvalsund2026stability}. Their work demonstrates that a persistent target image can be sustained by ongoing microscopic dynamics. Moreover, following sufficiently strong perturbations, the system may recover its original visible morphology while entering a different microscopic dynamical regime.
+
+\NI Our results complement these observations by demonstrating that optimization for morphological stability can also give rise to genuine microscopic fixed points, despite the absence of an explicit microscopic stationarity objective. Furthermore, our repeated-perturbation experiments demonstrate that the same cellular medium can preserve its morphological identity while exhibiting persistent microscopic fluctuations. In some cases, the original morphology is recovered without a return to the original microscopic configuration within the observation period.
+
+\NI Taken together, these findings suggest that morphological identity should generally not be associated with a unique microscopic state or even with a unique type of attractor. Rather, a particular morphology may correspond to an entire region of the microscopic state space, within which a variety of dynamical processes can take place. Understanding the relationship between these regions of phenotypic equivalence and the attractor structure of the underlying dynamical system represents an interesting challenge for future investigations of learned morphogenetic systems.
+
+\paragraph{Morphological homeostasis and collective biological regulation.}
+
+\NI The work of Michael Levin and colleagues on developmental bioelectricity has drawn particular attention to the ability of biological cell collectives to establish, maintain, and restore large-scale anatomical structures through distributed physiological regulation \cite{levin2014endogenous,Levin2021}. A particularly stimulating aspect of this research is the idea that information about morphological organization may reside in collective physiological states and their dynamics, rather than being directly and explicitly specified at the level of individual cells.
+
+\NI Our model provides an abstract dynamical framework in which related principles can be investigated. The target morphology emerges from the collective dynamics of locally interacting cells and can subsequently be maintained and, under suitable conditions, restored after external perturbations. No individual cell has access to a complete representation of the target morphology, and no explicit mechanism for detecting and repairing morphological errors is implemented. Instead, the ability to preserve morphological identity emerges from the learned organization of the cellular dynamics itself.
+
+\NI Clearly, the internal state components of our model cannot yet be identified with particular biological quantities, such as membrane potentials, concentrations of signaling molecules, or levels of gene expression. Nor does the present model incorporate important biological processes such as cell division, migration, or tissue mechanics. Its potential contribution lies at a different level of description: by providing a fully accessible and experimentally manipulable cellular medium, it allows us to explore general dynamical principles through which local cellular interactions can give rise to morphogenesis, developmental competence, morphological diversity, and anatomical homeostasis.
+
+
+% *******************************************************
+\section{Additional Information}
+% *******************************************************
+
+\subsection{Author contributions}
+
+CM supervised the study and wrote the paper. AS discussed the results and acquired funding. AM and TK discussed the results and provided resources. PK conceived the study, discussed the results, acquired funding and wrote the paper.
+
+
+\subsection{Funding}
+This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation): grants KR\,5148/3-1 (project number 510395418), KR\,5148/5-1 (project number 542747151), KR\,5148/10-1 (project number 563909707) and GRK\,2839 (project number 468527017) to PK, and grants SCHI\,1482/3-1 (project number 451810794) and SCHI\,1482/6-1 (project number 563909707) to AS.
+
+\subsection{Competing interests statement}
+The authors declare no competing interests.
+
+\subsection{Data availability statement} 
+The complete data and analysis programs will be made available upon reasonable request.
+
+\subsection{Third party rights}
+All material used in the paper are the intellectual property of the authors.
+
+% ***************************************************
+% REFERENCES
+% ***************************************************
+
+\newpage
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+
+% ***************************************************
+% FIGURES
+% ***************************************************
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{Fig_1.pdf}
+\captionsetup{font=small}
+\caption{ \textbf{A learned cellular medium capable of induced and spontaneous morphogenesis.} \textbf{(a)} A periodic tissue of intrinsically polarized cells interacting with their nearest neighbors. \textbf{(b)} Each cell integrates information about its own internal state and its local environment through a shared neural network. A separate readout determines the visible phenotype without directly influencing the cellular dynamics. \textbf{(c)} During training, the position of a localized organizer (orange) and the polarity of the tissue determine the position and orientation of the target morphology. \textbf{(d--f)} Three different developmental outcomes generated by the same trained cellular medium. \textbf{(d)} Without an organizer, weak initial fluctuations ($\sigma_h=0.05$) relax toward a homogeneous white state. \textbf{(e)} The organizer induces the formation of the prescribed F morphology from the same initial tissue. \textbf{(f)} Strong initial fluctuations ($\sigma_h=2$) give rise to an alternative spatial organization even in the absence of an organizer. }
+\label{Fig_1}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{Fig_2.pdf}
+\captionsetup{font=small}
+\caption{ \textbf{The organizer induces a spatially extended and anisotropic reorganization of the cellular medium.} The local response $d_i(t)$ measures the Euclidean distance between the internal states of corresponding cells in otherwise identical tissues with and without an organizer. \textbf{(a)} The initially localized perturbation spreads through the tissue, extending far beyond the region of subsequent visible differentiation. \textbf{(b)} The response of the four neighboring cells is already strongly direction-dependent after a single update, before any visible differentiation occurs (mean and SD over 64 independent realizations). \textbf{(c)} Maximum response as a function of time and toroidal Manhattan distance from the organizer. The dashed line indicates the causal limit imposed by nearest-neighbor interactions. \textbf{(d)} Comparison of the mature F phenotype with its underlying microscopic organization, measured relative to the homogeneous white fixed point. Although 375 phenotypically white cells exhibit state
+differences of at least $10^{-3}$, approximately 95.8\%
+of the total squared difference is concentrated within the F and its immediate neighborhood. The visible morphology thus represents only part of the spatial organization of the medium. All colored norm maps use a common logarithmic scale. }
+\label{Fig_2}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{Fig_3.pdf}
+\captionsetup{font=small}
+\caption{ \textbf{Emergence of a reproducible developmental sequence.} \textbf{(a)} Three independently initialized tissues follow remarkably similar developmental trajectories, despite their random microscopic initial conditions. Transient structures arise and subsequently disappear during morphogenesis. \textbf{(b)} Spatial map of the median first activation times of the 20 target cells, revealing a characteristic sequence of cellular differentiation. The orange outline indicates the organizer. \textbf{(c)} The differentiation times vary only slightly between independent realizations, even in the presence of moderate disorder in cellular polarity
+(medians and 10--90\% quantiles;
+$0^\circ$, $n=128$; $10^\circ$, $n=64$). \textbf{(d)} Pairwise probabilities of earlier and simultaneous activation reveal a highly reproducible, though not strictly sequential, temporal organization. For uniform polarity, 153 of the 190 cell pairs exhibit an invariant temporal relation across all realizations. This number decreases to 131 under angular disorder. The developmental sequence emerges spontaneously from training on the target morphology and is not explicitly prescribed. }
+\label{Fig_3}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{Fig_4.pdf}
+\captionsetup{font=small}
+\caption{ \textbf{Developmental competence depends on the hidden dynamical state of the tissue.} \textbf{(a)} Identical organizer perturbations applied to the same tissue at different stages of its internal development ($T=0$ and $T=16$) produce fundamentally different morphological outcomes, despite identical white phenotypes before the intervention. \textbf{(b)} The capacity to respond to the organizer is restricted to an early developmental window. All 64 tissues successfully form the F morphology when stimulated at $T=0$ or $T=1$, whereas none do so at any tested age $T\geq4$ within 1024 subsequent
+updates (Wilson 95\% intervals).
+Ages $T=2,3$ were not tested. \textbf{(c)} Beneath its unchanged white phenotype, the unseeded tissue undergoes a substantial internal reorganization toward the homogeneous fixed point. Developmental competence is lost long before this relaxation is complete. The norm of the spatially averaged cellular state is shown as mean and SD over 64 realizations. \textbf{(d)} The competent tissue amplifies the organizer-induced perturbation, whereas the more mature tissue exhibits only a transient response that subsequently decays. The total squared state difference relative to an
+unperturbed control is shown as median and 10--90\%
+quantiles (early intervention: $n=4$; late intervention: $n=8$). Developmental competence is thus a property of the tissue as a whole rather than of the organizer alone. }
+\label{Fig_4}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=.90\textheight,keepaspectratio]{Fig_5.pdf}
+\captionsetup{font=small,singlelinecheck=false}
+\caption{\textbf{Morphogenetic attractors, microscopic individuality, and stability.}}
+\label{Fig_5}
+\end{figure}
+\clearpage
+\noindent\begin{minipage}{\textwidth}
+\captionsetup{font=small,singlelinecheck=false}
+\captionof*{figure}{\textbf{Figure~\ref*{Fig_5} (continued).} \textbf{Morphogenetic attractors, microscopic individuality, and stability.} \textbf{(a)} The same learned cellular medium supports two fundamentally different stationary states: a spatially homogeneous white state ($W$) and an organized state ($F^*$) giving rise to the target morphology. The heatmaps reveal the underlying microscopic organization, while the extremely small fixed-point residuals indicate numerical stationarity. \textbf{(b)} Morphological identity is established long before microscopic relaxation is complete. Although the visible F morphology remains unchanged, the internal states continue to evolve toward a common fixed point. \textbf{(c)} Principal component analysis of eight independent developmental trajectories reveals a remarkably reproducible collective dynamics. The first two principal components
+capture 99.27\% of the total state variation.
+Gray and green indicate states before and after phenotypic stabilization, respectively. \textbf{(d)} Removing the common developmental trajectory reveals the otherwise largely hidden microscopic individuality of the eight realizations. The residual state vectors $\delta H_k(t)=H_k(t)-\overline H(t)$ are projected onto their own first two principal components, capturing
+21.38\% of the residual variance. Colors identify individual
+realizations, and symbols mark different developmental stages. The origin represents the instantaneous ensemble mean. \textbf{(e)} Microscopic individuality, quantified by the ensemble dispersion $V(t)=\sum_k\|\delta H_k(t)\|_2^2/(8ND)$, is initially amplified rather than monotonically suppressed. The largest recorded dispersion occurs at $t=16$ and
+exceeds its initial value by 80.8\%. Subsequently, the
+individual differences gradually disappear, ultimately reaching the scale of numerical precision. \textbf{(f)} Complete eigenvalue spectra of the linearized dynamics around the two fixed points. All 9216 eigenvalues of each fixed point lie within the unit circle, supporting local asymptotic stability. The organized state exhibits substantially slower relaxation modes than the homogeneous state (91.5 versus 21.8 updates). \textbf{(g)} Direct perturbation experiments confirm the local stability of both states. Following small microscopic perturbations, all 42 trials for $W$ and all 30 trials for $F^*$ return to their original microscopic configurations, not merely to their original phenotypes. Taken together, these results reveal the emergence of stable microscopic attractors from training that constrains only the observable morphology.}
+\end{minipage}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{Fig_6.pdf}
+\captionsetup{font=small,singlelinecheck=false}
+\caption{ \textbf{Emergence of alternative stationary morphologies.} \textbf{(a)} To explore the state space between the homogeneous and organized fixed points, we construct 101 initial states by microscopic interpolation, $H(\alpha)=(1-\alpha)W+\alpha F$, with $\alpha$ ranging from 0 to 1 in steps of 0.01. Each state subsequently evolves according to the unchanged autonomous tissue dynamics. \textbf{(b)} Rather than a direct transition between the two known fixed points, we observe a sequence of intermediate stationary configurations. Of the 101 initial states, 40 converge to $W$, 36 to $F$, and 25 develop alternative morphologies. The number of differentiated cells increases in discrete steps as the initial state is continuously varied. \textbf{(c)} The nine distinct alternative morphologies, together with the homogeneous state and the original target morphology, illustrate the diversity of spatial organizations supported by the same cellular medium. The indicated values of $\alpha$ refer to sampled initial states rather than continuous intervals. Although all additional configurations are numerically stationary after 10000 updates, their local stability has not yet been established. Further microscopic characterization is provided in Supplementary Figures~\ref{supp-Fig_S15}/\ref{supp-Fig_S16}. These results reveal a repertoire of stationary morphologies far richer than that explicitly prescribed during training. }
+\label{Fig_6}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{Fig_7.pdf}
+\captionsetup{font=small,singlelinecheck=false}
+\caption{\textbf{Spontaneous spatial organization without an organizer.} The learned medium organizes random initial fields into spatial patterns without a designated organizer. \textbf{(a)} Examples show three outcomes: return to white tissue, formation of a stationary pattern, and persistent dynamics. \textbf{(b)} The outcome depends on the starting state. Stronger fluctuations often generate patterns, whereas perturbations around mature white tissue return to white. \textbf{(c)} Horizontal stripes dominate the repertoire, accompanied by irregular arrangements and small localized structures. The target F does not reappear as an isolated, exact pattern. \textbf{(d)} Microscopic activity distinguishes settled patterns from ongoing dynamics. These selected examples illustrate possible behaviors rather than their relative frequencies. The trained rules thus support a broader repertoire of self-organization than the target prescribed during training, while the preferred orientation remains externally specified. Further examples and numerical details are provided in Supplementary Figures~\ref{supp-Fig_S17}--\ref{supp-Fig_S19}.}
+\label{Fig_7}
+\end{figure}
+
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{Fig_8.pdf}
+\captionsetup{font=small,singlelinecheck=false}
+\caption{\textbf{Morphological homeostasis under repeated perturbations.} The developed F can retain its shape despite continual internal disturbance. \textbf{(a)} Random pulses perturb individual cells before the tissue is allowed to recover without further forcing; $P$ controls pulse frequency and $\sigma$ their strength. \textbf{(b)} Examples show shape retention, repair of temporary damage, and failure to return within the common observation window. Orange points distinguish the immediate pulse effect from the subsequent tissue response. \textbf{(c)} Discrete parameter maps summarize microscopic deviation, phenotypic retention and return to the original F* state after the same recovery duration. Colored outlines identify the example conditions. \textbf{(d)} Each point summarizes a condition: a correct morphology can coexist with ongoing microscopic deviation. Shape preservation and return to the original internal state are therefore distinct properties. Examples are illustrative, and finite observations do not establish unlimited robustness. Detailed statistics and alternative outcomes are provided in Supplementary Figures~\ref{supp-Fig_S20}--\ref{supp-Fig_S22}.}
+\label{Fig_8}
+\end{figure}
+
+\end{document}

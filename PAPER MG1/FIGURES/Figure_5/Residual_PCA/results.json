@@ -1,0 +1,50 @@
+{
+  "original_axes_fraction_of_residual_variance": 0.0018024781006771963,
+  "individual_fraction_of_total_state_variation": 0.0011276993741215929,
+  "trajectories": 8,
+  "checkpoints": 14,
+  "times": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    9999,
+    10000
+  ],
+  "normalization": "V=sum_k ||Hk-mean_kHk||^2/(8*576*16); population ensemble dispersion, no Bessel correction",
+  "residual_centering": "common per-time reference followed by math.fsum of eight offsets; float64 residuals; algebraically Hk-meanH, no rescaling",
+  "PCA_weighting": "one common PCA over112 residual vectors, equal weight per organism and per archived time; global feature centering only, no standardization",
+  "residual_variance_ratio": [
+    0.10909364981035356,
+    0.10468232118026995
+  ],
+  "original_variance_ratio": [
+    0.9758564736109474,
+    0.016885653220247498
+  ],
+  "V0": 0.0021903435049119386,
+  "largest_recorded_V": 0.00396040725430984,
+  "largest_recorded_V_time": 16,
+  "growth_ratio": 1.808121532274941,
+  "V1024": 5.68917947309958e-15,
+  "V10000": 5.719771651846168e-32,
+  "sqrt_V10000": 2.3916044095640416e-16,
+  "late_ULP_squared_reference": 1.6639056218416522e-31,
+  "exact_zero_times": [],
+  "precision_interpretation": "late inter-run differences are on the float64 roundoff scale; ULP line is a representation-resolution reference, not an error bound or certified noise floor",
+  "recommendation": "Keep original PCA in main Fig5(c); it shows shared development and convergence. Residual PCA plus V(t) complement it in supplement; two residual PCs capture only about21% of residual variance.",
+  "document_note": "Brief says14 trajectories; archive has8 trajectories at14 times. Use K8, not14. Original manuscript and Figure5 remain unchanged.",
+  "sources": {
+    "34_Localized_Excitations_and_Background_Competence\\reconstruction64.npz": "a1b6d6a8fd8ae1ebd99b0e08badb199ae9673c13d19d1a57f67256c28b11982b",
+    "PAPER MG1/FIGURES/Figure_5/figure_data.npz": "88e86cff82efb557f380a993a07def68ffa0e2a294361e11ef86737d7f8610b4"
+  },
+  "new_simulations": false
+}

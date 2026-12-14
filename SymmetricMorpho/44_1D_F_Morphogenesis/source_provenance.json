@@ -1,0 +1,16 @@
+{
+  "parent": "43_2D_F_Morphogenesis",
+  "source_sha256": {
+    "model.py": "7103a92e0973490f11ce4f82f3bbc774ed8b223d965aa0533cf89b164e03f280",
+    "engine.py": "2414839660faa7cc65805810998247d2937238691f66746c4d4621955adf348b",
+    "train.py": "f8c9c73b7238514b3ba34adb6706885d270a73c0b48709edde45c6bea5cefa55",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "changes": [
+    "State dimension2 to1 and dependent dimensions/buffer",
+    "Organizer +2 on sole state component",
+    "Independent weight/training/validation/test seeds"
+  ],
+  "unchanged": "Grid24, hidden width64, local rule, fixed orientations, target, loss, optimizer, budgets and evaluation schedule"
+}

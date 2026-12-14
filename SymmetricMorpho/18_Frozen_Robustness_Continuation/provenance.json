@@ -1,0 +1,34 @@
+{
+  "model.py": {
+    "source": "17_Long_Window_Frozen_Robustness/model.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "archived_b.py": {
+    "source": "17_Long_Window_Frozen_Robustness/archived_b.py",
+    "sha256": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5"
+  },
+  "targets.py": {
+    "source": "17_Long_Window_Frozen_Robustness/targets.py",
+    "sha256": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "protocol.py": {
+    "source": "17_Long_Window_Frozen_Robustness/protocol.py",
+    "sha256": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad"
+  },
+  "engine.py": {
+    "source": "17_Long_Window_Frozen_Robustness/engine.py",
+    "sha256": "2fbdcdfadfe6e81f47c9e8e6241948a0320f0538a2873d4b86d28290d2bfe475"
+  },
+  "manifest.py": {
+    "source": "17_Long_Window_Frozen_Robustness/manifest.py",
+    "sha256": "0f8db6886cf98e4bf46f3682cb2f2b7ed9c34be6e6933f29598cdc3521631a07"
+  },
+  "source_B.pt": {
+    "source": "17_Long_Window_Frozen_Robustness/best.pt",
+    "sha256": "40a9062d3285f9185dd3f5dd14fb090dd493eba7a13d90efb67a94ff40564554"
+  },
+  "original_B.pt": {
+    "source": "17_Long_Window_Frozen_Robustness/source_B.pt",
+    "sha256": "afa6ca847aa3172accb286702cf064fb65705a44d59ebc550216ce28eea81fcf"
+  }
+}

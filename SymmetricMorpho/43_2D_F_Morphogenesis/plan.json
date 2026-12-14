@@ -1,0 +1,70 @@
+{
+  "state_dimension": 2,
+  "grid": 24,
+  "hidden_width": 64,
+  "perception_dimension": 8,
+  "update_outputs": 3,
+  "orientation": "fixed within trajectory",
+  "model": "Fresh original constructor with dimensions adapted, no pretrained weights",
+  "organizer": "Original amplitude +2 in both available components",
+  "optimizer": "Adam lr.001, batch8, gradient clipping1, full128-step BPTT, original captured Trainer",
+  "runs": [
+    {
+      "name": "R1",
+      "weight_seed": 434100,
+      "training_seed": 435100
+    },
+    {
+      "name": "R2",
+      "weight_seed": 434200,
+      "training_seed": 435200
+    }
+  ],
+  "updates_per_run": 10000,
+  "early": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "late": [
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "loss": "Equal early/late mean weighted BCE, foreground weight4",
+  "training_angular_SD": [
+    0,
+    5,
+    10
+  ],
+  "mixture": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "four_poses_balanced_per_batch": true,
+  "validation_seed": 436100,
+  "test_seed": 437100,
+  "validation_n": 32,
+  "validation_every": 250,
+  "validation_horizon": 256,
+  "loss_log_every": 50,
+  "final_test_n": 64,
+  "checkpoint_every": 250,
+  "max_wall_seconds": 21600,
+  "automatic_restarts": false,
+  "automatic_architecture_search": false,
+  "final_test": "Independent64-field cohort on each run best validation checkpoint, once after both runs; no selection on test",
+  "stop_file": "Create STOP in task directory for a checkpointed graceful stop",
+  "code_sha256": {
+    "model.py": "7103a92e0973490f11ce4f82f3bbc774ed8b223d965aa0533cf89b164e03f280",
+    "engine.py": "2414839660faa7cc65805810998247d2937238691f66746c4d4621955adf348b",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8",
+    "train.py": "f8c9c73b7238514b3ba34adb6706885d270a73c0b48709edde45c6bea5cefa55"
+  }
+}

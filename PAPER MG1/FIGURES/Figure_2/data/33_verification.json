@@ -1,0 +1,238 @@
+{
+  "passed": true,
+  "verification_code_sha256": "8f49676b58333a0838b7a4d343d66e5c4e788f950b22c036fe8ebd63c6b910f4",
+  "all_initial_pairs_exact": true,
+  "all64_early_causal_cones_exact_zero": true,
+  "early_threshold_arrivals_exact": true,
+  "late_arrivals_checkpoint_consistent": true,
+  "all_visibility_masks_checked": true,
+  "readout_identity_max_abs": 3.276635407445383e-06,
+  "late_map_numpy_error32": 2.6704292555024267e-07,
+  "late_map_numpy_error64": 8.881784197001252e-16,
+  "homogeneous_uniform_mode_scope_checked": true,
+  "orthogonal_projection_and_radial_inputs_checked": true,
+  "independent_original_model_rerun": "64 initial pairs bitwise,4 representative dense0..128 trajectories bitwise in original128-batch",
+  "primary_rollouts_not_repeated_except_preregistered_QC": true,
+  "float64_early_outside_cone_max_abs": 0.0,
+  "float64_early_numpy_step_error": 8.881784197001252e-16,
+  "float32_float64_dense_h_max_abs": 1.2207203813341394e-06,
+  "precision_arrival_cases": [
+    {
+      "organism": 0,
+      "family": "hidden",
+      "threshold": 1e-06,
+      "arrival_different_count": 68,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 5
+    },
+    {
+      "organism": 0,
+      "family": "hidden",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 446,
+      "reached64": 446,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 0,
+      "family": "hidden",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 212,
+      "reached64": 212,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 0,
+      "family": "logit",
+      "threshold": 1e-06,
+      "arrival_different_count": 67,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 7
+    },
+    {
+      "organism": 0,
+      "family": "logit",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 405,
+      "reached64": 405,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 0,
+      "family": "logit",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 183,
+      "reached64": 183,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 1,
+      "family": "hidden",
+      "threshold": 1e-06,
+      "arrival_different_count": 76,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 6
+    },
+    {
+      "organism": 1,
+      "family": "hidden",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 446,
+      "reached64": 446,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 1,
+      "family": "hidden",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 214,
+      "reached64": 214,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 1,
+      "family": "logit",
+      "threshold": 1e-06,
+      "arrival_different_count": 81,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 9
+    },
+    {
+      "organism": 1,
+      "family": "logit",
+      "threshold": 0.001,
+      "arrival_different_count": 2,
+      "reached32": 411,
+      "reached64": 411,
+      "max_time_difference_if_both": 1
+    },
+    {
+      "organism": 1,
+      "family": "logit",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 183,
+      "reached64": 183,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 2,
+      "family": "hidden",
+      "threshold": 1e-06,
+      "arrival_different_count": 77,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 3
+    },
+    {
+      "organism": 2,
+      "family": "hidden",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 450,
+      "reached64": 450,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 2,
+      "family": "hidden",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 215,
+      "reached64": 215,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 2,
+      "family": "logit",
+      "threshold": 1e-06,
+      "arrival_different_count": 74,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 7
+    },
+    {
+      "organism": 2,
+      "family": "logit",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 408,
+      "reached64": 408,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 2,
+      "family": "logit",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 186,
+      "reached64": 186,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 3,
+      "family": "hidden",
+      "threshold": 1e-06,
+      "arrival_different_count": 73,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 3
+    },
+    {
+      "organism": 3,
+      "family": "hidden",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 446,
+      "reached64": 446,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 3,
+      "family": "hidden",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 214,
+      "reached64": 214,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 3,
+      "family": "logit",
+      "threshold": 1e-06,
+      "arrival_different_count": 79,
+      "reached32": 576,
+      "reached64": 576,
+      "max_time_difference_if_both": 5
+    },
+    {
+      "organism": 3,
+      "family": "logit",
+      "threshold": 0.001,
+      "arrival_different_count": 0,
+      "reached32": 408,
+      "reached64": 408,
+      "max_time_difference_if_both": 0
+    },
+    {
+      "organism": 3,
+      "family": "logit",
+      "threshold": 0.1,
+      "arrival_different_count": 0,
+      "reached32": 184,
+      "reached64": 184,
+      "max_time_difference_if_both": 0
+    }
+  ],
+  "actual_float32_logits_outside_cone_max_abs": 0.0
+}

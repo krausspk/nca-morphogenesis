@@ -1,0 +1,16 @@
+{
+  "parent": "42_4D_F_Morphogenesis",
+  "source_sha256": {
+    "model.py": "4e0dceed1916aae8d3aa5d821d738e52888a327961858d0eea72c212ed5e8c1f",
+    "engine.py": "f985ba2e61c74fc78c73308329ed41771b41cdd2968538903b097a75d865201f",
+    "train.py": "b094d7a18557c0a6dfe313b140b84a8f5ed0bdc76960599fcf26ef0c20fe0952",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "changes": [
+    "State dimension4 to2 with dependent input/output/readout dimensions and Trainer buffer",
+    "Organizer +2 on both existing state components; no extra marker channel",
+    "New independent weight/training/validation/test seeds"
+  ],
+  "unchanged": "Grid24, hidden width64, local rule, frozen orientations, target, training loss, optimizer, budgets and validation/test schedule"
+}

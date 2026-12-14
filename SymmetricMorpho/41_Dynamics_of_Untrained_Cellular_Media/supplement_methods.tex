@@ -1,0 +1,93 @@
+% BEGIN TASK41 SUPPLEMENTARY METHODS
+\subsection{Dynamics of untrained cellular media}
+\label{sec:untrained_media_methods}
+
+To distinguish properties of the original architecture from those of the
+selected trained model, we initialized 16 independent untrained models
+using the unchanged original constructor and weight seeds 410100--410115.
+This retains the original initialization of every linear layer, including
+biases and readout: the final update weights are Gaussian with SD 0.02,
+their biases are zero, and the readout bias is $-1$. Initialization is
+performed in the original float32 precision before parameters are
+promoted to float64. No optimization is performed. The trained reference
+is the same F-R1 checkpoint at step 2500 used throughout the paper.
+The separately archived initial R1 weights, exactly reproduced using
+their original seed 205700, provide an additional single-model reference;
+they do not replace any of the 16 independent models.
+
+Four independent standardized Gaussian fields (seeds 410200--410203)
+are reused identically across all models. Conditions A and B have
+component SD 0.05, with B alone receiving the original organizer at
+$(\mathrm{row},\mathrm{column})=(0,0)$; C and D scale the same fields
+to SD 0.5 and 2, respectively, without an organizer. The organizer adds
+2 to the first four state components once, with no later forcing.
+There is no selection by initial phenotype. All 256 primary untrained
+trajectories, 16 trained trajectories, and 16 historical-initialization
+trajectories evolve for 4096 synchronous updates at fixed zero polarity
+in float64. Batched evaluation wraps the original update directly;
+pre-run comparisons with separate direct calls are bitwise identical
+for all 18 models. A prospective plan fixes seeds, metrics, thresholds,
+and selection before starting the cohort.
+
+At every update we measure outgoing activity
+$A(t)=\|\mathcal{G}(H(t))-H(t)\|_2/96$, its maximum absolute
+component, and spatial heterogeneity
+\begin{equation}
+ V_{\mathrm{space}}(t)=\frac{1}{ND}\sum_i
+       \|h_i(t)-\overline h_{\mathrm{space}}(t)\|_2^2.
+\end{equation}
+This spatial variance is distinct from the between-organism dispersion
+in main Figure~5. Horizontal and vertical neighbor correlations pool
+the per-channel spatially centered covariances and divide by
+$V_{\mathrm{space}}$; they are undefined when this variance is at most
+$10^{-24}$. Mean squared neighbor differences remain defined and are
+also archived. The paired A/B response uses both global RMS and
+cellwise Euclidean distances. Reproducibility uses all six pairwise
+RMS distances among the four endpoint fields per model and condition,
+in absolute coordinates without translation optimization. The complete
+per-model values, including neighbor diagnostics, are retained with the
+data. Own original readouts are displayed only as additional projections;
+their meanings are not assumed equivalent across untrained and trained
+models. Exact F counts require the complete fixed-coordinate target
+mask, using the same positive-logit rule in every model.
+
+Full fields are stored at $t=0,4,16,64,256,1024,4096$ and at every
+time from 4065 through 4096. An additional single outgoing update at
+4096 supplies the endpoint residual. Numerical stationarity requires
+RMS $\leq10^{-10}$ and maximum component $\leq10^{-8}$ for all
+32 final-window steps. Four field replicates are averaged within each
+untrained model before computing the median and 10--90\% quantiles
+across the 16 weight initializations. The trained reference's four
+fields are shown separately; dotted curves summarize the four fields
+of the historical R1 initialization. Neither reference provides an
+ensemble of independently trained models.
+
+The representative untrained model in Figure~S23 is chosen by joint
+median proximity of its field-mean final activity and variance in
+condition B: squared rank distances from the two median ranks are
+summed, with model ID breaking ties. The representative field is
+closest to its model's mean endpoint activity and variance in squared
+log-distance, using floors $10^{-16}$ and $10^{-24}$ only for this
+selection. A different stationarity-class example would be added if
+present; none occurs among the untrained models. Maps retain the same
+coordinates and common scales. Exact zeros are white in logarithmic
+maps; positive values below the stated scale are saturated at its lower
+color. In activity and variance traces, filled downward endpoint markers
+denote zero and open markers positive values below the display floor.
+
+None of the 256 untrained trajectories, or the 16 historical R1-initial
+trajectories, meets the stationarity criterion by 4096 updates. All four
+trained standard-organizer fields form an exact F; no untrained
+trajectory attains that complete fixed-coordinate mask in the recorded
+window. The trained reference has 15 stationary endpoints out of its
+16 trajectories; one moderate-noise case remains active. Thus spatial
+heterogeneity and a spreading organizer response can occur without
+training, while the tested untrained initializations do not reproduce
+the trained standard F-forming behavior. These are finite observations
+of one architecture and one trained reference, not a general causal
+estimate of training effects. Stationarity is not a local-stability
+proof, and continued activity does not identify chaos or a limit cycle.
+No additional spectra, PCA, or basin analyses are performed.
+\clearpage
+% END TASK41 SUPPLEMENTARY METHODS
+

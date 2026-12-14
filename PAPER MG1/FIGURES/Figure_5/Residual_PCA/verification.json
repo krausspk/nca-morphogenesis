@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "K": 8,
+  "T": 14,
+  "pairwise_variance_identity_verified": true,
+  "global_residual_PCA_verified": true,
+  "original_PCA_preserved": true,
+  "manuscript_assets_unchanged": true,
+  "exact_zeros": 0,
+  "pdfs": {
+    "Original_PCA": {
+      "sha256": "9c4012fb470668eeb94ea56066d415edbfc2518ddf4424d69b0a2d41f06033fd",
+      "vector_only": true
+    },
+    "Residual_PCA": {
+      "sha256": "0e6341da4d6e73679b4669d5e842ac7c53c8f5ed0ed69098f0a964491f5730fa",
+      "vector_only": true
+    },
+    "Individuality_V": {
+      "sha256": "218df7eb76de1ccf204333dcf3afe869cf32b2ee3c5e59c3f9d7d857481ab3c0",
+      "vector_only": true
+    }
+  },
+  "new_simulations": false
+}

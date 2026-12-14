@@ -1,0 +1,26 @@
+{
+  "R1": {
+    "continue_to4000": true,
+    "qualifying_updates": [
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "rule": "Same checkpoint <=2000 has formed48 at0>=8 and at5>=1; resource gate only.",
+    "no_scientific_success_claim": true,
+    "train_from_end_state": true
+  },
+  "R2": {
+    "continue_to4000": true,
+    "qualifying_updates": [
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "rule": "Same checkpoint <=2000 has formed48 at0>=8 and at5>=1; resource gate only.",
+    "no_scientific_success_claim": true,
+    "train_from_end_state": true
+  }
+}

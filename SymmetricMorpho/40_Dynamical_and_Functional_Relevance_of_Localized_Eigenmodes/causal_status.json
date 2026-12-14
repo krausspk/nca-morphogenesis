@@ -1,0 +1,9 @@
+{
+  "stage": "causal",
+  "status": "complete",
+  "time_unix": 1796058432.7613773,
+  "seconds": 17.52743911743164,
+  "cases": 4,
+  "arms": 40,
+  "horizon": 2048
+}

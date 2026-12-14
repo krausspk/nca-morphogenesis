@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "verification_code_sha256": "bc37533e51e72d3556ec9dd2f65e1d4cca07cd13cecbecc0bc1541b04a13f1b4",
+  "stages": [
+    {
+      "stage": "primary_256",
+      "local_FROZEN_error": 4.62061587658269e-07,
+      "local_REPLAY_error": 4.62061587658269e-07,
+      "full_stored_adjacent_step_error": 4.4530185672186917e-07,
+      "endpoint_full_error": 4.801535911092003e-07,
+      "readout_error": 3.401766957011887e-06,
+      "packed_masks_all_times_checked": true
+    },
+    {
+      "stage": "precision64_256",
+      "local_FROZEN_error": 4.440892098500626e-16,
+      "local_REPLAY_error": 4.440892098500626e-16,
+      "full_stored_adjacent_step_error": 8.881784197001252e-16,
+      "endpoint_full_error": 8.881784197001252e-16,
+      "readout_error": 7.105427357601002e-15,
+      "packed_masks_all_times_checked": true
+    },
+    {
+      "stage": "primary_1024",
+      "local_FROZEN_error": 4.140070091196435e-07,
+      "local_REPLAY_error": 4.140070091196435e-07,
+      "full_stored_adjacent_step_error": 4.29403782753468e-07,
+      "endpoint_full_error": 4.2937703481626954e-07,
+      "readout_error": 3.1151738006940377e-06,
+      "packed_masks_all_times_checked": true
+    },
+    {
+      "stage": "precision64_1024",
+      "local_FROZEN_error": 4.440892098500626e-16,
+      "local_REPLAY_error": 4.440892098500626e-16,
+      "full_stored_adjacent_step_error": 8.881784197001252e-16,
+      "endpoint_full_error": 8.881784197001252e-16,
+      "readout_error": 7.105427357601002e-15,
+      "packed_masks_all_times_checked": true
+    }
+  ],
+  "source_hashes_pass": true,
+  "Task31_late_states_exact": true,
+  "Task30_directions_byte_identical": true,
+  "initial_pulse_modes_exact": true,
+  "selected_extension_rule_exact": true,
+  "all_mask_bits_and_target_errors_checked": true,
+  "whole_tissue_norms_checked": true,
+  "analytic_Jacobian_max_error32": 1.1138925604115002e-07,
+  "analytic_Jacobian_max_error64": 3.3306690738754696e-16,
+  "root_residual_numpy_max": 7.341986453467487e-13,
+  "tables_and_normalization_checked": true,
+  "no_new_rollouts": true,
+  "no_training": true,
+  "immediate_O_max_abs": 1.9073486328125e-06,
+  "immediate_P_expected_error_max": 1.1605865506969515e-06
+}

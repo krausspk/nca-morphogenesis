@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "source_hashes_unchanged": true,
+  "original_9216_eigenvalues_each": true,
+  "Fourier_symbols_independently_verified": true,
+  "PCA_projection_and_variance_verified": true,
+  "sparse_float64_mask_timing_preserved": true,
+  "trial_checks": {
+    "W": {
+      "trials": 42,
+      "all_returned": true,
+      "latest_confirmation": 384
+    },
+    "F0": {
+      "trials": 30,
+      "all_returned": true,
+      "latest_confirmation": 1515
+    }
+  },
+  "pdfs": {
+    "Fig_5.pdf": {
+      "sha256": "8d55c42b51c66f7d5b707d7b598102a9cae61d31aca8c3e42029b11575ed93bf",
+      "vector_only": true
+    },
+    "Fig_S11.pdf": {
+      "sha256": "983ba560207e69b21c34cdeeb0803c1ff95121fdbd1ef0216a29a49fe312bcd9",
+      "vector_only": true
+    },
+    "Fig_S12.pdf": {
+      "sha256": "40d9a3fa7ece82ca7e5e6220105f98cd3853533f1f3df4326df1ddfc28c9165d",
+      "vector_only": true
+    },
+    "Fig_S13.pdf": {
+      "sha256": "d845979940c518bb957337ba1546c7d04e177bfb03b849ef1a3040ef8bbe6983",
+      "vector_only": true
+    },
+    "Fig_S14.pdf": {
+      "sha256": "739468e10293391de4c53196879c775adb83f537eeefb99ed2022bc37227f5fb",
+      "vector_only": true
+    }
+  },
+  "new_simulations": false
+}

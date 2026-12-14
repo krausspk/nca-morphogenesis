@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "source_and_unchanged_files": true,
+    "byteidentical_initial_weights_and_new_adam": true,
+    "fair_400_and_800_actual_updates_optimizer_rng_hashes": true,
+    "recomputed_strict_metrics_paired_inputs_and_continuation": 18,
+    "audit_staged_long_gate_and_full_budget": true
+  },
+  "source_sha256": "ac67e37f662868b4f3e924b3d1d9b5b651b1fbd5896f07a788b6f05f456b6510",
+  "tests": 18,
+  "library_versions": {
+    "torch": "2.8.0+cpu",
+    "numpy": "1.23.5"
+  }
+}

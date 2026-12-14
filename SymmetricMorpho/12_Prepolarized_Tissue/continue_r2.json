@@ -1,0 +1,12 @@
+{
+  "continue": true,
+  "next_end": 4000,
+  "evidence": {
+    "early_exact_at_1200": 64,
+    "early_samples": 64,
+    "per_phi_exact_at_1200": [16,16,16,16],
+    "soft_iou_1200": 0.99852,
+    "early_exact_at_1500": 58
+  },
+  "reason": "The independently initialized second pilot learned all prescribed orientations, attaining 64/64 continuously exact early trajectories at 1200. Its fluctuations at 1500 leave the preservation outcome unresolved. Resume its saved optimizer and RNG state to 4000 using the same mixed-polarity training and the same validation rule."
+}

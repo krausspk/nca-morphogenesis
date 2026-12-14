@@ -1,0 +1,7 @@
+{
+  "source_sha256": "abafe5c199996f5a7d5566732eb3d957cfc3d49827c76a34e13808df8722acb7",
+  "weights_sha256": "3acdf5e99473a621acc9cf2980074cb9aa33d75f24853794c0c93e4107b98f36",
+  "optimizer_step": 0,
+  "fresh_adam_not_task18": true,
+  "optimizer_moments_zero": true
+}

@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "d181614efb20a0d98c83c1df55601e0e4c1e426aa7cf438b64127aeb67db4789",
+  "max_rollouts": 192,
+  "max_time": 128
+}

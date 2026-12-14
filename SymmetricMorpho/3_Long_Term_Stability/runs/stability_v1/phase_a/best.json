@@ -1,0 +1,68 @@
+{
+  "samples": 64,
+  "seed": 33730,
+  "steps": 512,
+  "turns": 0,
+  "first_exact_median": 29.0,
+  "ever_exact": 64,
+  "first_deviation_count": 14,
+  "first_deviation_median": 219.5,
+  "first_deviation_pixel_errors_mean": 1.0,
+  "mean_soft_iou_all": 0.9574627876281738,
+  "times": {
+    "32": {
+      "exact": 64,
+      "stable_since_32": 64,
+      "mean_errors": 0.0,
+      "mean_soft_iou": 0.9971201419830322
+    },
+    "48": {
+      "exact": 64,
+      "stable_since_32": 64,
+      "mean_errors": 0.0,
+      "mean_soft_iou": 0.9996910691261292
+    },
+    "64": {
+      "exact": 64,
+      "stable_since_32": 64,
+      "mean_errors": 0.0,
+      "mean_soft_iou": 0.9995944499969482
+    },
+    "96": {
+      "exact": 64,
+      "stable_since_32": 64,
+      "mean_errors": 0.0,
+      "mean_soft_iou": 0.999451756477356
+    },
+    "128": {
+      "exact": 64,
+      "stable_since_32": 64,
+      "mean_errors": 0.0,
+      "mean_soft_iou": 0.9993936419487
+    },
+    "256": {
+      "exact": 58,
+      "stable_since_32": 55,
+      "mean_errors": 0.09375,
+      "mean_soft_iou": 0.9919942617416382
+    },
+    "384": {
+      "exact": 55,
+      "stable_since_32": 51,
+      "mean_errors": 0.15625,
+      "mean_soft_iou": 0.98734450340271
+    },
+    "512": {
+      "exact": 55,
+      "stable_since_32": 50,
+      "mean_errors": 0.171875,
+      "mean_soft_iou": 0.9875160455703735
+    }
+  },
+  "update": 1800,
+  "horizon": 128,
+  "stage_update": 900,
+  "loss": 0.00010599491361062974,
+  "grad_norm": 0.008254429325461388,
+  "seconds": 151.73
+}

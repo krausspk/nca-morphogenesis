@@ -1,0 +1,493 @@
+{
+  "ids": [
+    "r0000",
+    "r0128",
+    "r0373",
+    "r0151",
+    "r0390",
+    "r0074",
+    "r0076",
+    "r0088"
+  ],
+  "screen_classes": [
+    "C001",
+    "C000",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007"
+  ],
+  "rule": "first ID per class; W/F reserved, thenfrequency; one perclass forreadability; all from confirmed subset",
+  "trajectory_dtype": "float64 independentreplay, same exactstart, horizon10000",
+  "frequency_dtype": "screen float32, all1120; no extrapolation of purposive confirmation frequencies",
+  "point_metadata": [
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0000",
+      "class_id": "C001",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0128",
+      "class_id": "C000",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0373",
+      "class_id": "C002",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0151",
+      "class_id": "C003",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0390",
+      "class_id": "C004",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0074",
+      "class_id": "C005",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0076",
+      "class_id": "C006",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 0,
+      "kind": "start"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 1,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 4,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 16,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 64,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 256,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 1024,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 4096,
+      "kind": "trajectory"
+    },
+    {
+      "run": "r0088",
+      "class_id": "C007",
+      "time": 10000,
+      "kind": "endpoint"
+    },
+    {
+      "run": "W_reference",
+      "class_id": "Wref",
+      "time": null,
+      "kind": "reference"
+    },
+    {
+      "run": "F0_reference",
+      "class_id": "Fref",
+      "time": null,
+      "kind": "reference"
+    }
+  ],
+  "MDS_performed": true,
+  "MDS_runs": [
+    {
+      "seed": 3801,
+      "iterations": 500,
+      "normalized_stress": 0.2561954848978297,
+      "distance_spearman": 0.849541991667693
+    },
+    {
+      "seed": 3802,
+      "iterations": 500,
+      "normalized_stress": 0.2527809882949602,
+      "distance_spearman": 0.8569907427648458
+    }
+  ],
+  "MDS_selected_seed": 3802,
+  "PCA3_explained": [
+    0.29468949661379984,
+    0.12696157678423695,
+    0.09283914105442675
+  ],
+  "figure_data_sha256": "174587744e7ffd8a464458fade12953bea576f35838dc3aaad69589847398ba4"
+}

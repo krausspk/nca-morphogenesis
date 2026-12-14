@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "NPZ_CRC_archives": 52,
+  "figure_pages": [
+    {
+      "name": "Fig39_A_local_PCA.pdf",
+      "width_mm": 179.99999491373697,
+      "height_mm": 62.999998219807935,
+      "png_size": [
+        2551,
+        892
+      ]
+    },
+    {
+      "name": "Fig39_A_trajectories.pdf",
+      "width_mm": 179.99999491373697,
+      "height_mm": 221.99999372694228,
+      "png_size": [
+        2551,
+        3146
+      ]
+    },
+    {
+      "name": "Fig39_B_parameter_maps.pdf",
+      "width_mm": 179.99999491373697,
+      "height_mm": 122.99999652438694,
+      "png_size": [
+        2551,
+        1743
+      ]
+    }
+  ],
+  "all_Python_AST_valid": true
+}

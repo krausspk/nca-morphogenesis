@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "basis_sha256": "8a89a77e1ab523aacb755dbc43e0233eb1809d2099a6076a0d70478ebe5ffe69",
+  "plan_sha256": "e0ba1037701ff6a860ac616aba6b96a026b22958988f64c0ec862289e6d8baec",
+  "source_hashes": {
+    "model.py": "e252b5c6f197e5d5ad85c088799d9f36b01e0074b39a5988a146a396ef0fa2a5",
+    "protocol.py": "7be990d6a750095cd7024882425413d066295eaddc8b35bd8c631fdea22925ad",
+    "targets.py": "9955d4a1f80c05c8483bf2ae692ddd752965b103843f3f939e3ed3f1dd5595e8"
+  },
+  "basis_h_reconstruction_max_abs": 2.6645352591003757e-15,
+  "basis_logit_reconstruction_max_abs": 2.468329123317403e-07,
+  "w_b_match_checkpoint": true,
+  "geometry_all576_seed_positions": true,
+  "orthogonal_projection_conditions_passed": true,
+  "epsilon": 0.374654125244112,
+  "torch": "2.5.1+cu118",
+  "cuda_visible_devices": "GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4"
+}

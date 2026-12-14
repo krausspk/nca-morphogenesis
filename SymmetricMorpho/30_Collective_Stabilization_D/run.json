@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "plan_sha256": "ac22ca091f22b10f8e7a464fbf9a88869b50c7f0aa1d93dd61edc67ed0203d17",
+  "device": "cpu",
+  "torch": "2.5.1+cu118",
+  "threads": 2,
+  "restart_authorization_sha256": "9cbf3ec3be9d059569bc243ad847dbc73eac72fcb5ad533ef634c077c091c8be",
+  "completed_attempt": 2,
+  "experiment_code_sha256": "3ed191cfed38e6122922d7e7c2b411c300f3c647742f362a910b7e6c7508b78a",
+  "full_controls": 8,
+  "full_pulses": 96,
+  "replay_pulses": 96,
+  "redundant_replay_control_validation": 8,
+  "new_frozen": 0,
+  "max_tau": 64,
+  "elapsed_seconds": 16.01805161102675,
+  "raw_hashes": {
+    "full_trajectories.npz": "48c57c930db5827ba80a9c6ce8ec6995b670600e2a42171426db9b2eecb2a578",
+    "replay_trajectories.npz": "56ba52e033ecc7878468344438bade706268b2cf64166038c5affaab02e7ac75",
+    "frozen_reference.npz": "3a549576312e762ec50cc745fa3f09b1ff9300ea1ac5ebd3172a4096689c6e21"
+  }
+}

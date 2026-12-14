@@ -1,0 +1,75 @@
+{
+  "samples": 256,
+  "steps": 4096,
+  "window": 1024,
+  "seed": 85940,
+  "checkpoint": "runs/formation_v1/control/best.pt",
+  "checkpoint_sha256": "b2cc7d69e91983963ca7c90e44b6cb3b0e2ce3881b82b3c79838d06fb7a68a59",
+  "ever_exact": 256,
+  "median_first": 27.0,
+  "exact_since_formation": 256,
+  "exact_whole_analysis_window": 256,
+  "exact": {
+    "32": 256,
+    "48": 256,
+    "128": 256,
+    "256": 256,
+    "512": 256,
+    "1024": 256,
+    "2048": 256,
+    "4096": 256
+  },
+  "continuous_32": {
+    "48": 256,
+    "128": 256,
+    "256": 256,
+    "512": 256,
+    "1024": 256,
+    "2048": 256,
+    "4096": 256
+  },
+  "angle_cohort": "pixel_exact_entire_window",
+  "background_resultant": 0.9993025064468384,
+  "regions": {
+    "F": {
+      "cells": 20,
+      "positive": 0.65,
+      "negative": 0.0,
+      "starts_with_rotation": 256,
+      "rotating_resolved_fraction": 1.0,
+      "median_rotation_speed": 0.020861318334937096,
+      "bounded_periodic_fraction": 0.15,
+      "period_median": 307.3000183105469
+    },
+    "rim": {
+      "cells": 39,
+      "positive": 0.0,
+      "negative": 0.0,
+      "starts_with_rotation": 0,
+      "rotating_resolved_fraction": null,
+      "median_rotation_speed": null,
+      "bounded_periodic_fraction": 0.38461538461538464,
+      "period_median": 34.52809143066406
+    },
+    "mid": {
+      "cells": 244,
+      "positive": 1.0,
+      "negative": 0.0,
+      "starts_with_rotation": 256,
+      "rotating_resolved_fraction": 1.0,
+      "median_rotation_speed": 0.19059500098228455,
+      "bounded_periodic_fraction": 0.0,
+      "period_median": 33.04301071166992
+    },
+    "far": {
+      "cells": 273,
+      "positive": 1.0,
+      "negative": 0.0,
+      "starts_with_rotation": 256,
+      "rotating_resolved_fraction": 1.0,
+      "median_rotation_speed": 0.19068658351898193,
+      "bounded_periodic_fraction": 0.0,
+      "period_median": 33.04301071166992
+    }
+  }
+}

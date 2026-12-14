@@ -1,0 +1,43 @@
+{
+  "samples": 64,
+  "seed": 85730,
+  "mode": "fixed",
+  "global_turns": 0,
+  "stochastic": false,
+  "seeded": true,
+  "steps": 48,
+  "ever_exact": 64,
+  "median_first_exact": 31.0,
+  "mean_soft_iou_32_48": 0.9999064207077026,
+  "exact_rotations_48": [
+    64,
+    0,
+    0,
+    0
+  ],
+  "unique_seed_positions": 63,
+  "exact_seed_positions_48": 63,
+  "times": {
+    "32": {
+      "exact": 64,
+      "exact_fixed_pose_since_32": 64,
+      "median_errors": 0.0,
+      "soft_iou": 0.9997302889823914
+    },
+    "48": {
+      "exact": 64,
+      "exact_fixed_pose_since_32": 64,
+      "median_errors": 0.0,
+      "soft_iou": 0.9999197125434875
+    }
+  },
+  "loss_morph": 5.302275894791819e-06,
+  "loss_angle": 0.13342103362083435,
+  "loss_angle_global": 0.21569623053073883,
+  "loss_total": 0.00013872332056052983,
+  "angle_rms_scope": 0.07305368809877687,
+  "angle_rms_global": 0.09288621652984663,
+  "grad_norm": 0.0003030233783647418,
+  "update": 5600,
+  "seconds": 198.86
+}

@@ -1,0 +1,24 @@
+{
+  "90": {
+    "branches": 4608,
+    "loss_short": 8,
+    "loss_long": 8,
+    "recovery_short": 1,
+    "recovery_long": 1,
+    "end_exact_short": 4601,
+    "end_exact_long": 4601,
+    "last_first_error": 95,
+    "last_first_recovery": 25
+  },
+  "180": {
+    "branches": 4608,
+    "loss_short": 29,
+    "loss_long": 29,
+    "recovery_short": 15,
+    "recovery_long": 15,
+    "end_exact_short": 4594,
+    "end_exact_long": 4594,
+    "last_first_error": 25,
+    "last_first_recovery": 25
+  }
+}

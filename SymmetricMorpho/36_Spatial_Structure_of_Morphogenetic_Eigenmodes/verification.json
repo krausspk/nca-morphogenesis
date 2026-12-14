@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "verification_code_sha256": "98c95005b94daa2bea9272e6cf6735d9ef05fafdf0293afa0258b3ff10f6f434",
+  "source_manifests_unchanged_entries": 982,
+  "primary_algebraic": 11,
+  "primary_real_units": 9,
+  "secondary_algebraic": 45,
+  "secondary_real_units": 35,
+  "secondary_complete": true,
+  "max_eigenpair_residual": 1.0010630020552799e-13,
+  "max_dense_match_error": 1.9273471707492718e-13,
+  "max_projection_identity_error": 3.1086244689504383e-15,
+  "max_Neff_recompute_error": 3.552713678800501e-15,
+  "unit_projector_recompute_max_abs": 0.0,
+  "periodic_distances_BFS_checked": true,
+  "region_counts": [
+    20,
+    39,
+    517
+  ],
+  "W_envelopes_uniform": true,
+  "all513_update_masks_checked": 4617,
+  "demonstrations": [
+    {
+      "unit": "U00",
+      "trials": 2,
+      "reuse": true,
+      "dual_error": 2.9976021664879227e-15,
+      "invariance": 9.998826126740824e-14
+    },
+    {
+      "unit": "U01",
+      "trials": 2,
+      "reuse": false,
+      "dual_error": 2.1094237467877974e-15,
+      "invariance": 1.211566201311392e-13
+    },
+    {
+      "unit": "U02",
+      "trials": 2,
+      "reuse": false,
+      "dual_error": 4.440892098500626e-16,
+      "invariance": 2.269002400222741e-14
+    }
+  ],
+  "original_model_unchanged": true,
+  "no_dense_recalculation": true,
+  "complete_deliverable_primary_arrays": true,
+  "final_deliverables_checked": true,
+  "figure_files_checked": 27
+}

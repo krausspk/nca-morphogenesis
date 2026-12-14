@@ -1,0 +1,146 @@
+{
+  "patch_sensitive_90": {
+    "n": 32,
+    "affected": 0,
+    "site_counts": [
+      0
+    ],
+    "end_exact": 32,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "patch_sensitive_180": {
+    "n": 32,
+    "affected": 32,
+    "site_counts": [
+      32
+    ],
+    "end_exact": 0,
+    "recovered": 0,
+    "max_error": 3,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "patch_robust_90": {
+    "n": 32,
+    "affected": 0,
+    "site_counts": [
+      0
+    ],
+    "end_exact": 32,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "patch_robust_180": {
+    "n": 32,
+    "affected": 0,
+    "site_counts": [
+      0
+    ],
+    "end_exact": 32,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "patch_far_90": {
+    "n": 32,
+    "affected": 0,
+    "site_counts": [
+      0
+    ],
+    "end_exact": 32,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "patch_far_180": {
+    "n": 32,
+    "affected": 0,
+    "site_counts": [
+      0
+    ],
+    "end_exact": 32,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 0.0,
+    "max_logit_change_at_pulse": 0.0
+  },
+  "hidden_random_1": {
+    "n": 224,
+    "affected": 0,
+    "site_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_exact": 224,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 2.129180481924564e-08,
+    "max_logit_change_at_pulse": 2.86102294921875e-06
+  },
+  "hidden_random_4": {
+    "n": 224,
+    "affected": 0,
+    "site_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_exact": 224,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 8.516721927698256e-08,
+    "max_logit_change_at_pulse": 2.86102294921875e-06
+  },
+  "hidden_pca_1": {
+    "n": 224,
+    "affected": 0,
+    "site_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_exact": 224,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 1.2343018773730563e-08,
+    "max_logit_change_at_pulse": 2.86102294921875e-06
+  },
+  "hidden_pca_4": {
+    "n": 224,
+    "affected": 0,
+    "site_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_exact": 224,
+    "recovered": 0,
+    "max_error": 0,
+    "max_w_dot_delta": 4.937207509492225e-08,
+    "max_logit_change_at_pulse": 2.86102294921875e-06
+  }
+}

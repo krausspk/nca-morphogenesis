@@ -1,0 +1,74 @@
+{
+  "output": "runs/stability_v1",
+  "device": "cuda",
+  "source": "control.pt",
+  "capture": true,
+  "validation": 64,
+  "test_samples": 256,
+  "validate_every": 100,
+  "batch": 8,
+  "smoke": false,
+  "source_sha256": "534574bebb9b2b1649a6141e4492973ed5c43c5f73a0fbb593ea60855cd2e9c7",
+  "phase_a": [
+    [
+      64,
+      400,
+      0.0002
+    ],
+    [
+      96,
+      500,
+      0.0002
+    ],
+    [
+      128,
+      900,
+      0.00012
+    ]
+  ],
+  "phase_b": [
+    [
+      128,
+      1500,
+      0.0001
+    ]
+  ],
+  "seed_times": [
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "pool_times": [
+    1,
+    8,
+    16,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "pool_ages": [
+    48,
+    64,
+    96,
+    128,
+    192,
+    256
+  ],
+  "phase_seeds": [
+    33720,
+    33721
+  ],
+  "pool_seed": 33722,
+  "validation_seed": 33730,
+  "test_seed": 33740,
+  "threshold": 0.9,
+  "torch": "2.5.1+cu118"
+}

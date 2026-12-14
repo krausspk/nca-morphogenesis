@@ -1,0 +1,31 @@
+{
+  "completed": true,
+  "checks": [
+    {
+      "id": "r0368",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    },
+    {
+      "id": "r0563",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    },
+    {
+      "id": "r0625",
+      "max_scalar_error": 0.0,
+      "Hamming_every_state_exact": true,
+      "final_state_bitwise": true
+    }
+  ],
+  "pca_sha256": "ddcab6517563e4909fd217b9898f29e8646320dd29d6d9bf8626b11aa9aa8e05",
+  "code_sha256": "c9b80cb75d67c38b03ee11b9483864b6462b87770ba2c4ee0f89432712dfe5cc",
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566891085824,
+    "output_bytes": 278883786,
+    "inodes_free": 98303366
+  }
+}

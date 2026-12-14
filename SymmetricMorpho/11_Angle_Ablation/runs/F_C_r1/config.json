@@ -1,0 +1,22 @@
+{
+  "variant": "C",
+  "replica": 0,
+  "train_seed": 115720,
+  "data_seed": 1115720,
+  "angle_seed": 2115720,
+  "lr": 0.001,
+  "batch": 8,
+  "supervision": [
+    32,
+    36,
+    40,
+    44,
+    48
+  ],
+  "validation_seed": 115730,
+  "pilot_validation_seed": 115731,
+  "capture": true,
+  "device": "cuda",
+  "torch": "2.5.1+cu118",
+  "max_updates": 6000
+}

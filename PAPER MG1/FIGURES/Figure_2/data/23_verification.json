@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "individual_metric_checks": 2304,
+  "aggregate_rows": 720,
+  "all_16_probe_predictions_reproduced": true,
+  "all_standardization_train_only": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "short_rollouts": 96,
+  "max_new_time": 24,
+  "historical_cohort_bitwise": true,
+  "no_extra_training_or_rollouts_for_verification": true
+}

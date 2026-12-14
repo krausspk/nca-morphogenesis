@@ -1,0 +1,18 @@
+[
+  {
+    "t": 10000,
+    "formed": 64,
+    "failed": 0,
+    "intact": 64,
+    "unformed": 0,
+    "elapsed_seconds": 18.204010655987076
+  },
+  {
+    "t": 100000,
+    "formed": 64,
+    "failed": 0,
+    "intact": 64,
+    "unformed": 0,
+    "elapsed_seconds": 152.9058726329822
+  }
+]

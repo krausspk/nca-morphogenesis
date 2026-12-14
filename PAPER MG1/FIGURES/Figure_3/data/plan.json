@@ -1,0 +1,31 @@
+{
+  "checkpoint":"20_Frozen_Robustness_From_Scratch/runs/R1/best.pt",
+  "sha256":"09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "variant":"B",
+  "phi_degrees":0,
+  "cohorts":[
+    {"sigma_degrees":0,"n":128,"data_seed_base":241000,"z_seed_base":242000},
+    {"sigma_degrees":10,"n":64,"data_seed_base":243000,"z_seed_base":244000}
+  ],
+  "organism_rng":"independent generator per organism: base + zero-based ID",
+  "pose":"fixed zero, no random pose draw",
+  "h_noise_sd":0.05,
+  "seed_marker":2,
+  "marker_channels":[0,1,2,3],
+  "batch_size":16,
+  "times":"all integers 0 through 128 inclusive",
+  "max_rollouts":192,
+  "black":"logit > 0, equality is white",
+  "first_on":"first black sample including t=0; absent=-1",
+  "stable_on":"earliest t such that every sample t..128 is black; absent=-1",
+  "transitions":"count every consecutive black/white change, t=0..128",
+  "first_events":"retain all ties, separately target F and whole grid",
+  "pair_order":"strict <, =, > conditional on both first_on observed; missing count explicit",
+  "background":"all 556 non-target cells, including seed if outside F",
+  "end_horizon":128,
+  "hypothesis":"cell (u=0,v=+1) first becomes black at t=2 and is first in F/whole grid; not assumed true",
+  "training":false,
+  "interventions":false,
+  "stop_after_report":true,
+  "device":"physical GPU1 UUID GPU-36058b18-22bc-3286-d28a-c517d3d9b4d4"
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "original_checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "all100001_times_all64_logs_complete": true,
+  "formation_and_censoring_independently_recomputed": true,
+  "all64_initial_bytes_checked": true,
+  "CUDA_RNG_reproduction": "passed",
+  "verification_code_sha256": "66430758cbb7b4be40adb8887a50983dc1213b3999c853f5de7c5cd73410a94e",
+  "archived_absolute_vs_canonical_h0_exact": true,
+  "independent_numpy_first2_updates_max_abs": 5.098390962743338e-07,
+  "all_checkpoint_readouts_max_abs": 3.855296782262485e-06,
+  "all_checkpoint_masks_and_margins_match_trace": true,
+  "early_windows_intact": true,
+  "no_events": true,
+  "no_failure_aligned_PCA": true,
+  "spatial_drift_checked": true,
+  "no_new_rollouts": true,
+  "independent_unit": "64 initial organisms, not6.4million timepoints"
+}

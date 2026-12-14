@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "distinct_fresh_initializations": true,
+  "all_initial_weights_match_own_constructor_audit": true,
+  "new_h_weights_differ_from_task18": true,
+  "initial_adam_step0_moments0": true,
+  "actual_updates": {
+    "R1": 4000,
+    "R2": 4000
+  },
+  "own_resume_bitwise_verified": true,
+  "shared_validation_inputs": true,
+  "paired_final_inputs": true,
+  "independent_run_selection_fixed_before_test": true,
+  "individual_counts_recomputed": true,
+  "frozen_unused_angle_row_unchanged": true,
+  "checkpoint_hashes": true
+}

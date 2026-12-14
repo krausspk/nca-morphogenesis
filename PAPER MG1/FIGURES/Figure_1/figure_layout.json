@@ -1,0 +1,106 @@
+{
+  "width_mm": 180,
+  "height_mm": 182.03333333333333,
+  "panels": [
+    {
+      "panel": "A",
+      "clip": [
+        13.166666666666666,
+        10.166666666666666,
+        162.83333333333334,
+        173.83333333333334
+      ],
+      "destination": [
+        4.0,
+        27.0,
+        152.0,
+        188.84409799554567
+      ],
+      "scale": 0.9888641425389754
+    },
+    {
+      "panel": "B",
+      "clip": [
+        5.833333333333333,
+        7.833333333333334,
+        334.1666666666667,
+        345.0
+      ],
+      "destination": [
+        160.0,
+        25.0,
+        344.0,
+        213.95025380710658
+      ],
+      "scale": 0.5604060913705583
+    },
+    {
+      "panel": "C",
+      "clip": [
+        137.5,
+        77.5,
+        1002.5,
+        1122.5
+      ],
+      "destination": [
+        352.8468899521531,
+        35.0,
+        505.1531100478469,
+        219.0
+      ],
+      "scale": 0.17607655502392344
+    },
+    {
+      "panel": "D",
+      "times": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "grid": [
+        24,
+        24
+      ],
+      "source": "snapshots_DEF.npz",
+      "coordinates": "original absolute rows/columns; no shifting",
+      "organizer_marker": null
+    },
+    {
+      "panel": "E",
+      "times": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "grid": [
+        24,
+        24
+      ],
+      "source": "snapshots_DEF.npz",
+      "coordinates": "original absolute rows/columns; no shifting",
+      "organizer_marker": "orange outline only at t0"
+    },
+    {
+      "panel": "F",
+      "times": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "grid": [
+        24,
+        24
+      ],
+      "source": "snapshots_DEF.npz",
+      "coordinates": "original absolute rows/columns; no shifting",
+      "organizer_marker": null
+    }
+  ],
+  "vector_only": true
+}

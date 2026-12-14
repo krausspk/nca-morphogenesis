@@ -1,0 +1,5 @@
+{
+  "extension": false,
+  "seed": 105741,
+  "criterion": "Extend every dose and replicate if no zero-dose control maintains an exact figure to 4096 on at least 90% of 64 independent calibration starts."
+}

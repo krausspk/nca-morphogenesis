@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "source_hashes_unchanged": 36,
+  "screen_trials": 1120,
+  "screen_tail_masks_checked": 35840,
+  "all109_canonical_masks_and_frequencies_checked": true,
+  "all28_condition_sizes_and_counts_checked": true,
+  "all48_starts_exact": true,
+  "all48_actual_activity_and_stationarity_windows_checked": true,
+  "selected_masks_absolute_coordinates": true,
+  "selected_affine_readout_masks_exact": true,
+  "activity_samples": 15,
+  "activity_interpolation": false,
+  "screen_exact_F": 0,
+  "screen_F_with_extra": 23,
+  "confirmed_counts": {
+    "W": 8,
+    "stationary_nonwhite": 7,
+    "unresolved": 33
+  },
+  "mask_difference_same_time": 3,
+  "mask_difference_unequal_endtimes": 36,
+  "figures": [
+    {
+      "name": "Fig_7",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "91c6d9b64e74713c347c56224fc799566f584ba91209a7f3828a468f35b551fb"
+    },
+    {
+      "name": "Fig_S17",
+      "pages": 4,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "6fb51783797b718d01c4b3badffabe7895cc8dbe513cc17e72a66b4803ffd84b"
+    },
+    {
+      "name": "Fig_S18",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "d48432c1d8656d89e4004bdfda499711871df84115f5fee4695ea24c9cfe98f6"
+    },
+    {
+      "name": "Fig_S19",
+      "pages": 1,
+      "width_mm": 180,
+      "PNG_dpi": 360,
+      "vector_labels_and_masks": true,
+      "sha256": "039242a1bcdfbd57c68a992d12bdb381d2a72d11f58deace2d9a89bfdac0a126"
+    }
+  ],
+  "documents": {
+    "main.tex": {
+      "existing_bytes_preserved": true,
+      "no_new_oversized_float_or_reference_error": true,
+      "existing_float_warnings_pt": [
+        "18.95483"
+      ]
+    },
+    "suplemental.tex": {
+      "existing_bytes_preserved": true,
+      "no_new_oversized_float_or_reference_error": true,
+      "existing_float_warnings_pt": []
+    }
+  },
+  "new_simulations": 0,
+  "new_training": 0,
+  "script_sha256": {
+    "assemble_documents.py": "f5dd1155997b6e1e65892e8318afd7c31c0b130c870a366eae08a2e40f25dc68",
+    "plot_figures.py": "cea44a4acc410a6f23856507a666948077e365543aa86a7466b2313daeb545fa",
+    "prepare_data.py": "c96f055fccddac400014d2b4ee039d7074630a848cf76414ecc08ebfd797c15c",
+    "publish.py": "3ba2d4330f51bbc9acae73ed1eec06f1a1fd3fabb3573a13ff94cb90ad74da17",
+    "verify_data.py": "f0d6ec20ca7482253fb7f70495fb5cfb76058303bcb979ddc5632ca5e949f8d8"
+  }
+}

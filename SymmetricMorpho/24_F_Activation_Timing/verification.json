@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "pixel_trajectory_checks": 3840,
+  "rollouts": 192,
+  "max_time": 128,
+  "t0_included": true,
+  "black_and_watch_logits_consistent": true,
+  "independent_background_count_checks": true,
+  "per_pixel_summary_checked": true,
+  "pair_counts_sum_to_denominator": true,
+  "no_new_rollouts": true,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc"
+}

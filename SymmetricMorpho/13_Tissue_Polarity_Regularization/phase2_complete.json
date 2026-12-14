@@ -1,0 +1,25 @@
+{
+  "tests": {
+    "K": {
+      "continuous": 64,
+      "formed48": 64,
+      "samples": 64
+    },
+    "M": {
+      "continuous": 64,
+      "formed48": 64,
+      "samples": 64
+    },
+    "A": {
+      "continuous": 64,
+      "formed48": 64,
+      "samples": 64
+    },
+    "MA": {
+      "continuous": 62,
+      "formed48": 64,
+      "samples": 64
+    }
+  },
+  "next_step": "Review stability, background movement and training trends before any optional extension or large tests."
+}

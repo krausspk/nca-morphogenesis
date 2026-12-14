@@ -1,0 +1,91 @@
+{
+  "output": "runs/observation",
+  "device": "cuda",
+  "samples": 256,
+  "batch": 8,
+  "examples": 2,
+  "steps": 4096,
+  "early": 256,
+  "mature": 1024,
+  "capture": true,
+  "checkpoint_sha256": "b2cc7d69e91983963ca7c90e44b6cb3b0e2ce3881b82b3c79838d06fb7a68a59",
+  "seed": 95740,
+  "torch": "2.5.1+cu118",
+  "regions": [
+    "F",
+    "Rand",
+    "Umgebung",
+    "Fern"
+  ],
+  "lines": [
+    "Oberer Balken",
+    "Mittlerer Balken",
+    "Schaft",
+    "Rand",
+    "Fernreihe"
+  ],
+  "activity": [
+    "variability",
+    "parallel_var",
+    "orthogonal_var",
+    "step",
+    "parallel_step",
+    "orthogonal_step",
+    "norm",
+    "drift",
+    "logit_mean",
+    "logit_sd",
+    "sigmoid_sd"
+  ],
+  "spectral_metrics": [
+    "detrended_sd",
+    "frequency",
+    "peak_fraction",
+    "bandwidth",
+    "harmonic2",
+    "harmonic3",
+    "background_frequency_fraction",
+    "active",
+    "resolved"
+  ],
+  "lags": [
+    1,
+    4,
+    8,
+    16,
+    24,
+    32,
+    38,
+    40,
+    43,
+    48,
+    64,
+    96,
+    128,
+    256,
+    512
+  ],
+  "coupling_lags": [
+    -38,
+    -16,
+    -8,
+    0,
+    8,
+    16,
+    38
+  ],
+  "recurrence_lags": [
+    8,
+    24,
+    38,
+    40,
+    43,
+    48,
+    64,
+    128,
+    256,
+    512
+  ],
+  "spectral_floor": 1e-05,
+  "nfft": 4096
+}

@@ -1,0 +1,12 @@
+{
+  "arms": [
+    "K",
+    "M",
+    "MA"
+  ],
+  "excluded_regularized": [
+    "A"
+  ],
+  "selection_fixed_before_long": true,
+  "reason": "Morphology is a hard gate, then choose greatest background calming; all three 512 results remain reported."
+}

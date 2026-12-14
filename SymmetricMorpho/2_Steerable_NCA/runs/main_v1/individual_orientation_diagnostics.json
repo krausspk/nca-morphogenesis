@@ -1,0 +1,449 @@
+{
+  "individual_transfer": {
+    "0": {
+      "angle_histogram_30_degree_bins": [
+        12280,
+        12325,
+        12258,
+        12099,
+        12359,
+        12244,
+        12351,
+        12268,
+        12315,
+        12297,
+        12242,
+        12418
+      ],
+      "largest_coherent_component_mean_fraction": 0.015204535590277778,
+      "largest_coherent_component_median_fraction": 0.013888888888888888,
+      "mean_best_ink_fraction": 0.0,
+      "mean_second_exclusive_ink_fraction": 0.0,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "16": {
+      "angle_histogram_30_degree_bins": [
+        12121,
+        12523,
+        12160,
+        12366,
+        12263,
+        12242,
+        12373,
+        12132,
+        12475,
+        12295,
+        12260,
+        12246
+      ],
+      "largest_coherent_component_mean_fraction": 0.015679253472222224,
+      "largest_coherent_component_median_fraction": 0.015625,
+      "mean_best_ink_fraction": 0.3130580484867096,
+      "mean_second_exclusive_ink_fraction": 0.2440492808818817,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "32": {
+      "angle_histogram_30_degree_bins": [
+        12433,
+        12200,
+        12261,
+        12390,
+        12305,
+        12204,
+        12078,
+        12439,
+        12273,
+        12352,
+        12186,
+        12335
+      ],
+      "largest_coherent_component_mean_fraction": 0.018358018663194448,
+      "largest_coherent_component_median_fraction": 0.017361111111111112,
+      "mean_best_ink_fraction": 0.4192708134651184,
+      "mean_second_exclusive_ink_fraction": 0.3192959725856781,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 4
+    },
+    "48": {
+      "angle_histogram_30_degree_bins": [
+        12144,
+        12444,
+        12208,
+        12297,
+        12322,
+        12317,
+        12300,
+        12326,
+        12325,
+        12155,
+        12372,
+        12246
+      ],
+      "largest_coherent_component_mean_fraction": 0.017571343315972224,
+      "largest_coherent_component_median_fraction": 0.017361111111111112,
+      "mean_best_ink_fraction": 0.3803943395614624,
+      "mean_second_exclusive_ink_fraction": 0.2758931517601013,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 1
+    },
+    "96": {
+      "angle_histogram_30_degree_bins": [
+        12215,
+        12370,
+        12169,
+        12261,
+        12460,
+        12305,
+        11976,
+        12549,
+        12331,
+        12241,
+        12142,
+        12437
+      ],
+      "largest_coherent_component_mean_fraction": 0.019429524739583336,
+      "largest_coherent_component_median_fraction": 0.017361111111111112,
+      "mean_best_ink_fraction": 0.3493303656578064,
+      "mean_second_exclusive_ink_fraction": 0.24371802806854248,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "128": {
+      "angle_histogram_30_degree_bins": [
+        12230,
+        12537,
+        12148,
+        12054,
+        12441,
+        12252,
+        12092,
+        12571,
+        12338,
+        12138,
+        12311,
+        12344
+      ],
+      "largest_coherent_component_mean_fraction": 0.021742078993055556,
+      "largest_coherent_component_median_fraction": 0.020833333333333332,
+      "mean_best_ink_fraction": 0.3658854365348816,
+      "mean_second_exclusive_ink_fraction": 0.24353528022766113,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 1
+    },
+    "256": {
+      "angle_histogram_30_degree_bins": [
+        11943,
+        12507,
+        12104,
+        12017,
+        12595,
+        12233,
+        12055,
+        12816,
+        12168,
+        12089,
+        12658,
+        12271
+      ],
+      "largest_coherent_component_mean_fraction": 0.022176106770833332,
+      "largest_coherent_component_median_fraction": 0.020833333333333332,
+      "mean_best_ink_fraction": 0.3270089626312256,
+      "mean_second_exclusive_ink_fraction": 0.22789885103702545,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 2
+    }
+  },
+  "individual_sync_test": {
+    "0": {
+      "angle_histogram_30_degree_bins": [
+        12280,
+        12325,
+        12258,
+        12099,
+        12359,
+        12244,
+        12351,
+        12268,
+        12315,
+        12297,
+        12242,
+        12418
+      ],
+      "largest_coherent_component_mean_fraction": 0.015204535590277778,
+      "largest_coherent_component_median_fraction": 0.013888888888888888,
+      "mean_best_ink_fraction": 0.0,
+      "mean_second_exclusive_ink_fraction": 0.0,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "16": {
+      "angle_histogram_30_degree_bins": [
+        12249,
+        12215,
+        12391,
+        12401,
+        12208,
+        12408,
+        12258,
+        12255,
+        12281,
+        12330,
+        12121,
+        12339
+      ],
+      "largest_coherent_component_mean_fraction": 0.021043565538194448,
+      "largest_coherent_component_median_fraction": 0.019097222222222224,
+      "mean_best_ink_fraction": 0.46875,
+      "mean_second_exclusive_ink_fraction": 0.38734695315361023,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 4
+    },
+    "32": {
+      "angle_histogram_30_degree_bins": [
+        11953,
+        12410,
+        12441,
+        12043,
+        12288,
+        12445,
+        12042,
+        12515,
+        12395,
+        11995,
+        12460,
+        12469
+      ],
+      "largest_coherent_component_mean_fraction": 0.04924180772569445,
+      "largest_coherent_component_median_fraction": 0.04513888888888889,
+      "mean_best_ink_fraction": 0.9103423357009888,
+      "mean_second_exclusive_ink_fraction": 0.23961761593818665,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 7
+    },
+    "48": {
+      "angle_histogram_30_degree_bins": [
+        12102,
+        12689,
+        12184,
+        12018,
+        12697,
+        12264,
+        11894,
+        12730,
+        12052,
+        12168,
+        12424,
+        12234
+      ],
+      "largest_coherent_component_mean_fraction": 0.02705213758680556,
+      "largest_coherent_component_median_fraction": 0.026041666666666668,
+      "mean_best_ink_fraction": 0.9747023582458496,
+      "mean_second_exclusive_ink_fraction": 0.08797059208154678,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "96": {
+      "angle_histogram_30_degree_bins": [
+        12517,
+        12445,
+        11892,
+        12374,
+        12382,
+        12099,
+        12358,
+        12614,
+        11822,
+        12499,
+        12561,
+        11893
+      ],
+      "largest_coherent_component_mean_fraction": 0.03046332465277778,
+      "largest_coherent_component_median_fraction": 0.027777777777777776,
+      "mean_best_ink_fraction": 0.4618675708770752,
+      "mean_second_exclusive_ink_fraction": 0.25523117184638977,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "128": {
+      "angle_histogram_30_degree_bins": [
+        12549,
+        12555,
+        11746,
+        12433,
+        12464,
+        11937,
+        12539,
+        12629,
+        11802,
+        12552,
+        12501,
+        11749
+      ],
+      "largest_coherent_component_mean_fraction": 0.03342692057291667,
+      "largest_coherent_component_median_fraction": 0.03125,
+      "mean_best_ink_fraction": 0.4239211082458496,
+      "mean_second_exclusive_ink_fraction": 0.2159288227558136,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "256": {
+      "angle_histogram_30_degree_bins": [
+        12476,
+        12382,
+        11907,
+        12120,
+        12599,
+        12030,
+        12601,
+        12452,
+        12003,
+        12389,
+        12398,
+        12099
+      ],
+      "largest_coherent_component_mean_fraction": 0.027635362413194444,
+      "largest_coherent_component_median_fraction": 0.026041666666666668,
+      "mean_best_ink_fraction": 0.4261532425880432,
+      "mean_second_exclusive_ink_fraction": 0.24416348338127136,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    }
+  },
+  "individual_stochastic_test": {
+    "0": {
+      "angle_histogram_30_degree_bins": [
+        12280,
+        12325,
+        12258,
+        12099,
+        12359,
+        12244,
+        12351,
+        12268,
+        12315,
+        12297,
+        12242,
+        12418
+      ],
+      "largest_coherent_component_mean_fraction": 0.015204535590277778,
+      "largest_coherent_component_median_fraction": 0.013888888888888888,
+      "mean_best_ink_fraction": 0.0,
+      "mean_second_exclusive_ink_fraction": 0.0,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 0
+    },
+    "16": {
+      "angle_histogram_30_degree_bins": [
+        12156,
+        12163,
+        12323,
+        12237,
+        12288,
+        12492,
+        12117,
+        12231,
+        12440,
+        12291,
+        12262,
+        12456
+      ],
+      "largest_coherent_component_mean_fraction": 0.015563964843750003,
+      "largest_coherent_component_median_fraction": 0.013888888888888888,
+      "mean_best_ink_fraction": 0.6999627947807312,
+      "mean_second_exclusive_ink_fraction": 0.5397135615348816,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 209
+    },
+    "32": {
+      "angle_histogram_30_degree_bins": [
+        11998,
+        12376,
+        12341,
+        11959,
+        12487,
+        12413,
+        12015,
+        12391,
+        12407,
+        11947,
+        12518,
+        12604
+      ],
+      "largest_coherent_component_mean_fraction": 0.026875813802083332,
+      "largest_coherent_component_median_fraction": 0.024305555555555556,
+      "mean_best_ink_fraction": 0.8513765335083008,
+      "mean_second_exclusive_ink_fraction": 0.31506991386413574,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 14
+    },
+    "48": {
+      "angle_histogram_30_degree_bins": [
+        12146,
+        12337,
+        12263,
+        12013,
+        12461,
+        12406,
+        12088,
+        12229,
+        12652,
+        11933,
+        12555,
+        12373
+      ],
+      "largest_coherent_component_mean_fraction": 0.034274631076388895,
+      "largest_coherent_component_median_fraction": 0.03298611111111111,
+      "mean_best_ink_fraction": 0.9780505895614624,
+      "mean_second_exclusive_ink_fraction": 0.15621574223041534,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 10
+    },
+    "96": {
+      "angle_histogram_30_degree_bins": [
+        12257,
+        12270,
+        12337,
+        12239,
+        12285,
+        12382,
+        12205,
+        12314,
+        12365,
+        12374,
+        12126,
+        12302
+      ],
+      "largest_coherent_component_mean_fraction": 0.03342692057291666,
+      "largest_coherent_component_median_fraction": 0.03298611111111111,
+      "mean_best_ink_fraction": 0.9114583730697632,
+      "mean_second_exclusive_ink_fraction": 0.13139621913433075,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 1
+    },
+    "128": {
+      "angle_histogram_30_degree_bins": [
+        12238,
+        12340,
+        12199,
+        12170,
+        12205,
+        12416,
+        12280,
+        12358,
+        12338,
+        12245,
+        12243,
+        12424
+      ],
+      "largest_coherent_component_mean_fraction": 0.03642442491319445,
+      "largest_coherent_component_median_fraction": 0.036458333333333336,
+      "mean_best_ink_fraction": 0.8904390931129456,
+      "mean_second_exclusive_ink_fraction": 0.14909997582435608,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 3
+    },
+    "256": {
+      "angle_histogram_30_degree_bins": [
+        12166,
+        12391,
+        12378,
+        12155,
+        12501,
+        12341,
+        12237,
+        12348,
+        12100,
+        12212,
+        12234,
+        12393
+      ],
+      "largest_coherent_component_mean_fraction": 0.03780110677083333,
+      "largest_coherent_component_median_fraction": 0.03819444444444445,
+      "mean_best_ink_fraction": 0.899739682674408,
+      "mean_second_exclusive_ink_fraction": 0.15548476576805115,
+      "count_best_at_least_half_and_other_exclusive_at_least_half": 1
+    }
+  }
+}

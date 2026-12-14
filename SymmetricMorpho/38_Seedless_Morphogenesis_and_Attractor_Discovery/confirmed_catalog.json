@@ -1,0 +1,2555 @@
+[
+  {
+    "id": "r0000",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0001",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.3661582827628986e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0002",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.29625864040576e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0003",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.3055776781921187e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0004",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.2332730683073984e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0005",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.29824620786294e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0006",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.3927730238293916e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0007",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "W",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 0.967197074279242,
+      "root_F_min_inf": 5.96554561616631,
+      "root_F_best_shift": [
+        0,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 0,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 0,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": "W",
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q000",
+      "micro_representative_RMS": 3.2776430900725024e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0141",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc0",
+      "alignment_shift": [
+        2,
+        1
+      ],
+      "root_F_min_RMS": 3.1619209316976544,
+      "root_F_min_inf": 5.997410836233472,
+      "root_F_best_shift": [
+        1,
+        10
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.040108718108473496,
+      "last32_step_inf_max": 0.5807447453285308,
+      "last32_mask_changes": 40,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        10
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q001",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0149",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc0",
+      "alignment_shift": [
+        1,
+        21
+      ],
+      "root_F_min_RMS": 3.1600108496186063,
+      "root_F_min_inf": 5.996650597563055,
+      "root_F_best_shift": [
+        2,
+        13
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03866524253240815,
+      "last32_step_inf_max": 0.5776073732281308,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        13
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q002",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0151",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe0",
+      "alignment_shift": [
+        0,
+        8
+      ],
+      "root_F_min_RMS": 3.1658055262855895,
+      "root_F_min_inf": 5.998131380542199,
+      "root_F_best_shift": [
+        0,
+        2
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04078569874693486,
+      "last32_step_inf_max": 0.5809929089508347,
+      "last32_mask_changes": 40,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        2
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q003",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0157",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "000003f000011f7ffc1b0002c3c003603ffe5c000007c000e07fff3800000f8000c0ffff7000001f000081ffffe000003e000003ffffc000017c000007fffe800003f800000ffffe",
+      "alignment_shift": [
+        16,
+        8
+      ],
+      "root_F_min_RMS": 3.1661345893412687,
+      "root_F_min_inf": 6.15385276430459,
+      "root_F_best_shift": [
+        11,
+        5
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.025845644555432156,
+      "last32_step_inf_max": 1.069244056544107,
+      "last32_mask_changes": 9,
+      "black": 211,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        8,
+        0
+      ],
+      "best_overlap": 16,
+      "precision": 0.07582938388625593,
+      "recall": 0.8,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 211,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q004",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0128",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff",
+      "alignment_shift": [
+        2,
+        0
+      ],
+      "root_F_min_RMS": 3.2839145374816527,
+      "root_F_min_inf": 6.179144975894623,
+      "root_F_best_shift": [
+        16,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        0
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q005",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0373",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000007ffe000003ffc000007ffe000003ffc000007ffe000003ffc000007ffe000003ffc000007ffe000003ffc000007ffe000003ffc000007ffe000003ffc000007ffe0",
+      "alignment_shift": [
+        1,
+        0
+      ],
+      "root_F_min_RMS": 3.174376510970506,
+      "root_F_min_inf": 5.984832216118001,
+      "root_F_best_shift": [
+        2,
+        9
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04077562911446654,
+      "last32_step_inf_max": 0.5813835704334543,
+      "last32_mask_changes": 32,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        9
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q006",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0390",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000007ffc000003ffc000007ffc000003ffc000007ffc000003ffc000007ffc000003ffc000007ffc000003ffc000007ffc000003ffc000007ffc000003ffc000007ffc0",
+      "alignment_shift": [
+        2,
+        13
+      ],
+      "root_F_min_RMS": 3.1744071948120283,
+      "root_F_min_inf": 5.9814872056632655,
+      "root_F_best_shift": [
+        1,
+        20
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03939390403660424,
+      "last32_step_inf_max": 0.5813714724817401,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        20
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q007",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0074",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000004000004000004",
+      "alignment_shift": [
+        12,
+        3
+      ],
+      "root_F_min_RMS": 0.806147012605934,
+      "root_F_min_inf": 5.957957929116797,
+      "root_F_best_shift": [
+        12,
+        22
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 3.6140072416183483e-19,
+      "last32_step_inf_max": 2.7755575615628914e-17,
+      "last32_mask_changes": 0,
+      "black": 6,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        9,
+        22
+      ],
+      "best_overlap": 6,
+      "precision": 1.0,
+      "recall": 0.3,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 6,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q008",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0076",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007000004000004",
+      "alignment_shift": [
+        15,
+        14
+      ],
+      "root_F_min_RMS": 0.816207482071118,
+      "root_F_min_inf": 5.954380690961115,
+      "root_F_best_shift": [
+        10,
+        11
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 2.4702473126393475e-18,
+      "last32_step_inf_max": 2.220446049250313e-16,
+      "last32_mask_changes": 0,
+      "black": 5,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        7,
+        11
+      ],
+      "best_overlap": 5,
+      "precision": 1.0,
+      "recall": 0.25,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 5,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q009",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0088",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f000008000008000008",
+      "alignment_shift": [
+        19,
+        22
+      ],
+      "root_F_min_RMS": 0.7632286880375468,
+      "root_F_min_inf": 5.950735370296,
+      "root_F_best_shift": [
+        5,
+        2
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 3.975407965780183e-19,
+      "last32_step_inf_max": 2.7755575615628914e-17,
+      "last32_mask_changes": 0,
+      "black": 7,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        2
+      ],
+      "best_overlap": 7,
+      "precision": 1.0,
+      "recall": 0.35,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 7,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q010",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": {
+        "id": "c040",
+        "RMS": 3.259863640194059e-16,
+        "infinity": 3.903127820947816e-15,
+        "shift": [
+          5,
+          1
+        ],
+        "microscopic_match": true
+      }
+    }
+  },
+  {
+    "id": "r0224",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000103ffc000003ffc000103ffc000003ffc000103ffc000003ffc000103ffc000003ffc000103ffc000003ffc000103ffc000003ffc000103ffc000003ffc000103ffc0",
+      "alignment_shift": [
+        1,
+        6
+      ],
+      "root_F_min_RMS": 3.1729047337139944,
+      "root_F_min_inf": 5.99604833380294,
+      "root_F_best_shift": [
+        2,
+        4
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03966727615608483,
+      "last32_step_inf_max": 0.5792047046923596,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        21
+      ],
+      "best_overlap": 16,
+      "precision": 0.08,
+      "recall": 0.8,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q011",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0248",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc0",
+      "alignment_shift": [
+        0,
+        13
+      ],
+      "root_F_min_RMS": 3.1730219965671576,
+      "root_F_min_inf": 5.982781816211382,
+      "root_F_best_shift": [
+        0,
+        20
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03741463287716915,
+      "last32_step_inf_max": 0.5806972706397105,
+      "last32_mask_changes": 24,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        20
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q012",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0299",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc0",
+      "alignment_shift": [
+        2,
+        18
+      ],
+      "root_F_min_RMS": 3.166606446914,
+      "root_F_min_inf": 5.994928600913815,
+      "root_F_best_shift": [
+        1,
+        16
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04266630913314022,
+      "last32_step_inf_max": 0.5800372406592482,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        16
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q013",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0311",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc0",
+      "alignment_shift": [
+        1,
+        7
+      ],
+      "root_F_min_RMS": 3.1586217945801236,
+      "root_F_min_inf": 5.994786876674138,
+      "root_F_best_shift": [
+        1,
+        21
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.039542871648452126,
+      "last32_step_inf_max": 0.5796805939600493,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        21
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q014",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0322",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fff800000ffc000003fff800000ffc000003fff800000ffc000003fff800000ffc000003fff800000ffc000003fff800000ffc000003fff800000ffc000003fff800000ffc0",
+      "alignment_shift": [
+        0,
+        17
+      ],
+      "root_F_min_RMS": 3.163978602832646,
+      "root_F_min_inf": 5.9818465284644144,
+      "root_F_best_shift": [
+        9,
+        19
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.041504791383097796,
+      "last32_step_inf_max": 0.5807226653376615,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        19
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q015",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0346",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007fffc000007fc000007fffc000007fc000007fffc000007fc000007fffc000007fc000007fffc000007fc000007fffc000007fc000007fffc000007fc000007fffc000007fc0",
+      "alignment_shift": [
+        0,
+        7
+      ],
+      "root_F_min_RMS": 3.173910298331635,
+      "root_F_min_inf": 5.979315942997809,
+      "root_F_best_shift": [
+        0,
+        6
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.040922728533132086,
+      "last32_step_inf_max": 0.5749660117065102,
+      "last32_mask_changes": 24,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        6
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q016",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0397",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc000003ffc0",
+      "alignment_shift": [
+        1,
+        20
+      ],
+      "root_F_min_RMS": 3.169482737130813,
+      "root_F_min_inf": 5.996626751379438,
+      "root_F_best_shift": [
+        2,
+        14
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.039410682351219244,
+      "last32_step_inf_max": 0.5808047753185042,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        14
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q017",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0415",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc0",
+      "alignment_shift": [
+        2,
+        15
+      ],
+      "root_F_min_RMS": 3.176290759941928,
+      "root_F_min_inf": 5.981296148552563,
+      "root_F_best_shift": [
+        1,
+        18
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04163899067197373,
+      "last32_step_inf_max": 0.5806105456067391,
+      "last32_mask_changes": 32,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        18
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q018",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0480",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe0",
+      "alignment_shift": [
+        1,
+        4
+      ],
+      "root_F_min_RMS": 3.166840700844263,
+      "root_F_min_inf": 5.998245560793013,
+      "root_F_best_shift": [
+        17,
+        6
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.039805143947404066,
+      "last32_step_inf_max": 0.5806454984690382,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        18
+      ],
+      "best_overlap": 15,
+      "precision": 0.075,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q019",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0508",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "000003f000011ffffc198002c3c003e03fff7c000007c000e07fff3800000f8000c0ffff7000001f000081ffffe000003e000003ffffc000017c000007fffe800003f800000ffffe",
+      "alignment_shift": [
+        19,
+        13
+      ],
+      "root_F_min_RMS": 3.172498496557012,
+      "root_F_min_inf": 6.179526030975264,
+      "root_F_best_shift": [
+        5,
+        23
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.02602632415290529,
+      "last32_step_inf_max": 0.6498962505706483,
+      "last32_mask_changes": 5,
+      "black": 215,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        5,
+        19
+      ],
+      "best_overlap": 16,
+      "precision": 0.07441860465116279,
+      "recall": 0.8,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 215,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q020",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0711",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fffc001003fc000003fffc001003fc000003fffc001003fc000003fffc001003fc000003fffc001003fc000003fffc001003fc000003fffc001003fc000003fffc001003fc0",
+      "alignment_shift": [
+        0,
+        17
+      ],
+      "root_F_min_RMS": 3.1687051477816692,
+      "root_F_min_inf": 5.982620821450561,
+      "root_F_best_shift": [
+        2,
+        10
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04098387043278504,
+      "last32_step_inf_max": 0.5805937376935757,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        10
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q021",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0191",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc000003ffc000107ffc0",
+      "alignment_shift": [
+        0,
+        6
+      ],
+      "root_F_min_RMS": 3.1675091370360504,
+      "root_F_min_inf": 5.990595712075345,
+      "root_F_best_shift": [
+        0,
+        3
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03997906542654132,
+      "last32_step_inf_max": 0.5811666759247879,
+      "last32_mask_changes": 40,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        3
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q022",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0196",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 3.283914537481653,
+      "root_F_min_inf": 6.179144975894623,
+      "root_F_best_shift": [
+        18,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q005",
+      "micro_representative_RMS": 4.1327701029060564e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0206",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007fff000000ffc000007fff000000ffc000007fff000000ffc000007fff000000ffc000007fff000000ffc000007fff000000ffc000007fff000000ffc000007fff000000ffc0",
+      "alignment_shift": [
+        0,
+        20
+      ],
+      "root_F_min_RMS": 3.1654617353240133,
+      "root_F_min_inf": 5.99831276383514,
+      "root_F_best_shift": [
+        0,
+        16
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04051816589884844,
+      "last32_step_inf_max": 0.5803231840260883,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        1
+      ],
+      "best_overlap": 16,
+      "precision": 0.08,
+      "recall": 0.8,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q023",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0208",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffff000001fc000003ffff000001fc000003ffff000001fc000003ffff000001fc000003ffff000001fc000003ffff000001fc000003ffff000001fc000003ffff000001fc0",
+      "alignment_shift": [
+        0,
+        15
+      ],
+      "root_F_min_RMS": 3.1662353031688144,
+      "root_F_min_inf": 5.998316627441279,
+      "root_F_best_shift": [
+        2,
+        13
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0429633045820896,
+      "last32_step_inf_max": 0.5806483481960999,
+      "last32_mask_changes": 40,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 16,
+      "precision": 0.08,
+      "recall": 0.8,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q024",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0233",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff",
+      "alignment_shift": [
+        2,
+        0
+      ],
+      "root_F_min_RMS": 3.283914537481653,
+      "root_F_min_inf": 6.179144975894623,
+      "root_F_best_shift": [
+        16,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 4.625929269271485e-18,
+      "last32_step_inf_max": 4.440892098500626e-16,
+      "last32_mask_changes": 0,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        0
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q005",
+      "micro_representative_RMS": 4.533587693029943e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0283",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007fff000101ff8000007fff000101ff8000007fff000101ff8000007fff000101ff8000007fff000101ff8000007fff000101ff8000007fff000101ff8000007fff000101ff80",
+      "alignment_shift": [
+        2,
+        18
+      ],
+      "root_F_min_RMS": 3.170502417785466,
+      "root_F_min_inf": 5.98303092005858,
+      "root_F_best_shift": [
+        0,
+        9
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03970692780838976,
+      "last32_step_inf_max": 0.5807225751720909,
+      "last32_mask_changes": 32,
+      "black": 208,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        9
+      ],
+      "best_overlap": 17,
+      "precision": 0.08173076923076923,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 208,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q025",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0321",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe0",
+      "alignment_shift": [
+        0,
+        23
+      ],
+      "root_F_min_RMS": 3.169464236874583,
+      "root_F_min_inf": 5.996696565602882,
+      "root_F_best_shift": [
+        0,
+        11
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03725194219077639,
+      "last32_step_inf_max": 0.5735774123691225,
+      "last32_mask_changes": 24,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        11
+      ],
+      "best_overlap": 15,
+      "precision": 0.075,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q026",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0331",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "stationary_nonwhite",
+      "stationary": true,
+      "canonical_key": "000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff000000000000ffffff",
+      "alignment_shift": [
+        0,
+        0
+      ],
+      "root_F_min_RMS": 3.283914537481653,
+      "root_F_min_inf": 6.179144975894623,
+      "root_F_best_shift": [
+        18,
+        0
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0,
+      "last32_step_inf_max": 0.0,
+      "last32_mask_changes": 0,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        0
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": true,
+        "primary": true,
+        "strict": true
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q005",
+      "micro_representative_RMS": 4.633036176281796e-16,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0333",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fffe000001fc000003fffe000001fc000003fffe000001fc000003fffe000001fc000003fffe000001fc000003fffe000001fc000003fffe000001fc000003fffe000001fc0",
+      "alignment_shift": [
+        0,
+        13
+      ],
+      "root_F_min_RMS": 3.166247411205036,
+      "root_F_min_inf": 5.994281439679908,
+      "root_F_best_shift": [
+        2,
+        15
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.0432537784365565,
+      "last32_step_inf_max": 0.5720781806215858,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        15
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q027",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0341",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fffe001001fc000003fffe001001fc000003fffe001001fc000003fffe001001fc000003fffe001001fc000003fffe001001fc000003fffe001001fc000003fffe001001fc0",
+      "alignment_shift": [
+        2,
+        20
+      ],
+      "root_F_min_RMS": 3.1738382853065934,
+      "root_F_min_inf": 5.9848321093361445,
+      "root_F_best_shift": [
+        0,
+        7
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04412829592443519,
+      "last32_step_inf_max": 0.5802228354989886,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        7
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q028",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0352",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc000003fff8000007fc0",
+      "alignment_shift": [
+        1,
+        7
+      ],
+      "root_F_min_RMS": 3.1591940558161093,
+      "root_F_min_inf": 5.9971404352126365,
+      "root_F_best_shift": [
+        1,
+        21
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04094676103407133,
+      "last32_step_inf_max": 0.5786126915057052,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        21
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q029",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0378",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "001001e01e013fc3fc002002c03c03ff8ff800800800f00ffe1fe101001001e01efc7fc7040040078078f0ff0f0800800f00f0e3fe3f2002003c03c087f87f4004007807801ff1ff",
+      "alignment_shift": [
+        1,
+        5
+      ],
+      "root_F_min_RMS": 3.092104665333713,
+      "root_F_min_inf": 6.165312263122767,
+      "root_F_best_shift": [
+        23,
+        16
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.036227565556224126,
+      "last32_step_inf_max": 0.6277293380147663,
+      "last32_mask_changes": 16,
+      "black": 216,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        1
+      ],
+      "best_overlap": 15,
+      "precision": 0.06944444444444445,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 216,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q030",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0386",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007ffe000001ff8000007ffe000001ff8000007ffe000001ff8000007ffe000001ff8000007ffe000001ff8000007ffe000001ff8000007ffe000001ff8000007ffe000001ff80",
+      "alignment_shift": [
+        0,
+        14
+      ],
+      "root_F_min_RMS": 3.1637662710749095,
+      "root_F_min_inf": 5.996817942026682,
+      "root_F_best_shift": [
+        0,
+        21
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04082389396492817,
+      "last32_step_inf_max": 0.5803009982224185,
+      "last32_mask_changes": 40,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        21
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q031",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0407",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe000001ffc000003ffe0",
+      "alignment_shift": [
+        0,
+        3
+      ],
+      "root_F_min_RMS": 3.1692144270363807,
+      "root_F_min_inf": 5.996498388468535,
+      "root_F_best_shift": [
+        0,
+        7
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03900426476932077,
+      "last32_step_inf_max": 0.5796446227125059,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        7
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q032",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0411",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007fff8000007f8000007fff8000007f8000007fff8000007f8000007fff8000007f8000007fff8000007f8000007fff8000007f8000007fff8000007f8000007fff8000007f80",
+      "alignment_shift": [
+        1,
+        10
+      ],
+      "root_F_min_RMS": 3.1573599158005425,
+      "root_F_min_inf": 5.995134103090917,
+      "root_F_best_shift": [
+        1,
+        18
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.041739229155507575,
+      "last32_step_inf_max": 0.5761098185693022,
+      "last32_mask_changes": 32,
+      "black": 192,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        1,
+        18
+      ],
+      "best_overlap": 15,
+      "precision": 0.078125,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 192,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q033",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0450",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fffc000007fc000003fffc000007fc000003fffc000007fc000003fffc000007fc000003fffc000007fc000003fffc000007fc000003fffc000007fc000003fffc000007fc0",
+      "alignment_shift": [
+        0,
+        16
+      ],
+      "root_F_min_RMS": 3.16575199664351,
+      "root_F_min_inf": 5.9824809652397075,
+      "root_F_best_shift": [
+        0,
+        21
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.03997285038954033,
+      "last32_step_inf_max": 0.5804943191480847,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        21
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q034",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0471",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe000003ffc000003ffe0",
+      "alignment_shift": [
+        0,
+        3
+      ],
+      "root_F_min_RMS": 3.1672220760473073,
+      "root_F_min_inf": 5.997654453766355,
+      "root_F_best_shift": [
+        0,
+        7
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.040987343628350874,
+      "last32_step_inf_max": 0.5813652357124711,
+      "last32_mask_changes": 24,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        7
+      ],
+      "best_overlap": 15,
+      "precision": 0.075,
+      "recall": 0.75,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q035",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0475",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00003fffe000003fc000003fffe000003fc000003fffe000003fc000003fffe000003fc000003fffe000003fc000003fffe000003fc000003fffe000003fc000003fffe000003fc0",
+      "alignment_shift": [
+        1,
+        12
+      ],
+      "root_F_min_RMS": 3.1646771094659054,
+      "root_F_min_inf": 5.997256342971561,
+      "root_F_best_shift": [
+        10,
+        16
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.04323614914836215,
+      "last32_step_inf_max": 0.5807172497597441,
+      "last32_mask_changes": 32,
+      "black": 200,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        2,
+        2
+      ],
+      "best_overlap": 17,
+      "precision": 0.085,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 200,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q036",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  },
+  {
+    "id": "r0479",
+    "horizon": 10000,
+    "confirmation": {
+      "category": "unresolved",
+      "stationary": false,
+      "canonical_key": "00007ffe000103ffc000007ffe000103ffc000007ffe000103ffc000007ffe000103ffc000007ffe000103ffc000007ffe000103ffc000007ffe000103ffc000007ffe000103ffc0",
+      "alignment_shift": [
+        2,
+        14
+      ],
+      "root_F_min_RMS": 3.1830798075380096,
+      "root_F_min_inf": 5.984921195011054,
+      "root_F_best_shift": [
+        1,
+        20
+      ],
+      "F_root_endpoint_match": false,
+      "last32_step_RMS_max": 0.041911511932865346,
+      "last32_step_inf_max": 0.5807026654931708,
+      "last32_mask_changes": 24,
+      "black": 216,
+      "exact_F": false,
+      "F_shift": null,
+      "best_shift": [
+        0,
+        13
+      ],
+      "best_overlap": 17,
+      "precision": 0.0787037037037037,
+      "recall": 0.85,
+      "fragment": false,
+      "contained_F_placements": [],
+      "greedy_union_placements": [],
+      "union_equals_mask": false,
+      "union_extra_pixels": 0,
+      "union_missing_pixels": 216,
+      "greedy_overlap_pixels": 0,
+      "multiple_complete_template_cover": false,
+      "F_root_full32_match": false,
+      "known_root": null,
+      "stationarity_sensitivity": {
+        "loose": false,
+        "primary": false,
+        "strict": false
+      },
+      "contains_complete_F": false,
+      "complete_F_with_extra": false,
+      "micro_class64": "Q037",
+      "micro_representative_RMS": 0.0,
+      "Task37_closest": null
+    }
+  }
+]

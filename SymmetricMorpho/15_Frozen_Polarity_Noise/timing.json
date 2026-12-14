@@ -1,0 +1,11 @@
+{
+  "audit_seconds": 0.20334730501053855,
+  "test_seconds": 0.9026009109802544,
+  "training_updates": 0,
+  "trajectories": 256,
+  "steps_per_trajectory": 128,
+  "device": "physical GPU1, GTX TITAN X",
+  "torch": "2.5.1+cu118",
+  "numpy": "2.5.4",
+  "note": "Synchronized eager inference, sequential doses, batch64; test includes shared initialization and compact per-dose output. Python import/startup, transfer and report excluded."
+}

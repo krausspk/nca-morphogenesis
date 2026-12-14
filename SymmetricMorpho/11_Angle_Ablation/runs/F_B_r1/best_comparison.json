@@ -1,0 +1,36 @@
+{
+  "samples": 64,
+  "seed": 115730,
+  "formed48": 64,
+  "exact48": 64,
+  "continuous32_48": 64,
+  "mean_iou32_48": 0.9998236298561096,
+  "mean_errors48": 0.0,
+  "first_exact_median": 28.0,
+  "regional_step_rms": [
+    [
+      0.06242125481367111,
+      0.0
+    ],
+    [
+      0.042691413313150406,
+      0.0
+    ],
+    [
+      0.012820336036384106,
+      0.0
+    ]
+  ],
+  "regions": [
+    "Figur",
+    "Rand",
+    "Hintergrund"
+  ],
+  "update": 3600,
+  "stage": "comparison",
+  "train_seconds": 107.31410877997405,
+  "seconds_per_update": 0.029991220192532638,
+  "peak_gpu_mib": 193.12353515625,
+  "loss": 8.836954293656163e-06,
+  "gradient_norm": 0.00011265062494203448
+}

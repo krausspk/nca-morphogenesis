@@ -1,0 +1,10 @@
+organism	condition	pixel	u	v	first_control	first_intervention	delta_first	stable_control_to48	stable_intervention_to48
+1	A_O2_plus	4	-1	4	13	23	10	13	23
+3	A_O2_plus	4	-1	4	12	14	2	12	24
+5	A_O2_plus	4	-1	4	13	24	11	13	24
+11	A_O2_plus	4	-1	4	12	23	11	12	23
+14	A_O2_plus	4	-1	4	13	23	10	13	23
+18	A_O2_plus	4	-1	4	13	23	10	13	23
+21	A_O2_plus	4	-1	4	13	23	10	13	23
+22	A_O2_plus	4	-1	4	12	23	11	12	23
+23	A_O2_plus	4	-1	4	12	14	2	12	20

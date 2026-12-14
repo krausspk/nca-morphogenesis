@@ -1,0 +1,19 @@
+{
+  "original_code_sha256": "54c62721ff10e7cfe97604b29aa237e505773f923b5cf59d774c563f84e81bcd",
+  "cached_code_sha256": "6eb0ff1501482acdf405472376cb31e80a2cd764a02ddcc8add99fd0a58cfce8",
+  "one_step_source_unchanged": true,
+  "common_code_unchanged": true,
+  "all_schedule_arrays_bitwise_equal": true,
+  "scientific_conditions_or_thresholds_changed": false,
+  "completed_archives_preserved": {
+    "b001.json": "64fa8b695a02ce2cb1cce1c6c39c902f6fa0ad24377c45bb5769a3297b8fba32",
+    "b000.json": "e67362b74fa06570cdd48f595a410b599b3c53aca19c8dc712bc0080f40f92f9"
+  },
+  "checkpoint_next_times": {
+    "b002.npz": 5121
+  },
+  "uncached_gaussian_read_seconds": 0.03919060100452043,
+  "cached_read_seconds": 9.167100070044399e-07,
+  "reason": "NpzFile lookup decompressed full schedules at every update. Cache exact arrays once; resume incomplete batch from last atomic checkpoint. No completed run replaced or new random draw.",
+  "time": 1795769301.1826692
+}

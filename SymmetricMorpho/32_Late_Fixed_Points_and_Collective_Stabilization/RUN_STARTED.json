@@ -1,0 +1,7 @@
+{
+  "plan_sha256": "67a65f2d8978add9ba95482341b013a860c43a168d6410325c51923ca511f7f0",
+  "code_sha256": "2cb5e8defdcfb89dedc27a211d74b8691be69710eb7a2dd3ae8f4bc23106d315",
+  "cohort": 8,
+  "conditions": 12,
+  "max_horizon": 1024
+}

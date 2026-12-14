@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "verification_code_sha256": "a4081cece03bb047c0081b231fc0edbb32ac94b7cd173decb6d7a1be72dd5fbb",
+  "previous_manifest_entries": 902,
+  "original_model_unchanged": true,
+  "actual_parameters_and_arrays_float64": true,
+  "roots": {
+    "W": {
+      "residual_RMS": 2.0733247781937857e-15,
+      "residual_infinity": 5.773159728050814e-15,
+      "min_abs_ReLU": 0.003910670743029657
+    },
+    "F0": {
+      "residual_RMS": 1.2160745037110801e-18,
+      "residual_infinity": 1.1102230246251565e-16,
+      "min_abs_ReLU": 1.2391524346927474e-05
+    }
+  },
+  "independent_numpy_update_max_abs": 4.440892098500626e-16,
+  "sparse_AD_JVP_maxrelative": 4.514451683150657e-16,
+  "sparse_AD_VJP_maxrelative": 3.7264551290865225e-16,
+  "all576_Fourier_symbols_max_abs": 1.2118257228641695e-16,
+  "all9216_Fourier_eigenpair_maxrelative": 3.006935549733873e-15,
+  "Arnoldi": {
+    "F0": [
+      {
+        "file": "F0_arnoldi128.npz",
+        "n": 128,
+        "max_residual": 1.5551353516215625e-11,
+        "rho": 0.9891312868531352
+      },
+      {
+        "file": "F0_arnoldi32.npz",
+        "n": 32,
+        "max_residual": 1.8716679769926043e-13,
+        "rho": 0.9891312868530511
+      },
+      {
+        "file": "F0_arnoldi64.npz",
+        "n": 64,
+        "max_residual": 1.4836942151010745e-11,
+        "rho": 0.9891312868530985
+      }
+    ]
+  },
+  "dense": {
+    "F0": {
+      "n": 9216,
+      "rho": 0.9891312868530506,
+      "outside_unit_circle": 0
+    }
+  },
+  "nonlinear_trials": 72,
+  "full_binary_masks_checked": 303178,
+  "normalization_maxrelative": 5.492262200590403e-11,
+  "linear_saved_vectors_max_abs": 0.0,
+  "no_dropped_runs": true,
+  "all_actual_horizons_checked": true
+}

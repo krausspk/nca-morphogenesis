@@ -1,0 +1,16 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "torch": "2.5.1+cu118",
+  "host": "research-gpu",
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/37_Morphogenetic_Basin_Boundary",
+    "free_bytes": 1567412076544,
+    "output_bytes": 39468,
+    "inodes_available": 98303900
+  },
+  "mounts": "Dateisystem    Größe Benutzt Verf. Verw% Eingehängt auf\n/dev/sda5       115G     62G   48G   57% /\n/dev/sdc1       1,5T    616M  1,5T    1% /data/claus/private\n",
+  "inodes": "Dateisystem      Inodes IBenutzt    IFrei IUse% Eingehängt auf\n/dev/sda5       7684096   493094  7191002    7% /\n/dev/sdc1      98304000      100 98303900    1% /data/claus/private\n",
+  "RAM": "               gesamt       benutzt     frei      gemns.  Puffer/Cache verfügbar\nSpeicher:       31Gi       5,1Gi       2,6Gi        61Mi        23Gi        26Gi\nAuslager:      8,0Gi       7,7Gi       273Mi\n",
+  "GPU": "index, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]\n0, NVIDIA GeForce GTX TITAN X, 735 MiB, 12288 MiB, 0 %\n1, NVIDIA GeForce GTX TITAN X, 20 MiB, 12288 MiB, 0 %\n"
+}

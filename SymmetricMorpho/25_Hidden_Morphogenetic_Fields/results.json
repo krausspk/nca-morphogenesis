@@ -1,0 +1,1318 @@
+{
+  "complete": true,
+  "fit_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "test_ids": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "global_pca": {
+    "trace": 30.192086711340522,
+    "participation_ratio": 2.1989023319013157,
+    "near_degenerate_adjacent_pc_pairs": [],
+    "min_raw_eigenvalue": 0.007463552781783991
+  },
+  "eigenvalues": [
+    {
+      "pc": 1,
+      "eigenvalue": 19.436816633992937,
+      "variance_fraction": 0.6437718869789887,
+      "cumulative_variance": 0.6437718869789887
+    },
+    {
+      "pc": 2,
+      "eigenvalue": 5.145071464917587,
+      "variance_fraction": 0.17041125756256637,
+      "cumulative_variance": 0.814183144541555
+    },
+    {
+      "pc": 3,
+      "eigenvalue": 2.665748180861517,
+      "variance_fraction": 0.0882929426623642,
+      "cumulative_variance": 0.9024760872039193
+    },
+    {
+      "pc": 4,
+      "eigenvalue": 1.6925496850334898,
+      "variance_fraction": 0.056059380764753405,
+      "cumulative_variance": 0.9585354679686727
+    },
+    {
+      "pc": 5,
+      "eigenvalue": 0.4658879340857438,
+      "variance_fraction": 0.015430796106939853,
+      "cumulative_variance": 0.9739662640756126
+    },
+    {
+      "pc": 6,
+      "eigenvalue": 0.205987511578891,
+      "variance_fraction": 0.006822566242217353,
+      "cumulative_variance": 0.9807888303178298
+    },
+    {
+      "pc": 7,
+      "eigenvalue": 0.18650635962355527,
+      "variance_fraction": 0.006177325913465304,
+      "cumulative_variance": 0.9869661562312951
+    },
+    {
+      "pc": 8,
+      "eigenvalue": 0.1009686540153991,
+      "variance_fraction": 0.0033442091956325105,
+      "cumulative_variance": 0.9903103654269277
+    },
+    {
+      "pc": 9,
+      "eigenvalue": 0.08113686311155738,
+      "variance_fraction": 0.0026873552625655836,
+      "cumulative_variance": 0.9929977206894933
+    },
+    {
+      "pc": 10,
+      "eigenvalue": 0.07395713361637418,
+      "variance_fraction": 0.0024495535642653997,
+      "cumulative_variance": 0.9954472742537588
+    },
+    {
+      "pc": 11,
+      "eigenvalue": 0.045972177158924016,
+      "variance_fraction": 0.0015226565026277663,
+      "cumulative_variance": 0.9969699307563865
+    },
+    {
+      "pc": 12,
+      "eigenvalue": 0.03390329808337394,
+      "variance_fraction": 0.0011229200024335992,
+      "cumulative_variance": 0.99809285075882
+    },
+    {
+      "pc": 13,
+      "eigenvalue": 0.02088426865006573,
+      "variance_fraction": 0.0006917133237505357,
+      "cumulative_variance": 0.9987845640825705
+    },
+    {
+      "pc": 14,
+      "eigenvalue": 0.016927270084804075,
+      "variance_fraction": 0.0005606525394101356,
+      "cumulative_variance": 0.9993452166219806
+    },
+    {
+      "pc": 15,
+      "eigenvalue": 0.012305723744523702,
+      "variance_fraction": 0.0004075810944164227,
+      "cumulative_variance": 0.9997527977163971
+    },
+    {
+      "pc": 16,
+      "eigenvalue": 0.007463552781783991,
+      "variance_fraction": 0.00024720228360302726,
+      "cumulative_variance": 1.0
+    }
+  ],
+  "readout_pc": [
+    {
+      "pc": 1,
+      "variance_fraction": 0.6437718869789887,
+      "readout_loading": -1.4224971456375095,
+      "loading_cosine": -0.9029209525537487,
+      "fit_contribution_variance": 39.33036209934268,
+      "fit_logit_variance_fraction": 0.9709035623934166
+    },
+    {
+      "pc": 2,
+      "variance_fraction": 0.17041125756256637,
+      "readout_loading": -0.23679158987130744,
+      "loading_cosine": -0.15030194509634576,
+      "fit_contribution_variance": 0.28848547949510367,
+      "fit_logit_variance_fraction": 0.007121510324087512
+    },
+    {
+      "pc": 3,
+      "variance_fraction": 0.0882929426623642,
+      "readout_loading": -0.564409462033916,
+      "loading_cosine": -0.35825529116378024,
+      "fit_contribution_variance": 0.8491955178504834,
+      "fit_logit_variance_fraction": 0.02096311626541918
+    },
+    {
+      "pc": 4,
+      "variance_fraction": 0.056059380764753405,
+      "readout_loading": 0.14772554014945477,
+      "loading_cosine": 0.09376784047498729,
+      "fit_contribution_variance": 0.0369362328653669,
+      "fit_logit_variance_fraction": 0.0009118024385281941
+    },
+    {
+      "pc": 5,
+      "variance_fraction": 0.015430796106939853,
+      "readout_loading": 0.02647857714406067,
+      "loading_cosine": 0.016807107255367104,
+      "fit_contribution_variance": 0.0003266410410706658,
+      "fit_logit_variance_fraction": 8.063412932694662e-06
+    },
+    {
+      "pc": 6,
+      "variance_fraction": 0.006822566242217353,
+      "readout_loading": -0.06538822427515203,
+      "loading_cosine": -0.04150475656797101,
+      "fit_contribution_variance": 0.0008807242982731752,
+      "fit_logit_variance_fraction": 2.174143112438212e-05
+    },
+    {
+      "pc": 7,
+      "variance_fraction": 0.006177325913465304,
+      "readout_loading": 0.03937376400723666,
+      "loading_cosine": 0.024992244527216847,
+      "fit_contribution_variance": 0.0002891395582579339,
+      "fit_logit_variance_fraction": 7.137656816695785e-06
+    },
+    {
+      "pc": 8,
+      "variance_fraction": 0.0033442091956325105,
+      "readout_loading": 0.030013968631798588,
+      "loading_cosine": 0.019051174359155997,
+      "fit_contribution_variance": 9.095643195220138e-05,
+      "fit_logit_variance_fraction": 2.2453371667906056e-06
+    },
+    {
+      "pc": 9,
+      "variance_fraction": 0.0026873552625655836,
+      "readout_loading": -0.05468604126121206,
+      "loading_cosine": -0.03471161444393494,
+      "fit_contribution_variance": 0.0002426449095870442,
+      "fit_logit_variance_fraction": 5.989896724561988e-06
+    },
+    {
+      "pc": 10,
+      "variance_fraction": 0.0024495535642653997,
+      "readout_loading": 0.13454090825574958,
+      "loading_cosine": 0.08539897982381206,
+      "fit_contribution_variance": 0.0013387170081933099,
+      "fit_logit_variance_fraction": 3.304737212966732e-05
+    },
+    {
+      "pc": 11,
+      "variance_fraction": 0.0015226565026277663,
+      "readout_loading": 0.09068576310240603,
+      "loading_cosine": 0.057562207315918094,
+      "fit_contribution_variance": 0.0003780709384804244,
+      "fit_logit_variance_fraction": 9.333003852873275e-06
+    },
+    {
+      "pc": 12,
+      "variance_fraction": 0.0011229200024335992,
+      "readout_loading": 0.03275903548168213,
+      "loading_cosine": 0.020793587960843588,
+      "fit_contribution_variance": 3.6383473705597765e-05,
+      "fit_logit_variance_fraction": 8.98157106811952e-07
+    },
+    {
+      "pc": 13,
+      "variance_fraction": 0.0006917133237505357,
+      "readout_loading": -0.1458187243578986,
+      "loading_cosine": -0.09255750136384285,
+      "fit_contribution_variance": 0.00044406430053066376,
+      "fit_logit_variance_fraction": 1.0962106329658424e-05
+    },
+    {
+      "pc": 14,
+      "variance_fraction": 0.0005606525394101356,
+      "readout_loading": 0.009838620422716104,
+      "loading_cosine": 0.00624500130009916,
+      "fit_contribution_variance": 1.6385335377867374e-06,
+      "fit_logit_variance_fraction": 4.044859909806981e-08
+    },
+    {
+      "pc": 15,
+      "variance_fraction": 0.0004075810944164227,
+      "readout_loading": -0.012464216827052788,
+      "loading_cosine": -0.007911581801645907,
+      "fit_contribution_variance": 1.9117766457421753e-06,
+      "fit_logit_variance_fraction": 4.71938384692023e-08
+    },
+    {
+      "pc": 16,
+      "variance_fraction": 0.00024720228360302726,
+      "readout_loading": -0.05222734069266191,
+      "loading_cosine": -0.0331509700052392,
+      "fit_contribution_variance": 2.0358296469592037e-05,
+      "fit_logit_variance_fraction": 5.025619270085126e-07
+    }
+  ],
+  "b": -1.0025980472564697,
+  "b_eff": -5.361478224365737,
+  "readout_norm": 1.5754392913512898,
+  "checks": {
+    "h_reconstruction_max_abs": 8.881784197001252e-15,
+    "logit_reconstruction_max_abs": 3.928440992950755e-06,
+    "parallel_logit_max_abs": 3.928440982292614e-06,
+    "saved_float32_score_h_max_abs": 2.597084991506904e-07,
+    "saved_float32_contributions_logit_max_abs": 4.6454351370073255e-06,
+    "black_disagreements_pca": 0,
+    "covariance_component_max_abs": 4.440892098500626e-15
+  },
+  "regions": {
+    "early_middle": {
+      "coordinates_uv": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "cells": 3,
+      "fit_organisms": 24,
+      "times": 49,
+      "pooled_observations": 3528,
+      "components": {
+        "pooled": {
+          "trace": 16.241478301702074,
+          "participation_ratio": 1.597562269580462,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0002391400399476375
+        },
+        "time_mean_trajectory": {
+          "trace": 11.713763914430585,
+          "participation_ratio": 1.4610102314913744,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 6.626143052883973e-06
+        },
+        "between_organisms_given_cell_time": {
+          "trace": 0.037422436631284015,
+          "participation_ratio": 3.1449306918604694,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.00015412658992003828
+        },
+        "spatial_mean_differences": {
+          "trace": 4.490291950640208,
+          "participation_ratio": 1.0792510321464757,
+          "near_degenerate_adjacent_pc_pairs": [
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              15,
+              16
+            ]
+          ],
+          "min_raw_eigenvalue": -3.2592117394815507e-16
+        }
+      }
+    },
+    "remaining_middle": {
+      "coordinates_uv": [
+        [
+          -4,
+          1
+        ],
+        [
+          -3,
+          1
+        ],
+        [
+          -2,
+          1
+        ]
+      ],
+      "cells": 3,
+      "fit_organisms": 24,
+      "times": 49,
+      "pooled_observations": 3528,
+      "components": {
+        "pooled": {
+          "trace": 28.49167819840313,
+          "participation_ratio": 1.344486196127802,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0005449644864134018
+        },
+        "time_mean_trajectory": {
+          "trace": 22.112182007999,
+          "participation_ratio": 1.188830375685941,
+          "near_degenerate_adjacent_pc_pairs": [
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ]
+          ],
+          "min_raw_eigenvalue": 1.2332739667522706e-05
+        },
+        "between_organisms_given_cell_time": {
+          "trace": 0.07332298557323064,
+          "participation_ratio": 3.195193332124636,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.00038541522735981496
+        },
+        "spatial_mean_differences": {
+          "trace": 6.306173204830931,
+          "participation_ratio": 1.0049241490248215,
+          "near_degenerate_adjacent_pc_pairs": [
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              15,
+              16
+            ]
+          ],
+          "min_raw_eigenvalue": -5.129927926179879e-16
+        }
+      }
+    },
+    "upper_and_stem": {
+      "coordinates_uv": [
+        [
+          -4,
+          -3
+        ],
+        [
+          -4,
+          -2
+        ],
+        [
+          -4,
+          -1
+        ],
+        [
+          -4,
+          0
+        ],
+        [
+          -4,
+          2
+        ],
+        [
+          -4,
+          3
+        ],
+        [
+          -4,
+          4
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          -2,
+          4
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "cells": 14,
+      "fit_organisms": 24,
+      "times": 49,
+      "pooled_observations": 16464,
+      "components": {
+        "pooled": {
+          "trace": 31.30165784501095,
+          "participation_ratio": 1.5169514242121989,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0016982518491110252
+        },
+        "time_mean_trajectory": {
+          "trace": 25.432436701244423,
+          "participation_ratio": 1.3418952685590337,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.00039251163098668636
+        },
+        "between_organisms_given_cell_time": {
+          "trace": 0.155078454080409,
+          "participation_ratio": 2.6306212531675044,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0009064401825479714
+        },
+        "spatial_mean_differences": {
+          "trace": 5.714142689686113,
+          "participation_ratio": 1.5101585985759707,
+          "near_degenerate_adjacent_pc_pairs": [
+            [
+              14,
+              15
+            ],
+            [
+              15,
+              16
+            ]
+          ],
+          "min_raw_eigenvalue": -1.0386904719556497e-16
+        }
+      }
+    },
+    "background": {
+      "coordinates_uv": [
+        [
+          -6,
+          -6
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          -4,
+          -6
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          -2,
+          -6
+        ],
+        [
+          -1,
+          -6
+        ],
+        [
+          0,
+          -6
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          3,
+          -6
+        ],
+        [
+          4,
+          -6
+        ],
+        [
+          5,
+          -6
+        ],
+        [
+          6,
+          -6
+        ],
+        [
+          -6,
+          -5
+        ],
+        [
+          -5,
+          -5
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -3,
+          -5
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          4,
+          -5
+        ],
+        [
+          5,
+          -5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          -6,
+          -4
+        ],
+        [
+          -5,
+          -4
+        ],
+        [
+          -4,
+          -4
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -4
+        ],
+        [
+          0,
+          -4
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          5,
+          -4
+        ],
+        [
+          6,
+          -4
+        ],
+        [
+          -6,
+          -3
+        ],
+        [
+          -5,
+          -3
+        ],
+        [
+          -3,
+          -3
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          4,
+          -3
+        ],
+        [
+          5,
+          -3
+        ],
+        [
+          6,
+          -3
+        ],
+        [
+          -6,
+          -2
+        ],
+        [
+          -5,
+          -2
+        ],
+        [
+          -3,
+          -2
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          -2
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          5,
+          -2
+        ],
+        [
+          6,
+          -2
+        ],
+        [
+          -6,
+          -1
+        ],
+        [
+          -5,
+          -1
+        ],
+        [
+          -3,
+          -1
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          -6,
+          1
+        ],
+        [
+          -5,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          -6,
+          2
+        ],
+        [
+          -5,
+          2
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          -2,
+          2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          -6,
+          3
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          -6,
+          4
+        ],
+        [
+          -5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          -6,
+          5
+        ],
+        [
+          -5,
+          5
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          -3,
+          5
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          -1,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          -6,
+          6
+        ],
+        [
+          -5,
+          6
+        ],
+        [
+          -4,
+          6
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "cells": 149,
+      "fit_organisms": 24,
+      "times": 49,
+      "pooled_observations": 175224,
+      "components": {
+        "pooled": {
+          "trace": 19.883934053292528,
+          "participation_ratio": 2.569694674182523,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0018234569650578015
+        },
+        "time_mean_trajectory": {
+          "trace": 12.947208295715258,
+          "participation_ratio": 1.6144554879468254,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0009555906245390058
+        },
+        "between_organisms_given_cell_time": {
+          "trace": 0.05359253493034313,
+          "participation_ratio": 7.0059398876705075,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 0.0007015948969735043
+        },
+        "spatial_mean_differences": {
+          "trace": 6.8831332226469355,
+          "participation_ratio": 2.1470778082715034,
+          "near_degenerate_adjacent_pc_pairs": [],
+          "min_raw_eigenvalue": 5.9252119867018446e-05
+        }
+      }
+    }
+  },
+  "principal_angles": [
+    {
+      "region_A": "early_middle",
+      "region_B": "remaining_middle",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.996081483237858,
+      "singular_value2": 0.9842265743703653,
+      "angle1_degrees": 5.073882462933825,
+      "angle2_degrees": 10.189975945377551,
+      "projector_overlap": 0.9804401354730776
+    },
+    {
+      "region_A": "early_middle",
+      "region_B": "upper_and_stem",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.9934606554874652,
+      "singular_value2": 0.9535845858877275,
+      "angle1_degrees": 6.5560414427746725,
+      "angle2_degrees": 17.525202911346216,
+      "projector_overlap": 0.9481438182221265
+    },
+    {
+      "region_A": "early_middle",
+      "region_B": "background",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.7605067576333235,
+      "singular_value2": 0.4497961132448531,
+      "angle1_degrees": 40.49110709018475,
+      "angle2_degrees": 63.269396458625565,
+      "projector_overlap": 0.3903435359480637
+    },
+    {
+      "region_A": "remaining_middle",
+      "region_B": "upper_and_stem",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.9970203366751126,
+      "singular_value2": 0.9619080943158947,
+      "angle1_degrees": 4.424142678932686,
+      "angle2_degrees": 15.86508130920652,
+      "projector_overlap": 0.9596583668270955
+    },
+    {
+      "region_A": "remaining_middle",
+      "region_B": "background",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.7783493991154126,
+      "singular_value2": 0.42746263441965404,
+      "angle1_degrees": 38.89030460677779,
+      "angle2_degrees": 64.69336000631972,
+      "projector_overlap": 0.39427604546415734
+    },
+    {
+      "region_A": "upper_and_stem",
+      "region_B": "background",
+      "k": 2,
+      "effective_variance": true,
+      "singular_value1": 0.7982243797932237,
+      "singular_value2": 0.5303125520714866,
+      "angle1_degrees": 37.039123919093946,
+      "angle2_degrees": 57.97342485630422,
+      "projector_overlap": 0.4591967816904249
+    }
+  ],
+  "activation": {
+    "above_first2": 32,
+    "above_unique_first": 32,
+    "all32_exact48": 32,
+    "test8_exact48": 8,
+    "first_exact_median": 27.0,
+    "test_first_exact_median": 27.0,
+    "first_exact_min": 27,
+    "first_exact_max": 28
+  },
+  "plan_sha256": "27df8c91274970973d9d362380ac7decf60c46ef435ef0877519b0a598b376be",
+  "raw_sha256": "b617c1b3cbc055ab02f301711055ecf3a7e5a0883e2f28adb1daca8ef78f16b7",
+  "display_times": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "readout_weight_from_unmodified_checkpoint": true,
+  "pca_fit_observations": 198744
+}

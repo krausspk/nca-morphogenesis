@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "local_contexts": 96,
+  "controls": 96,
+  "pulses": 1152,
+  "total_local_trajectories": 1248,
+  "max_tau": 64,
+  "no_training": true,
+  "no_PCA_refit": true,
+  "frozen_neighbors_bitwise": true,
+  "theta_bitwise": true,
+  "weights_bitwise_unchanged": true,
+  "original_t48_not_reclamped": true,
+  "control_trajectory_computed_once_per_context": true,
+  "max_O_immediate_abs": 3.814697265625e-06,
+  "max_P_immediate_error": 3.0679351835094515e-06,
+  "raw_sha256": "9ef06b0d99d756b3032f4b34fd226ec1fee2b6bbf008f9774aeb82d77a7771eb",
+  "plan_sha256": "baa1901fb238fb4298c4d6edaebc17f5c0e3796b72c8d8421f9d3b340c2e4975",
+  "elapsed_seconds": 2.174679304996971,
+  "device": "cpu",
+  "torch": "2.5.1+cu118"
+}

@@ -1,0 +1,3 @@
+amplitude,trials,damage_trials,no_damage_trials,damaged_recovered,damaged_censored,micro_return_at1024
+1.0,4608,0,4608,0,0,3384
+2.0,4608,9,4599,5,4,3029

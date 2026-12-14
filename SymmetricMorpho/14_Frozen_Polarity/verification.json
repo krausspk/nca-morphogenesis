@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "source_hash": true,
+  "recomputed_overall_and_per_phi_metrics": true,
+  "balanced_poses": true,
+  "stop_rule_met": true
+}

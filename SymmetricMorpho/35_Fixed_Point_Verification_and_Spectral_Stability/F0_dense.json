@@ -1,0 +1,7 @@
+{
+  "completed": true,
+  "n": 9216,
+  "rho": 0.9891312868530506,
+  "elapsed": 171.52794413198717,
+  "method": "LAPACK dense nonsymmetric eigvals of full9216x9216 matrix, numerical not interval arithmetic"
+}

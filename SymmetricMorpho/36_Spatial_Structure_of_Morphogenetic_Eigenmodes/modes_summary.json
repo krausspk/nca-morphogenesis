@@ -1,0 +1,243 @@
+{
+  "primary_algebraic": 11,
+  "primary_real_units": 9,
+  "secondary_algebraic": 45,
+  "secondary_real_units": 35,
+  "expected_primary": 11,
+  "expected_secondary": 45,
+  "secondary_complete": true,
+  "W_rho": 0.9552511607045773,
+  "maximum_eigenpair_residual": 1.0010630020552799e-13,
+  "maximum_dense_match_error": 1.9273471707492718e-13,
+  "conjugate_envelope_max_abs": 0.0,
+  "near_clusters": [
+    {
+      "cluster_id": "C00",
+      "members": [
+        29,
+        32
+      ],
+      "rank": 2,
+      "max_principal_angle_rad": 2.9638597232240714e-11,
+      "basis_condition": 6.996786036695024,
+      "statistics": {
+        "IPR": 0.07784677082139879,
+        "N_eff": 12.845747992479561,
+        "N_eff_fraction": 0.022301645820277015,
+        "energy_black": 0.11370196538435849,
+        "energy_adjacent": 0.11430264096001774,
+        "energy_other_white": 0.7719953936556235,
+        "mean_distance": 3.1483989700248523,
+        "enrichment_black": 3.2746166030695245,
+        "enrichment_adjacent": 1.6881620818710315,
+        "enrichment_other_white": 0.8600954482507528,
+        "within_d0": 0.11370196538435849,
+        "within_d1": 0.22800460634437625,
+        "within_d2": 0.5134911969339777,
+        "within_d3": 0.6215155232747155,
+        "within_d4": 0.6800084746433811,
+        "within_d6": 0.9213305907699852,
+        "within_d8": 0.9952120569221897,
+        "d50": 2,
+        "d90": 6,
+        "d95": 7
+      }
+    }
+  ],
+  "W_controls": [
+    {
+      "label": "W_uniform",
+      "nx": 0,
+      "ny": 0,
+      "IPR": 0.0017361111111111609,
+      "N_eff": 575.9999999999835,
+      "N_eff_fraction": 0.9999999999999714,
+      "energy_black": 0.03472222222222271,
+      "energy_adjacent": 0.06770833333333429,
+      "energy_other_white": 0.8975694444444573,
+      "mean_distance": 7.189236111111214,
+      "enrichment_black": 1.000000000000014,
+      "enrichment_adjacent": 1.0000000000000142,
+      "enrichment_other_white": 1.0000000000000144,
+      "within_d0": 0.03472222222222271,
+      "within_d1": 0.10243055555555701,
+      "within_d2": 0.15972222222222449,
+      "within_d3": 0.22048611111111424,
+      "within_d4": 0.28645833333333737,
+      "within_d6": 0.4392361111111174,
+      "within_d8": 0.6197916666666755,
+      "d50": 7,
+      "d90": 13,
+      "d95": 14
+    },
+    {
+      "label": "W_slow_nonuniform",
+      "nx": 0,
+      "ny": 23,
+      "IPR": 0.0017361111111111338,
+      "N_eff": 575.9999999999925,
+      "N_eff_fraction": 0.9999999999999869,
+      "energy_black": 0.03472222222222246,
+      "energy_adjacent": 0.06770833333333379,
+      "energy_other_white": 0.8975694444444502,
+      "mean_distance": 7.189236111111159,
+      "enrichment_black": 1.0000000000000069,
+      "enrichment_adjacent": 1.0000000000000067,
+      "enrichment_other_white": 1.0000000000000064,
+      "within_d0": 0.03472222222222246,
+      "within_d1": 0.10243055555555622,
+      "within_d2": 0.15972222222222332,
+      "within_d3": 0.22048611111111263,
+      "within_d4": 0.28645833333333526,
+      "within_d6": 0.43923611111111394,
+      "within_d8": 0.6197916666666708,
+      "d50": 7,
+      "d90": 13,
+      "d95": 14
+    }
+  ],
+  "stationary_FW": {
+    "IPR": 0.028312672673478055,
+    "N_eff": 35.31987288987916,
+    "N_eff_fraction": 0.06131922376715132,
+    "energy_black": 0.6953859461762086,
+    "energy_adjacent": 0.2624900627203302,
+    "energy_other_white": 0.04212399110346125,
+    "mean_distance": 0.36514789459651303,
+    "enrichment_black": 20.027115249874807,
+    "enrichment_adjacent": 3.8767763109464157,
+    "enrichment_other_white": 0.04693117770907869,
+    "within_d0": 0.6953859461762086,
+    "within_d1": 0.9578760088965388,
+    "within_d2": 0.9867474529262892,
+    "within_d3": 0.9961019384210177,
+    "within_d4": 0.998937708401637,
+    "within_d6": 0.9999743757382666,
+    "within_d8": 0.9999991959662089,
+    "d50": 0,
+    "d90": 1,
+    "d95": 1
+  },
+  "stationary_Task34": {
+    "IPR": 0.028312672673478076,
+    "N_eff": 35.31987288987913,
+    "N_eff_fraction": 0.061319223767151265,
+    "energy_black": 0.6953859461762089,
+    "energy_adjacent": 0.26249006272033026,
+    "energy_other_white": 0.04212399110346087,
+    "mean_distance": 0.365147894596512,
+    "enrichment_black": 20.027115249874814,
+    "enrichment_adjacent": 3.8767763109464166,
+    "enrichment_other_white": 0.046931177709078266,
+    "within_d0": 0.6953859461762089,
+    "within_d1": 0.9578760088965391,
+    "within_d2": 0.9867474529262893,
+    "within_d3": 0.9961019384210177,
+    "within_d4": 0.9989377084016369,
+    "within_d6": 0.9999743757382668,
+    "within_d8": 0.9999991959662089,
+    "d50": 0,
+    "d90": 1,
+    "d95": 1
+  },
+  "stationary_reference_max_energy_difference": 3.9898639947466563e-17,
+  "primary_Neff_range": [
+    1.9851736196075502,
+    7.825019828952746
+  ],
+  "primary_parallel_range": [
+    0.034062555937307185,
+    0.10231846940909524
+  ],
+  "primary_energy_within4_range": [
+    0.30328616678481535,
+    0.9620202346582583
+  ],
+  "primary_units": [
+    {
+      "id": "U00",
+      "members": [
+        0
+      ],
+      "representative": 0,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U01",
+      "members": [
+        1
+      ],
+      "representative": 1,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U02",
+      "members": [
+        2,
+        3
+      ],
+      "representative": 3,
+      "kind": "complex_pair",
+      "primary": true
+    },
+    {
+      "id": "U03",
+      "members": [
+        4
+      ],
+      "representative": 4,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U04",
+      "members": [
+        5
+      ],
+      "representative": 5,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U05",
+      "members": [
+        6,
+        7
+      ],
+      "representative": 7,
+      "kind": "complex_pair",
+      "primary": true
+    },
+    {
+      "id": "U06",
+      "members": [
+        8
+      ],
+      "representative": 8,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U07",
+      "members": [
+        9
+      ],
+      "representative": 9,
+      "kind": "real",
+      "primary": true
+    },
+    {
+      "id": "U08",
+      "members": [
+        10
+      ],
+      "representative": 10,
+      "kind": "real",
+      "primary": true
+    }
+  ],
+  "elapsed_seconds": 8.57395459304098,
+  "code_sha256": "afc7fd53baded09aae020c0d3bf5675651608a5c833e5044d6f6389bbe2a0cdc"
+}

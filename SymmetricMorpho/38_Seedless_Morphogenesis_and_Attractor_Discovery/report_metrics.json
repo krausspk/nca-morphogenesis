@@ -1,0 +1,13 @@
+{
+  "same_horizon_precision_mask_disagreements": 3,
+  "different_horizon_mask_disagreements": 36,
+  "float64_continuation_mask_changes": 35,
+  "confirmed_mask_classes": 30,
+  "confirmed_micro_groups": 38,
+  "contains_complete_F_screen": 23,
+  "contains_complete_F_confirm": 0,
+  "Task37_confirmed_microscopic_matches": [
+    "r0088"
+  ],
+  "unresolved64_constant_last32_masks": 0
+}

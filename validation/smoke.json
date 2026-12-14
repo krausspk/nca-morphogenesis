@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "parameters": 5282,
+  "checkpoint_sha256": "09893dfd28749e473fd4219c84f1aa7e984b59f0b797156e8aebda32eb0b26bc",
+  "root_RMS": {
+    "W": 2.0733247781937857e-15,
+    "F": 1.2160745037110801e-18
+  },
+  "fresh_updates": 8
+}

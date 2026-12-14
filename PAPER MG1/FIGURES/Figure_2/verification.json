@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "all_source_SHA256_unchanged": true,
+  "archived_pair0_initial_perturbation_local": true,
+  "all_plotted_norms_independently_recomputed": true,
+  "causal_cone_independent_periodic_graph": true,
+  "outside_cone_max": 0.0,
+  "neighbor_order": "East=+u,West=-u,North=+v,South=-v",
+  "root_white_cells_above_1e3": 375,
+  "root_energy_fraction_within_one_of_F": 0.9578760088965388,
+  "aggregate_rows_recomputed": 1200,
+  "max_aggregate_discrepancy": 0.0,
+  "all_fronts_checked_against_cell_arrivals": true,
+  "source_arrivals_SHA256": "24440d673e83d648c66bd75c9cad952a67218776325c8f34b17750812e1568ed",
+  "all_six_figures_pure_vector": true,
+  "archive_CRC": true,
+  "archive_SHA256": "3817ec2d58b57cd028d3496b850cf5f3dab718bba115db4d5dc07d51cd1e9cf8",
+  "no_new_simulations_or_training": true
+}

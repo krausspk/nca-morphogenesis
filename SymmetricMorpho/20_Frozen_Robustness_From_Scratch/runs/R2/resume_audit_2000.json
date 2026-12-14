@@ -1,0 +1,5 @@
+{
+  "from_update": 2000,
+  "weights_optimizer_rng_bitwise": true,
+  "own_run_only": true
+}

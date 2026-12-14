@@ -1,0 +1,135 @@
+{
+  "passed": true,
+  "date": "2026-11-27",
+  "full_resolution_main_and_MDS_inspected": true,
+  "all109_catalogue_masks_inspected": true,
+  "reference_and_PCA_supplements_inspected": true,
+  "manuscript_size_inspection": "661px wide per main layout; approximately175mm at96dpi",
+  "revisions": [
+    "frequency legend moved away from curves",
+    "reference labels kept within page; F0 reference centered",
+    "MDS label collisions separated with leader lines",
+    "last atlas page cropped to actual four remaining classes"
+  ],
+  "scientific_data_changed": false,
+  "recommended_layout": "A atlasfirst",
+  "figures": {
+    "Atlas_page_01": {
+      "pixels": [
+        2551,
+        2622
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "a1a8fcac645f4b6633ca81b43fc76bb47271b0f2a737eb8578ff158abbfbfd49",
+      "PDF_sha256": "f015d9467286cbcefc644cda77cdcb22385bace6db55e2127dbe0aed71e17817",
+      "SVG_sha256": "8c45b9aa86634780f06a3b465a7622a226f93f33e0453937b82c183cc650cdb7"
+    },
+    "Atlas_page_02": {
+      "pixels": [
+        2551,
+        2622
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "4023c619909497d1cda618e27a12853e973086024f07b3a6372c3559b5bd6187",
+      "PDF_sha256": "1db26c6a17938767d0ffbc880aa5429b7752902370ab3a6a9aedf80d49909ad8",
+      "SVG_sha256": "88bd2f0ed61dcbd69d8944811f9843378f593ef518be3def185fdb5cb26fb535"
+    },
+    "Atlas_page_03": {
+      "pixels": [
+        2551,
+        2622
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "12a3cdcd3ca052e2ccf469843bf31da3b4766cf112df7cafb6c849a871eb104c",
+      "PDF_sha256": "2a5b2eb754aa2e7376b2aafa07442a62762f1b00989a95dbe23807f0864c56c5",
+      "SVG_sha256": "63ef75d4685c31e60cefe4deb48fea20973adc06c2dea3b495e179117b5097b7"
+    },
+    "Atlas_page_04": {
+      "pixels": [
+        2551,
+        524
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "a4375a48ad4c395728cf2f55def7384a781bb3499035d167e7bd515a881673dc",
+      "PDF_sha256": "d4320d53848d5c75d9a51fcac358448eb402e56e6404d1100b16866254b79977",
+      "SVG_sha256": "c722b86728cff66b269afdc792e0c535b0ea42c53993290926445f1e9b63b4e4"
+    },
+    "Fig_joint_MDS": {
+      "pixels": [
+        2551,
+        2267
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "4dd8da3ccda3e5bfbc485c3c5edc35f3c90250bc1f57186737cc9d3dfa8a1165",
+      "PDF_sha256": "b77d697a1d5f590af87892e3e22dacc3c9b6151152242aee69d4d496f66f1d75",
+      "SVG_sha256": "677725da6cbdf83ff4244bfa525ef476555eac3b9986350d5e1c47fb2d78b519"
+    },
+    "Fig_seedless_A": {
+      "pixels": [
+        2551,
+        3118
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "5845e3097777f323acafb52b928c276d64db8e2c38215cdaee7c771cb8991990",
+      "PDF_sha256": "7ae1982bf202778053f5b92a2c95fedb4ad49b73466980dcb9a428d15c86512c",
+      "SVG_sha256": "2baea1589e1c024a62b6cbc776b1d534e9641d579d0f7b7eb8f0aae19fdcf1ac"
+    },
+    "Fig_seedless_B": {
+      "pixels": [
+        2551,
+        3118
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "3eaa3724ae6b64499d18ff11dab7bd768d106937046f3d0c394b95e712e7570e",
+      "PDF_sha256": "ed157122adc8f46c141aff4c3148be25a5785f51a79f0a364623a4e68cf99f9b",
+      "SVG_sha256": "3623ce33a606c879719891e2b0ff03b504aee54c1d92e3acc631791a13c320e7"
+    },
+    "Supplement_PCA3": {
+      "pixels": [
+        2551,
+        992
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "31d623bd00ea553e3d9880be708deef812cab7b865031b7875688984daace282",
+      "PDF_sha256": "d65c3bbb9ab3d3eb9c50592cd07c5a66a073df7ea5f1580b683d57367b6a0e95",
+      "SVG_sha256": "03529c12f82c0c2e8e79436f6bcb6c4fdb52f873c02f4484845ce9303bd5a66d"
+    },
+    "Supplement_reference_shapes": {
+      "pixels": [
+        2551,
+        1062
+      ],
+      "dpi": [
+        359.9942,
+        359.9942
+      ],
+      "PNG_sha256": "3458e6f8b540f97910bfc19f0ae50abeba44798f93f7fe649cd46698cda252d9",
+      "PDF_sha256": "4f1656b58d6e494c000256ad392421e10b0503032eb211b3d10159aa93c22ba4",
+      "SVG_sha256": "30954272294992a25f96884c12c01a1002d4f1ac4829bff4b1526cc9a86b45f8"
+    }
+  }
+}

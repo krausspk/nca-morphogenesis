@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "state_dimension": 1,
+  "parameters": 452,
+  "initial_and_step_shape": [
+    4,
+    24,
+    24,
+    1
+  ],
+  "frozen_angles": true,
+  "optimization_steps": 0,
+  "queue_status": {
+    "phase": "queued",
+    "waiting_for": "2D experiment completion and GPU1 free",
+    "queue_elapsed_seconds": 0.0,
+    "prior_2D_session": true,
+    "GPU1_busy": true
+  }
+}

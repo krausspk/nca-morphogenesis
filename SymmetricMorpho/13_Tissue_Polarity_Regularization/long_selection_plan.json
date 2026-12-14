@@ -1,0 +1,17 @@
+{
+  "stable_512": [
+    "K",
+    "M",
+    "A",
+    "MA"
+  ],
+  "independent_validation_seed": 135735,
+  "samples": 32,
+  "eligibility": "At least 24/32 continuously exact from first formation <=48 through512.",
+  "rank": "Among independent-validation-eligible arms: ascending paired far angle RMS in 256..512; then anchor absolute error; then arm name.",
+  "rationale": "Morphology is a hard gate, then choose greatest background calming; all three 512 results remain reported.",
+  "max_regularized": 2,
+  "new_long_seed": 135741,
+  "long_samples": 128,
+  "elapsed_seconds_to_512": 6.612362824962474
+}

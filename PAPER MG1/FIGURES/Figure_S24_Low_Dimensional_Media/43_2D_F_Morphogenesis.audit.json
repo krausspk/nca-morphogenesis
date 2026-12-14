@@ -1,0 +1,36 @@
+{
+  "task": "43_2D_F_Morphogenesis",
+  "passed": true,
+  "test_seed": 437100,
+  "validation_seed": 436100,
+  "archived_test_positions_and_pose_balance_checked": true,
+  "test_position_hashes": {
+    "R1": {
+      "pose": "741bbd4fa97b762aed297afbaf5b8834663030bf3a28e9c38d51249f1f6078a7",
+      "seed_position": "aef85b70bfe20042293092be11e3406e90070fc39ee53c4207079bd15013645f"
+    },
+    "R2": {
+      "pose": "741bbd4fa97b762aed297afbaf5b8834663030bf3a28e9c38d51249f1f6078a7",
+      "seed_position": "aef85b70bfe20042293092be11e3406e90070fc39ee53c4207079bd15013645f"
+    }
+  },
+  "models": [
+    {
+      "run": "R1",
+      "D": 2,
+      "parameters": 774,
+      "checkpoint_sha256": "8b968f268faa629769932eed94f752ec92f1b66cb5d7b1f1076778e4f2fca751"
+    },
+    {
+      "run": "R2",
+      "D": 2,
+      "parameters": 774,
+      "checkpoint_sha256": "926e2bf8dcf1208ec9b0b04f275bde948cf6f46229d342f15783d0f336f70d9d"
+    }
+  ],
+  "reference16D_parameters": 5282,
+  "initial_field_regeneration": "Not performed: current CUDA driver/library mismatch; full initial test fields were not archived",
+  "original_code_hashes_match": true,
+  "new_NCA_updates": 0,
+  "new_optimization_steps": 0
+}

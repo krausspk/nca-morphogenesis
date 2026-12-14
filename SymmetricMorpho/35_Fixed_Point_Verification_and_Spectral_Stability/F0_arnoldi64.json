@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "converged": true,
+  "k": 64,
+  "ncv": 256,
+  "seed": 350201,
+  "n": 64,
+  "rho": 0.9891312868530985,
+  "max_normalized_residual": 1.4836942151010745e-11,
+  "elapsed": 8.188211270957254,
+  "tolerance": 1e-10,
+  "maxiter": 10000
+}

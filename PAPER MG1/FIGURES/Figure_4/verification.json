@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "cohorts": {
+    "age0_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age1_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age4_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age16_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age32_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age64_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age128_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age256_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age512_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024,
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age10000_add_f32": {
+      "n": 64,
+      "horizons": [
+        1024,
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age512_replace_f32": {
+      "n": 64,
+      "horizons": [
+        1024,
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age10000_replace_f32": {
+      "n": 64,
+      "horizons": [
+        1024,
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age512_add_f64": {
+      "n": 8,
+      "horizons": [
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age512_replace_f64": {
+      "n": 8,
+      "horizons": [
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age10000_add_f64": {
+      "n": 8,
+      "horizons": [
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "age10000_replace_f64": {
+      "n": 8,
+      "horizons": [
+        10000
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "dose0.5_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "dose1_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "dose3_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "dose4_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "noise0.01_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "noise0.05_age10000_f32": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "uniform_root_add_f64": {
+      "n": 1,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    },
+    "uniform_root_replace_f64": {
+      "n": 8,
+      "horizons": [
+        1024
+      ],
+      "all_masks_and_outcomes_passed": true
+    }
+  },
+  "intervention_masks_checked": 1452889,
+  "source_hashes_unchanged": true,
+  "padding_excluded": true,
+  "nonlinear_maturation_statistic_verified": true,
+  "Wilson_intervals_verified": true,
+  "pdfs": {
+    "Fig_4.pdf": {
+      "sha256": "f3b0676871551fc682a5dfa404b06f92ac6e51647fa73c77f9c9d5004147e458",
+      "vector_only": true,
+      "width_mm": 180
+    },
+    "Fig_S10.pdf": {
+      "sha256": "f88a76003787f2c46b2eec3844b74cf694d85bd57d9514625f282efab7df36fb",
+      "vector_only": true,
+      "width_mm": 180
+    },
+    "Fig_S9.pdf": {
+      "sha256": "ccf0143572502f38449e43ed29711d75cc885f4cb35c7dbe8893c678c4b060cc",
+      "vector_only": true,
+      "width_mm": 180
+    }
+  },
+  "no_simulations_performed": true
+}

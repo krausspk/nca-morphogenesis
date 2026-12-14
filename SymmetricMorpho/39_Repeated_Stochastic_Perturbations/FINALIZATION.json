@@ -1,0 +1,14 @@
+{
+  "display_only_revision": true,
+  "measured_inputs_unchanged_and_hash_verified": true,
+  "data_audit_sha256": "c63cd597bbdf71ce6d3231766656ef066036abec06aff8a01d81acbbf160a620",
+  "figure_linkage_sha256": "c8c0dd13233105b8c4c67769c878ff3051ac179a245e6a074c05c159c4bb045f",
+  "figures_code_sha256": "85dad87d4d7c9330821ad99e0fb2e3351a06ec65b0edd89b674b3bb6d1507e6b",
+  "time": 1795772283.322901,
+  "resources": {
+    "path": "/data/claus/private/SymmetricMorpho/39_Repeated_Stochastic_Perturbations",
+    "free_bytes": 1566882791424,
+    "output_bytes": 287131369,
+    "inodes_free": 98303347
+  }
+}
