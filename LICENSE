@@ -1,0 +1,37 @@
+# Licenses and attribution
+
+These terms cover the authors’ contributions in this repository and the five archives distributed with release `reproduction-20261214` for *Morphogenesis as Attractor Dynamics in a Learned Cellular Medium*.
+
+## Software
+
+The authors’ experimental, analysis, plotting and reproduction software is available under the MIT License.
+
+Copyright (c) 2026 The NCA morphogenesis software authors and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Data, model weights, figures and manuscript
+
+The authors license their research data, model weights and checkpoints, figures, manuscript and supplemental material under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit the authors, link to the license and indicate changes. The [full legal terms](https://creativecommons.org/licenses/by/4.0/legalcode.en) apply.
+
+Attribution for these materials: Claus Metzner, Achim Schilling, Andreas Maier, Thomas Kinfe and Patrick Krauss, *Morphogenesis as Attractor Dynamics in a Learned Cellular Medium*, [reproduction snapshot of 14 December 2026](https://github.com/krausspk/nca-morphogenesis/releases/tag/reproduction-20261214).
+
+## Frontiers template
+
+`PAPER MG1/LATEX/frontiers_suppmat.cls` and `PAPER MG1/LATEX/logo1.eps` are unmodified files from the [Frontiers supplementary material download](https://www.frontiersin.org/design/zip/Frontiers_Supplementary_Material.zip). Frontiers Media SA identifies its [supplementary material template](https://www.overleaf.com/latex/templates/template-for-frontiers-journal/bksdwvxrvypb) as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The class retains the original credit to Peter Wilson and Donald Arseneau for the included `ifmtarg` code. The Frontiers logo appears as part of the template. Frontiers retains its trademark rights.

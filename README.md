@@ -54,7 +54,7 @@ coverage and limits.
   1--13 include source and small reports only, not a complete historical data backup.
 - `MANIFEST.json`: relative paths, sizes, and SHA-256 of every delivered payload file.
 - `validation/`: checks performed on this exact package, not copied historical claims.
-- `PUBLISHING.md`: later GitHub handoff. No publication has been performed.
+- `PUBLISHING.md` and `PUBLICATION_CHECKLIST.md`: original handoff instructions from 14 December 2026.
 
 ## Environment and resources
 
@@ -75,10 +75,8 @@ README/provenance files can contain the authors' original machine paths. The top
 runner is the portable entry point; it applies the documented working-copy path
 adaptation in REPRODUCTION.md without altering numerical rules or archived originals.
 
-## Publication status
+## Release and licenses
 
-This is a handoff for a future author-approved repository. A distribution license,
-public repository visibility, and manuscript redistribution permission have not been
-chosen on the authors' behalf. Read PUBLICATION_CHECKLIST.md before making it public.
-Existing third-party class/logo rights must also be checked. There is deliberately no
-invented open-source LICENSE or fabricated DOI/citation metadata.
+The [14 December 2026 release](https://github.com/krausspk/nca-morphogenesis/releases/tag/reproduction-20261214) contains the original code snapshot, four data archives and `SHA256SUMS`. The license decision of 15 December 2026 applies to this snapshot, including the release archives.
+
+The authors’ software is licensed under MIT. Their data, model weights, figures, manuscript and supplement are licensed under CC BY 4.0. The [license and attribution notice](LICENSE) includes the separate credit for the Frontiers template and logo.

@@ -13,6 +13,11 @@
       "sha256": "d590b0495e5956e824e202194a94e7ede9b212547ba30e1e82002250cda8b4e8"
     },
     {
+      "path": "LICENSE",
+      "size": 2852,
+      "sha256": "a879f0e8f763c1cc238d7b8242a6641149dd4048271cf1c0c50cdaf3edc1514c"
+    },
+    {
       "path": "PAPER MG1/FIGURES/Figure_1/Fig_1.pdf",
       "size": 363901,
       "sha256": "85104f3f60e7f122d8b8de16ac38558c3a498489e6acea3b158e0b40416959db"
@@ -1999,13 +2004,13 @@
     },
     {
       "path": "README.md",
-      "size": 4572,
-      "sha256": "ac9ebbb248a3a9cf88315b5fa513facebe74eab10e74c5e9fc9e5d761da3e986"
+      "size": 4733,
+      "sha256": "cb29d37f29264624b63a7b8be66b4628c0cb465c0954403b976e85024ffa992e"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "size": 683,
-      "sha256": "ce629baec6920aa1e197b1391514d5ecacc0832266f16971e073feeca0d06c4c"
+      "size": 1106,
+      "sha256": "19123d5133331c1e993ef017df2bdc34481a77dcf319d5e92044b4f1350aaf23"
     },
     {
       "path": "REPRODUCTION.md",
